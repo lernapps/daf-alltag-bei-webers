@@ -15,8 +15,18 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Im Frühling vergleichen Peter und Mina ihre Gewohnheiten auf dem **Gesundheitscheck** der Tafel: Mina trainiert dreimal pro Woche im **Sportverein** und achtet auf **ausgewogene Ernährung**; Peter merkt vor Klassenarbeiten, wie sehr **Stress** und Schlafmangel die Konzentration drücken."
-          en: "In spring, Peter and Mina compare habits on the **health check** of the board: Mina trains three times a week at the local **sports club** (*Sportverein*) and pays attention to **balanced nutrition** (*ausgewogene Ernährung*); before exams, Peter notices how much **stress** and lack of sleep affect concentration."
+          de: "Im Frühling vergleichen Peter und Mina ihre Gewohnheiten in **Peters Lindenberg-Heft**: Mina trainiert dreimal pro Woche im **Sportverein** und achtet auf **ausgewogene Ernährung**; Peter merkt vor Klassenarbeiten, wie sehr **Stress** und Schlafmangel die Konzentration drücken."
+          en: "In spring, Peter and Mina compare habits in **Peter's Lindenberg Notebook**: Mina trains three times a week at the local **sports club** (*Sportverein*) and pays attention to **balanced nutrition** (*ausgewogene Ernährung*); before exams, Peter notices how much **stress** and lack of sleep affect concentration."
+      - type: figure
+        image: images/health-balance-card.svg
+        alt:
+          de: "Vier Säulen der Gesundheit auf einer Karte: ausgewogene Ernährung, Bewegung im Sportverein, Entspannung gegen Stress und ausreichend Schlaf."
+          en: "Four pillars of health on one card: balanced nutrition, exercise at a sports club, relaxation against stress, and enough sleep."
+        caption:
+          de: "Peters Lindenberg-Heft: Vier Bausteine für Gesundheit und Wohlbefinden."
+          en: "Peter's Notebook: four building blocks for health and well-being."
+        source: { de: "Eigene Zeichnung", en: "Own drawing" }
+        licence: CC0-1.0
       - type: vocabulary
         caption:
           de: "Wortschatz für Ernährung, Fitness und Stress (B1)"
@@ -109,6 +119,32 @@ blocks:
         explanation:
           de: "Auf B1-Niveau verbindest du Empfehlungen ('An deiner Stelle würde ich …') mit klaren Begründungen ('weil …', 'deshalb …')."
           en: "At B1 level, you combine recommendations ('An deiner Stelle würde ich …') with clear reasons ('weil …', 'deshalb …')."
+      - type: matching
+        id: b1-gesundheit-zuordnen
+        text:
+          de: "Ordne die deutschen B1-Begriffe ihren englischen Bedeutungen zu."
+          en: "Match the German B1 health terms to their English meanings."
+        pairs:
+          - left: { de: die ausgewogene Ernährung, en: die ausgewogene Ernährung }
+            right: { de: balanced nutrition, en: balanced nutrition }
+          - left: { de: der Schlafmangel, en: der Schlafmangel }
+            right: { de: lack of sleep, en: lack of sleep }
+          - left: { de: die Vorsorge, en: die Vorsorge }
+            right: { de: preventive healthcare, en: preventive healthcare }
+          - left: { de: sich entspannen, en: sich entspannen }
+            right: { de: to relax, en: to relax }
+        explanation:
+          de: "Diese vier Begriffe helfen dir, über Lebensstil, Schlaf und Vorsorge auf B1 zu sprechen."
+          en: "These four terms help you discuss lifestyle, sleep, and preventive care at B1."
+      - type: true-false
+        id: b1-krankenkasse-check
+        text:
+          de: "In Deutschland übernehmen gesetzliche Krankenkassen viele Vorsorgeuntersuchungen."
+          en: "In Germany, public health insurance funds (Krankenkassen) cover many preventive check-ups."
+        answer: true
+        explanation:
+          de: "Richtig! Vorsorgeuntersuchungen gehören zu den regulären Leistungen der gesetzlichen Krankenkassen."
+          en: "True! Preventive check-ups are part of standard public health insurance coverage in Germany."
       - type: language-task
         id: b1-gesundheit-luecken
         languages: { source: en, target: de }

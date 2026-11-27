@@ -107,3 +107,32 @@ blocks:
         explanation:
           de: "Für Freunde nutzt man 'Lieber' (maskulin) / 'Liebe' (feminin), schreibt nach dem Komma klein weiter und schließt mit 'Liebe Grüße' oder 'Viele Grüße' (statt formell 'Mit freundlichen Grüßen')."
           en: "For friends, use 'Lieber' (m.) / 'Liebe' (f.), continue lowercase after the comma, and close with 'Liebe Grüße' or 'Viele Grüße' (rather than formal 'Mit freundlichen Grüßen')."
+      - type: true-false
+        id: email-komma-check
+        text:
+          de: "Nach der Grußformel Liebe Grüße setzt man im Deutschen immer ein Komma."
+          en: "After the closing Liebe Grüße, you always put a comma in German."
+        answer: false
+        explanation:
+          de: "Falsch! Anders als im Englischen steht nach **Liebe Grüße** oder **Viele Grüße** im Deutschen **kein Komma**."
+          en: "False! Unlike in English, there is **no comma** after **Liebe Grüße** or **Viele Grüße** in German."
+      - type: language-task
+        id: email-einladung-luecken
+        languages: { source: en, target: de }
+        mode: gap
+        task:
+          de: "Ergänze Peters Einladung in einer E-Mail an seinen Freund Ben."
+          en: "Complete Peter's invitation in an email to his friend Ben."
+        items:
+          - source: "Would you like to visit me?"
+            target: "Hast du [Lust], mich zu besuchen?"
+          - source: "Write back to me soon!"
+            target: "[Schreib] mir bald!"
+          - source: "Warm regards"
+            target: "Liebe [Grüße]"
+        form:
+          case: hint
+          punctuation: ok
+        explanation:
+          de: "Mit 'Hast du Lust, …?', 'Schreib mir bald!' und 'Liebe Grüße' schreibst du natürliche A2-E-Mails."
+          en: "With 'Hast du Lust, …?', 'Schreib mir bald!', and 'Liebe Grüße', you write natural A2 emails."

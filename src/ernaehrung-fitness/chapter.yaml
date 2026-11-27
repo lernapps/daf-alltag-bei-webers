@@ -7,3 +7,8 @@ summary:
   en: "B1 capstone on Peter's health check: balanced nutrition, exercise, stress management, and everyday healthcare at the Webers'."
 pages:
   - gesundheit-ernaehrung-b1
+selfAssessment:
+  pages:
+    - exercises:
+        - /ernaehrung-fitness/gesundheit-ernaehrung-b1/#b1-ratschlag-waehlen
+        - /ernaehrung-fitness/gesundheit-ernaehrung-b1/#b1-gesundheit-luecken

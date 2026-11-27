@@ -15,8 +15,18 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Im Herbst erwischt Peter in Lindenberg eine Erkältung. Auf dem **Gesundheitscheck** seiner Tafel notiert er die wichtigsten Körperteile und zwei Muster, um Schmerzen zu nennen: **Mein Kopf tut weh** (Singular) / **Meine Ohren tun weh** (Plural) oder **Ich habe Kopfschmerzen**."
-          en: "In autumn, Peter catches a cold in Lindenberg. On the **health check** of his board, he writes down key body parts and two patterns to say something hurts: **Mein Kopf tut weh** (singular) / **Meine Ohren tun weh** (plural), or **Ich habe Kopfschmerzen** (I have a headache)."
+          de: "Im Herbst erwischt Peter (12) in Lindenberg eine Erkältung. In **Peters Lindenberg-Heft** notiert er die wichtigsten Körperteile und zwei Muster, um Schmerzen zu nennen: **Mein Kopf tut weh** (Singular) / **Meine Ohren tun weh** (Plural) oder **Ich habe Kopfschmerzen**."
+          en: "In autumn, Peter (12) catches a cold in Lindenberg. In **Peter's Lindenberg Notebook**, he writes down key body parts and two patterns to say something hurts: **Mein Kopf tut weh** (singular) / **Meine Ohren tun weh** (plural), or **Ich habe Kopfschmerzen** (I have a headache)."
+      - type: figure
+        image: images/body-ache-pattern.svg
+        alt:
+          de: "Übersichtskarte zu Schmerzen: Singular tut weh (Mein Kopf tut weh), Plural tun weh (Meine Ohren tun weh), und das Muster Körperteil plus -schmerzen."
+          en: "Overview card for aches: singular tut weh (Mein Kopf tut weh), plural tun weh (Meine Ohren tun weh), and the body part plus -schmerzen pattern."
+        caption:
+          de: "Peters Lindenberg-Heft: Singular tut weh, Plural tun weh, oder -schmerzen."
+          en: "Peter's Notebook: singular tut weh, plural tun weh, or -schmerzen."
+        source: { de: "Eigene Zeichnung", en: "Own drawing" }
+        licence: CC0-1.0
       - type: vocabulary
         caption:
           de: "Körperteile und Schmerzen"
@@ -97,7 +107,7 @@ blocks:
           - source: "My head hurts."
             target: "Mein Kopf [tut] weh."
             distractors: [["tun", "bin"]]
-          - source: "My legs hurt after soccer."
+          - source: "My legs hurt after football."
             target: "Meine Beine [tun] weh."
             distractors: [["tut", "habe"]]
           - source: "I am sick today."
@@ -109,3 +119,32 @@ blocks:
         explanation:
           de: "Ein Körperteil im Singular braucht 'tut weh', mehrere Körperteile im Plural brauchen 'tun weh'. Wer krank ist, bekommt 'Gute Besserung!' gewünscht."
           en: "One body part (singular) takes 'tut weh'; multiple body parts (plural) take 'tun weh'. When someone is sick, you wish them 'Gute Besserung!'."
+      - type: true-false
+        id: tut-oder-tun-check
+        text:
+          de: "Für zwei Ohren sagt man auf Deutsch: Meine Ohren tut weh."
+          en: "For two ears, you say in German: Meine Ohren tut weh."
+        answer: false
+        explanation:
+          de: "Falsch! Zwei Ohren sind Plural, deshalb heißt es **Meine Ohren tun weh**."
+          en: "False! Two ears are plural, so it is **Meine Ohren tun weh**."
+      - type: language-task
+        id: schmerzen-luecken
+        languages: { source: en, target: de }
+        mode: gap
+        task:
+          de: "Ergänze die fehlenden Wörter zu Symptomen."
+          en: "Fill in the missing symptom words."
+        items:
+          - source: "I have a sore throat."
+            target: "Ich habe [Halsschmerzen]."
+          - source: "I have a fever."
+            target: "Ich habe [Fieber]."
+          - source: "My stomach hurts."
+            target: "Mein Bauch [tut] weh."
+        form:
+          case: hint
+          punctuation: ok
+        explanation:
+          de: "Mit 'Ich habe …schmerzen', 'Ich habe Fieber' und 'Mein … tut weh' kannst du auf A1 sofort sagen, was los ist."
+          en: "With 'Ich habe …schmerzen', 'Ich habe Fieber', and 'Mein … tut weh', you can say what is wrong right away at A1."

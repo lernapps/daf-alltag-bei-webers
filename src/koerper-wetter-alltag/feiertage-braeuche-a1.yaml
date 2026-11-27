@@ -102,3 +102,40 @@ blocks:
         explanation:
           de: "Richtig! Beide Tage sind gesetzliche Feiertage in ganz Deutschland – man kauft also am Tag vorher ein."
           en: "True! Both are nationwide public holidays in Germany, so people do their grocery shopping the day before."
+      - type: ordering
+        id: feiertage-jahr-ordnen
+        text:
+          de: "Ordne diese vier deutschen Feiertage im Kalenderjahr von Januar bis Dezember."
+          en: "Put these four German holidays in order through the year from January to December."
+        items:
+          - de: "Neujahr (1. Januar)"
+            en: "Neujahr (Jan 1)"
+          - de: "Ostern (Frühling)"
+            en: "Ostern (spring)"
+          - de: "Tag der Deutschen Einheit (3. Oktober)"
+            en: "Tag der Deutschen Einheit (Oct 3)"
+          - de: "Weihnachten (24.–26. Dezember)"
+            en: "Weihnachten (Dec 24–26)"
+        explanation:
+          de: "So verläuft das Feiertagsjahr in Deutschland: Neujahr im Januar, Ostern im Frühling, 3. Oktober im Herbst, Weihnachten im Dezember."
+          en: "That is the German holiday year: Neujahr in January, Ostern in spring, October 3 in autumn, and Weihnachten in December."
+      - type: language-task
+        id: feiertagsgruesse-luecken
+        languages: { source: en, target: de }
+        mode: gap
+        task:
+          de: "Ergänze die passenden deutschen Feiertagsgrüße."
+          en: "Complete the matching German holiday greetings."
+        items:
+          - source: "Merry Christmas!"
+            target: "Frohe [Weihnachten]!"
+          - source: "Happy Easter!"
+            target: "Frohe [Ostern]!"
+          - source: "Happy New Year!"
+            target: "Frohes neues [Jahr]!"
+        form:
+          case: hint
+          punctuation: ok
+        explanation:
+          de: "Feiertagsnamen wie Weihnachten, Ostern und Jahr sind Nomen und werden immer großgeschrieben."
+          en: "Holiday names like Weihnachten, Ostern, and Jahr are nouns and are always capitalized."

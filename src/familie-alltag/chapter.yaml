@@ -3,8 +3,8 @@ title:
   de: "Familie, Zuhause, Tagesablauf und Mahlzeiten"
   en: "Family, Home, Routine and Meals"
 summary:
-  de: "Auf Peters Haus-und-Alltags-Tafel: Webers Stammbaum, Zimmer und Möbel, Tagesablauf, Einkaufen in Lindenberg und deutsche Esskultur (A1)."
-  en: "On Peter's Home-and-Daily-Life Board: the Webers' family tree, rooms and furniture, daily routine, food shopping in Lindenberg, and German meal habits (A1)."
+  de: "In Peters Lindenberg-Heft: Webers Stammbaum, Zimmer und Möbel, Tagesablauf, Einkaufen in Lindenberg und deutsche Esskultur (A1)."
+  en: "In Peter's Lindenberg Notebook: the Webers' family tree, rooms and furniture, daily routine, food shopping in Lindenberg, and German meal habits (A1)."
 pages:
   - vorwissen
   - familie-freunde
@@ -12,3 +12,13 @@ pages:
   - tagesablauf-freizeit
   - essen-trinken-einkaufen
   - esskultur-mahlzeiten
+selfAssessment:
+  pages:
+    - exercises:
+        - /familie-alltag/familie-freunde/#familie-schreiben
+        - /familie-alltag/wohnen-zimmer/#moebel-luecken
+        - /familie-alltag/tagesablauf-freizeit/#trennbare-verben-alltag
+    - exercises:
+        - /familie-alltag/essen-trinken-einkaufen/#baecker-bestellung
+        - /familie-alltag/essen-trinken-einkaufen/#pfand-rechnen
+        - /familie-alltag/esskultur-mahlzeiten/#mahlzeiten-zuordnen

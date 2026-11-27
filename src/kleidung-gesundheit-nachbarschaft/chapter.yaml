@@ -11,3 +11,11 @@ pages:
   - gesundheit-arztbesuch
   - wohnen-nachbarschaft
   - emails-briefe-privat
+selfAssessment:
+  pages:
+    - exercises:
+        - /kleidung-gesundheit-nachbarschaft/kleidung-aussehen/#kleidung-beschreibung
+        - /kleidung-gesundheit-nachbarschaft/gesundheit-arztbesuch/#arzt-luecken
+    - exercises:
+        - /kleidung-gesundheit-nachbarschaft/wohnen-nachbarschaft/#muelltrennung-zuordnen
+        - /kleidung-gesundheit-nachbarschaft/emails-briefe-privat/#email-bausteine

@@ -11,3 +11,11 @@ pages:
   - wetter-jahreszeiten
   - feiertage-braeuche-a1
   - alltagsgespraeche-a1
+selfAssessment:
+  pages:
+    - exercises:
+        - /koerper-wetter-alltag/koerper-gesundheit-a1/#schmerzen-sagen
+        - /koerper-wetter-alltag/wetter-jahreszeiten/#wetter-saetze
+    - exercises:
+        - /koerper-wetter-alltag/feiertage-braeuche-a1/#feiertage-gruesse
+        - /koerper-wetter-alltag/alltagsgespraeche-a1/#dialog-luecken

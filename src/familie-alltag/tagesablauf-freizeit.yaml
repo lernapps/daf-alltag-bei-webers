@@ -8,19 +8,65 @@ description:
 competencies: [tagesablauf-freizeit]
 blocks:
   - type: section
-    id: tagesplan
+    id: einstieg
     title:
-      de: Peters Tagesleiste in Lindenberg
-      en: Peter's Daily Timeline in Lindenberg
+      de: "Warum wandert „auf“ ans Satzende?"
+      en: "Why Does 'auf' Move to the End?"
     blocks:
       - type: text
         text:
-          de: "Auf der **Tagesleiste** seiner Tafel trägt Peter einen typischen Schultag bei Webers ein. Viele deutsche Verben für den Tagesablauf sind **trennbar**: Die Vorsilbe wandert ans Satzende (*Ich **stehe** um 6:45 Uhr **auf***)."
-          en: "On the **daily timeline** of his board, Peter maps out a typical school day at the Webers'. Many German daily-routine verbs are **separable**: the prefix moves to the end of the sentence (*Ich **stehe** um 6:45 Uhr **auf***)."
+          de: "Nach dieser Seite kannst du deinen Schultag und deine Hobbys auf Deutsch beschreiben. Viele deutsche Verben für den Alltag sind **trennbar**: Der Hauptteil bleibt auf Position 2, die Vorsilbe wandert ganz ans **Ende** des Satzes."
+          en: "After this page you can describe your school day and hobbies in German. Many German everyday verbs are **separable**: the main verb stays in position 2, and the prefix jumps to the **very end** of the sentence."
+      - type: single-choice
+        id: trennbar-einstieg
+        text:
+          de: "Peter möchte sagen: „I get up at 6:45.“ Welcher deutsche Satz ist richtig?"
+          en: "Peter wants to say: 'I get up at 6:45.' Which German sentence is right?"
+        options:
+          - text:
+              de: "Ich stehe um 6:45 Uhr auf."
+              en: "Ich stehe um 6:45 Uhr auf."
+            correct: true
+            info:
+              de: "Genau! Bei „aufstehen“ steht „stehe“ auf Position 2 und „auf“ ganz am Satzende."
+              en: "Exactly! With 'aufstehen', 'stehe' sits in position 2 and 'auf' goes to the very end."
+          - text:
+              de: "Ich aufstehe um 6:45 Uhr."
+              en: "Ich aufstehe um 6:45 Uhr."
+            correct: false
+            info:
+              de: "Die Vorsilbe „auf“ bleibt im Hauptsatz nicht am Verb kleben – sie wandert ans Ende."
+              en: "In a main clause, the prefix 'auf' does not stay attached — it moves to the end."
+          - text:
+              de: "Ich auf um 6:45 Uhr stehe."
+              en: "Ich auf um 6:45 Uhr stehe."
+            correct: false
+            info:
+              de: "Auf Position 2 steht immer das konjugierte Verb („stehe“), nicht die Vorsilbe."
+              en: "Position 2 always holds the conjugated verb ('stehe'), never the prefix."
+        explanation:
+          de: "Trennbare Verben wie „aufstehen“, „einkaufen“ und „fernsehen“ bilden eine Klammer: Verb auf Position 2, Vorsilbe ganz am Ende."
+          en: "Separable verbs like 'aufstehen', 'einkaufen', and 'fernsehen' frame the sentence: verb in position 2, prefix at the very end."
+  - type: section
+    id: tagesplan
+    title:
+      de: Peters Schultag in Lindenberg
+      en: Peter's School Day in Lindenberg
+    blocks:
+      - type: figure
+        image: images/daily-routine-timeline.svg
+        alt:
+          de: "Skizze zu trennbaren Verben am Beispiel einkaufen (Wir kaufen am Samstag ein) sowie Tageszeiten morgens, nachmittags und abends."
+          en: "Diagram of separable verbs using einkaufen (Wir kaufen am Samstag ein) plus morning, afternoon, and evening time blocks."
+        caption:
+          de: "Peters Lindenberg-Heft: Vorsilbe ans Ende – und ein typischer Tag von morgens bis abends."
+          en: "Peter's Notebook: prefix to the end — and a typical day from morning to evening."
+        source: { de: "Eigene Zeichnung", en: "Own drawing" }
+        licence: CC0-1.0
       - type: table
         caption:
-          de: "Ein typischer Dienstag bei Familie Weber"
-          en: "A typical Tuesday at the Webers'"
+          de: "Ein typischer Dienstag in Klasse 6"
+          en: "A typical Tuesday in Year 6"
         header:
           - { de: Uhrzeit, en: Time }
           - { de: Auf Deutsch, en: In German }
@@ -30,18 +76,18 @@ blocks:
             - { de: "Ich stehe auf und dusche.", en: "Ich stehe auf und dusche." }
             - { de: "I get up and shower.", en: "I get up and shower." }
           - - { de: "07:15", en: "07:15" }
-            - { de: "Wir frühstücken zusammen.", en: "Wir frühstücken zusammen." }
-            - { de: "We have breakfast together.", en: "We have breakfast together." }
+            - { de: "Ich frühstücke mit meinen Eltern.", en: "Ich frühstücke mit meinen Eltern." }
+            - { de: "I have breakfast with my parents.", en: "I have breakfast with my parents." }
           - - { de: "07:40", en: "07:40" }
             - { de: "Ich fahre mit dem Fahrrad zur Schule.", en: "Ich fahre mit dem Fahrrad zur Schule." }
             - { de: "I ride my bike to school.", en: "I ride my bike to school." }
-          - - { de: "15:00", en: "15:00" }
+          - - { de: "14:30", en: "14:30" }
             - { de: "Ich mache Hausaufgaben.", en: "Ich mache Hausaufgaben." }
             - { de: "I do homework.", en: "I do homework." }
-          - - { de: "17:00", en: "17:00" }
-            - { de: "Mina spielt Fußball, ich höre Musik.", en: "Mina spielt Fußball, ich höre Musik." }
-            - { de: "Mina plays soccer, I listen to music.", en: "Mina plays soccer, I listen to music." }
-          - - { de: "22:00", en: "22:00" }
+          - - { de: "16:30", en: "16:30" }
+            - { de: "Lukas spielt Fußball, ich höre Musik.", en: "Lukas spielt Fußball, ich höre Musik." }
+            - { de: "Lukas plays soccer, I listen to music.", en: "Lukas plays soccer, I listen to music." }
+          - - { de: "21:00", en: "21:00" }
             - { de: "Ich gehe ins Bett.", en: "Ich gehe ins Bett." }
             - { de: "I go to bed.", en: "I go to bed." }
       - type: vocabulary
@@ -78,15 +124,15 @@ blocks:
         items:
           - de: "Um 6:45 Uhr stehe ich auf."
             en: "Um 6:45 Uhr stehe ich auf."
-          - de: "Um 7:15 Uhr frühstücke ich mit Familie Weber."
-            en: "Um 7:15 Uhr frühstücke ich mit Familie Weber."
+          - de: "Um 7:15 Uhr frühstücke ich mit meinen Eltern."
+            en: "Um 7:15 Uhr frühstücke ich mit meinen Eltern."
           - de: "Am Nachmittag mache ich Hausaufgaben und treffe Nadia."
             en: "Am Nachmittag mache ich Hausaufgaben und treffe Nadia."
-          - de: "Um 22:00 Uhr gehe ich ins Bett."
-            en: "Um 22:00 Uhr gehe ich ins Bett."
+          - de: "Um 21:00 Uhr gehe ich ins Bett."
+            en: "Um 21:00 Uhr gehe ich ins Bett."
         explanation:
-          de: "Ein typischer Tag beginnt mit dem Aufstehen und Frühstücken, geht weiter mit Nachmittagsaktivitäten und endet abends mit dem Schlafengehen."
-          en: "A typical day starts with getting up and having breakfast, continues with afternoon activities, and ends with going to bed at night."
+          de: "Ein Schultag beginnt mit dem Aufstehen und Frühstücken, geht nachmittags mit Hausaufgaben und Freunden weiter und endet abends mit dem Schlafengehen."
+          en: "A school day starts with getting up and breakfast, continues in the afternoon with homework and friends, and ends with going to bed."
       - type: language-task
         id: trennbare-verben-alltag
         languages: { source: en, target: de }
@@ -103,9 +149,33 @@ blocks:
             target: "Peter fährt mit dem [Fahrrad] zur Schule."
           - source: "In my free time I like listening to music."
             target: "In meiner Freizeit höre ich gern [Musik]."
+        form:
+          case: hint
+          punctuation: ok
         hint:
-          de: "Bei 'aufstehen' und 'fernsehen' steht die Vorsilbe am Ende des Hauptsatzes."
-          en: "With 'aufstehen' and 'fernsehen', the prefix goes to the end of the main clause."
+          de: "Vorsilben wie „auf“ und „fern“ stehen klein am Satzende; Nomen wie „Fahrrad“ und „Musik“ beginnen groß."
+          en: "Prefixes like 'auf' and 'fern' are lowercase at the end; nouns like 'Fahrrad' and 'Musik' are capitalized."
         explanation:
           de: "Trennbare Verben teilen sich im Präsens: konjugierter Stamm auf Position 2, Vorsilbe ganz am Ende."
           en: "Separable verbs split in the present tense: conjugated stem in position 2, prefix at the very end."
+      - type: language-task
+        id: hobby-schreiben
+        languages: { source: en, target: de }
+        mode: write
+        task:
+          de: "Schreibe Nadias Freizeit-Sätze auf Deutsch."
+          en: "Write Nadia's free-time sentences in German."
+        items:
+          - source: "I like to read."
+            target: "Ich lese gern."
+          - source: "Lukas plays soccer."
+            target: "Lukas spielt Fußball."
+        form:
+          case: hint
+          punctuation: ok
+        hint:
+          de: "Mit „gern“ sagst du, dass dir etwas Spaß macht: „Ich lese gern.“"
+          en: "Use 'gern' to say you like doing something: 'Ich lese gern.'"
+        explanation:
+          de: "Stark! Du kannst jetzt deinen Tag und deine Hobbys erzählen. Auf der nächsten Seite geht Peter beim Bäcker und im Supermarkt einkaufen."
+          en: "Well done! You can now talk about your day and hobbies. Next, Peter goes shopping at the bakery and supermarket."

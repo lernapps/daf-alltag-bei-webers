@@ -15,8 +15,18 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Jeden Morgen schaut Peter vor dem Radfahren auf den **Wetterbereich** seiner Tafel. Die vier **Jahreszeiten** sind alle maskulin (*der Frühling, der Sommer, der Herbst, der Winter*) – mit *im*: **im Winter**, **im Sommer**."
-          en: "Every morning before cycling to school, Peter checks the **weather section** of his board. All four **seasons** are masculine (*der Frühling, der Sommer, der Herbst, der Winter*) — and take *im*: **im Winter**, **im Sommer**."
+          de: "Jeden Morgen schaut Peter vor dem Radfahren zur Schule auf die **Wetterkarte** in seinem Lindenberg-Heft. Die vier **Jahreszeiten** sind alle maskulin (*der Frühling, der Sommer, der Herbst, der Winter*) – mit *im*: **im Winter**, **im Sommer**."
+          en: "Every morning before cycling to school, Peter checks the **weather card** in his Lindenberg Notebook. All four **seasons** are masculine (*der Frühling, der Sommer, der Herbst, der Winter*) — and take *im*: **im Winter**, **im Sommer**."
+      - type: figure
+        image: images/weather-seasons-card.svg
+        alt:
+          de: "Vier Jahreszeitenkarten (Frühling, Sommer, Herbst, Winter) mit typischen Wettersymbolen und Temperaturen."
+          en: "Four season cards (Frühling, Sommer, Herbst, Winter) with typical weather symbols and temperatures."
+        caption:
+          de: "Peters Lindenberg-Heft: Alle vier Jahreszeiten sind maskulin (der) und stehen mit im."
+          en: "Peter's Notebook: all four seasons are masculine (der) and use im."
+        source: { de: "Eigene Zeichnung", en: "Own drawing" }
+        licence: CC0-1.0
       - type: vocabulary
         caption:
           de: "Jahreszeiten, Wetter und Farben"
@@ -64,6 +74,45 @@ blocks:
         explanation:
           de: "Das Jahr verläuft von Frühling (März–Mai) über Sommer und Herbst bis zum Winter (Dezember–Februar)."
           en: "The cycle runs from Frühling (March–May) through Sommer and Herbst to Winter (December–February)."
+      - type: matching
+        id: farben-zuordnen
+        text:
+          de: "Ordne die deutschen Farben ihren englischen Bedeutungen zu."
+          en: "Match the German colors to their English meanings."
+        pairs:
+          - left: { de: gelb, en: gelb }
+            right: { de: yellow, en: yellow }
+          - left: { de: grau, en: grau }
+            right: { de: gray, en: gray }
+          - left: { de: schwarz, en: schwarz }
+            right: { de: black, en: black }
+          - left: { de: weiß, en: weiß }
+            right: { de: white, en: white }
+        explanation:
+          de: "Farbadjektive werden im Deutschen kleingeschrieben: gelb, grau, schwarz, weiß."
+          en: "Color adjectives are lowercase in German: gelb, grau, schwarz, weiß."
+      - type: single-choice
+        id: wetter-kleidung-wahl
+        text:
+          de: "Morgens um 7:30 Uhr sagt das Radio: Es ist heute kühl, windig und es regnet. Was braucht Peter für den Schulweg mit dem Fahrrad?"
+          en: "At 7:30 a.m. the radio says: Es ist heute kühl, windig und es regnet. What does Peter need for cycling to school?"
+        options:
+          - text: { de: "Eine Regenjacke", en: "A rain jacket (Regenjacke)" }
+            correct: true
+            info: { de: "Genau: Es ist kühl, windig und es regnet.", en: "Exactly: it is cool, windy, and raining." }
+          - text: { de: "Sonnenbrille und T-Shirt", en: "Sunglasses and a T-shirt" }
+            correct: false
+            info: { de: "Das passt zu heißem, sonnigem Sommerwetter.", en: "That fits hot, sunny summer weather." }
+          - text: { de: "Schlittschuhe für Schnee und Eis", en: "Ice skates for snow and ice" }
+            correct: false
+            info:
+              {
+                de: "Im Wetterbericht steht es regnet, nicht es schneit.",
+                en: "The forecast says es regnet (raining), not es schneit (snowing).",
+              }
+        explanation:
+          de: "Mit 'kühl', 'windig' und 'es regnet' erkennst du sofort typisches Herbst- oder Regenwetter."
+          en: "With 'kühl', 'windig', and 'es regnet', you recognize typical cool, rainy weather right away."
       - type: language-task
         id: wetter-saetze
         languages: { source: en, target: de }

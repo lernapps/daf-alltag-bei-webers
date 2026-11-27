@@ -17,6 +17,16 @@ blocks:
         text:
           de: "Peter lernt schnell drei typische Regeln für das Zusammenleben in Deutschland kennen: **Ruhezeiten** (Nachtruhe ab 22 Uhr und ganztägige Sonntagsruhe – kein Rasenmähen, kein Bohren!), **Stoßlüften** (Fenster kurz ganz öffnen statt dauerhaft kippen) und **Mülltrennung**."
           en: "Peter quickly learns three typical rules of everyday housing in Germany: **Ruhezeiten** (quiet hours from 10 p.m. and all day Sunday — no lawnmowing or drilling!), **Stoßlüften** (opening windows wide briefly rather than leaving them tilted), and **Mülltrennung** (waste separation)."
+      - type: figure
+        image: images/recycling-bins-card.svg
+        alt:
+          de: "Übersicht der vier Mülltonnen in Deutschland: Gelb (Verpackungen), Blau (Altpapier), Braun (Biomüll), Schwarz (Restmüll) plus Altglascontainer."
+          en: "Overview of Germany's four waste bins: yellow (packaging), blue (paper), brown (organic), black (residual) plus street glass containers."
+        caption:
+          de: "Peters Lindenberg-Heft: Welche Tonne wofür gedacht ist."
+          en: "Peter's Notebook: which bin is for what."
+        source: { de: "Eigene Zeichnung", en: "Own drawing" }
+        licence: CC0-1.0
       - type: table
         caption:
           de: "Mülltrennung in Lindenberg (typisch für Deutschland)"
@@ -116,8 +126,8 @@ blocks:
               de: "Stimmt! Auf den Containern stehen Einwurfzeiten (meist Mo–Sa 7–20 Uhr), sonntags ist es wegen des Lärms verboten."
               en: "True! Glass containers post drop-off hours (usually Mon–Sat 7 a.m.–8 p.m.); Sundays are prohibited due to noise."
           - text:
-              de: "Mit der Gastfamilie Kaffee und Kuchen im Wohnzimmer genießen."
-              en: "Enjoying coffee and cake in the living room with the host family."
+              de: "Mit Familie Weber Kaffee und Kuchen im Wohnzimmer genießen."
+              en: "Enjoying coffee and cake in the living room with the Webers."
             correct: false
             info:
               de: "Normale Gespräche in Zimmerlautstärke sind natürlich jederzeit erlaubt."
@@ -125,3 +135,32 @@ blocks:
         explanation:
           de: "Die Sonntagsruhe schützt vor Lärm wie Rasenmähen, Bohren und Altglas-Einwerfen."
           en: "German Sunday quiet hours protect neighbors from loud noise like lawnmowing, drilling, and glass-container drop-offs."
+      - type: true-false
+        id: stosslueften-check
+        text:
+          de: "Beim Stoßlüften öffnet man die Fenster kurz ganz weit, statt sie den ganzen Tag gekippt zu lassen."
+          en: "With Stoßlüften, you open the windows wide for a short time instead of leaving them tilted all day."
+        answer: true
+        explanation:
+          de: "Richtig! Kurzes Stoßlüften tauscht die Luft schnell aus und spart Heizenergie."
+          en: "True! Short Stoßlüften exchanges stale air quickly and saves heating energy."
+      - type: language-task
+        id: hausordnung-luecken
+        languages: { source: en, target: de }
+        mode: gap
+        task:
+          de: "Ergänze die fehlenden Wörter zu Wohnregeln in Deutschland."
+          en: "Fill in the missing words about housing rules in Germany."
+        items:
+          - source: "The house rules hang in the stairwell."
+            target: "Die [Hausordnung] hängt im Treppenhaus."
+          - source: "Night quiet hours start at 10 p.m."
+            target: "Die [Nachtruhe] beginnt um 22 Uhr."
+          - source: "Cardboard goes into the blue bin."
+            target: "Karton gehört in die [Blaue] Tonne."
+        form:
+          case: hint
+          punctuation: ok
+        explanation:
+          de: "Hausordnung, Nachtruhe und Mülltrennung begegnen dir in fast jedem Wohnhaus in Deutschland."
+          en: "Hausordnung, Nachtruhe, and Mülltrennung appear in almost every residential building in Germany."

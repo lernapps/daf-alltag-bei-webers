@@ -19,25 +19,25 @@ blocks:
           en: "In Lindenberg, Peter handles short conversations at the bakery, café, or on the street using the same three-step pattern: **1. Greet**, **2. State your request or question**, **3. Pay and say goodbye**."
       - type: example
         title:
-          de: "Mini-Dialog im Café Lindenberg"
-          en: "Mini-Dialogue at Café Lindenberg"
+          de: "Mini-Dialog im Eiscafé Lindenberg"
+          en: "Mini-Dialogue at Eiscafé Lindenberg"
         blocks:
           - type: text
             text:
               de: |
-                - **Bedienung:** Guten Tag! Was möchten Sie gern?
-                - **Peter:** Guten Tag! Ich hätte gern einen Apfelsaft und ein Stück Käsekuchen, bitte.
-                - **Bedienung:** Gern! Sonst noch etwas?
+                - **Verkäufer:** Guten Tag! Was möchtest du gern?
+                - **Peter:** Guten Tag! Ich hätte gern einen Apfelsaft und zwei Kugeln Eis, bitte.
+                - **Verkäufer:** Gern! Sonst noch etwas?
                 - **Peter:** Nein, danke. Was kostet das zusammen?
-                - **Bedienung:** Das macht 6,80 €.
-                - **Peter:** Hier sind 7,50 €, stimmt so. Vielen Dank und auf Wiedersehen!
+                - **Verkäufer:** Das macht 4,50 €.
+                - **Peter:** Hier sind 5 €, bitte schön. Vielen Dank und tschüss!
               en: |
-                - **Server:** Guten Tag! Was möchten Sie gern? (*Good day! What would you like?*)
-                - **Peter:** Guten Tag! Ich hätte gern einen Apfelsaft und ein Stück Käsekuchen, bitte. (*I would like an apple juice and a slice of cheesecake, please.*)
+                - **Server:** Guten Tag! Was möchtest du gern? (*Hello! What would you like?*)
+                - **Peter:** Guten Tag! Ich hätte gern einen Apfelsaft und zwei Kugeln Eis, bitte. (*I would like an apple juice and two scoops of ice cream, please.*)
                 - **Server:** Gern! Sonst noch etwas? (*Gladly! Anything else?*)
                 - **Peter:** Nein, danke. Was kostet das zusammen? (*No, thank you. How much is that together?*)
-                - **Server:** Das macht 6,80 €. (*That comes to €6.80.*)
-                - **Peter:** Hier sind 7,50 €, stimmt so. Vielen Dank und auf Wiedersehen! (*Here is €7.50, keep the change. Thank you and goodbye!*)
+                - **Server:** Das macht 4,50 €. (*That comes to €4.50.*)
+                - **Peter:** Hier sind 5 €, bitte schön. Vielen Dank und tschüss! (*Here is €5. Thank you and bye!*)
       - type: note
         title:
           de: "Wenn du etwas nicht verstehst"
@@ -75,8 +75,8 @@ blocks:
       - type: single-choice
         id: nachfragen-dialog
         text:
-          de: "Die Apothekerin spricht sehr schnell und Peter versteht den Preis nicht. Was sagt er am besten?"
-          en: "The pharmacist speaks very quickly and Peter misses the price. What is the best thing to say?"
+          de: "Die Verkäuferin spricht sehr schnell und Peter versteht den Preis nicht. Was sagt er am besten?"
+          en: "The shop assistant speaks very quickly and Peter misses the price. What is the best thing to say?"
         options:
           - text:
               de: "Entschuldigung, können Sie das bitte noch einmal langsamer sagen?"
@@ -90,8 +90,8 @@ blocks:
               en: "Guten Appetit! Ich habe zwei Geschwister."
             correct: false
             info:
-              de: "Das passt weder zur Situation in der Apotheke noch zu deiner Frage nach dem Preis."
-              en: "That fits neither the pharmacy context nor your question about the price."
+              de: "Das passt weder zur Situation im Laden noch zu deiner Frage nach dem Preis."
+              en: "That fits neither the shop context nor your question about the price."
           - text:
               de: "Tschüss, das macht nichts!"
               en: "Tschüss, das macht nichts!"
@@ -102,3 +102,40 @@ blocks:
         explanation:
           de: "Mit 'Entschuldigung, können Sie das bitte wiederholen / langsamer sagen?' bleibst du in jedem Alltagsgespräch handlungsfähig."
           en: "With 'Entschuldigung, können Sie das bitte wiederholen / langsamer sagen?', you stay in control of any everyday conversation."
+      - type: matching
+        id: dialog-saetze-zuordnen
+        text:
+          de: "Ordne jeden Satz der passenden Situation im Laden zu."
+          en: "Match each phrase to its role in a shop dialogue."
+        pairs:
+          - left: { de: "Ich hätte gern eine Brezel, bitte.", en: "Ich hätte gern eine Brezel, bitte." }
+            right: { de: "Wunsch nennen", en: "Stating what you want" }
+          - left: { de: "Sonst noch etwas?", en: "Sonst noch etwas?" }
+            right: { de: "Rückfrage der Verkäuferin", en: "Shop assistant asking if you need more" }
+          - left: { de: "Was kostet das zusammen?", en: "Was kostet das zusammen?" }
+            right: { de: "Nach dem Gesamtpreis fragen", en: "Asking for the total price" }
+          - left: { de: "Sprechen Sie bitte etwas langsamer?", en: "Sprechen Sie bitte etwas langsamer?" }
+            right: { de: "Höflich nachfragen", en: "Politely asking someone to slow down" }
+        explanation:
+          de: "Diese vier Redemittel decken fast jedes kurze Einkaufsgespräch auf A1 ab."
+          en: "These four phrases cover almost every short shopping dialogue at A1."
+      - type: language-task
+        id: dialog-luecken
+        languages: { source: en, target: de }
+        mode: gap
+        task:
+          de: "Ergänze Peters Sätze am Kiosk in Lindenberg."
+          en: "Complete Peter's sentences at the Lindenberg kiosk."
+        items:
+          - source: "I would like an apple juice, please."
+            target: "Ich [hätte] gern einen Apfelsaft, bitte."
+          - source: "How much does that cost together?"
+            target: "Was [kostet] das zusammen?"
+          - source: "Excuse me, could you please repeat that?"
+            target: "Entschuldigung, können Sie das bitte [wiederholen]?"
+        form:
+          case: hint
+          punctuation: ok
+        explanation:
+          de: "Mit 'Ich hätte gern …', 'Was kostet das zusammen?' und '… bitte wiederholen?' bestellst du höflich und sicher."
+          en: "With 'Ich hätte gern …', 'Was kostet das zusammen?', and '… bitte wiederholen?', you order politely and confidently."
