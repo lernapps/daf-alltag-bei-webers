@@ -20,22 +20,22 @@ blocks:
       - type: figure
         image: images/meals-bakery-card.svg
         alt:
-          de: "Übersicht über die vier deutschen Mahlzeiten (Frühstück, warmes Mittagessen, Kaffee und Kuchen, kaltes Abendbrot) sowie ein Beispiel fürs Aufrunden im Café (18,40 € auf 20 €)."
-          en: "Overview of the four German meal times (breakfast, warm lunch, coffee and cake, cold Abendbrot) plus a café rounding example (€18.40 rounded to €20)."
+          de: "Übersicht über die vier deutschen Mahlzeiten (Frühstück, warmes Mittagessen, Kaffee und Kuchen, kaltes Abendbrot) sowie ein Beispiel im Eiscafé (Zwei Kugeln Eis, bitte – 3,00 €)."
+          en: "Overview of the four German meal times (breakfast, warm lunch, coffee and cake, cold Abendbrot) plus an ice-cream counter example (Zwei Kugeln Eis, bitte — €3.00)."
         caption:
-          de: "Peters Lindenberg-Heft: Tageszeiten fürs Essen und wie Erwachsene im Café aufrunden."
-          en: "Peter's Notebook: German meal times and how adults round up a café bill."
+          de: "Peters Lindenberg-Heft: Deutsche Mahlzeiten und Bestellen an der Eistheke."
+          en: "Peter's Notebook: German meal times and ordering at an ice-cream counter."
         source: { de: "Eigene Zeichnung", en: "Own drawing" }
         licence: CC0-1.0
       - type: note
         title:
-          de: "Bezahlen im Café: Zusammen oder getrennt?"
-          en: "Paying at a Café: Together or Separate?"
+          de: "Bäckerei, Eistheke und Café"
+          en: "Bakery, Ice-Cream Counter, and Café"
         blocks:
           - type: text
             text:
-              de: "Die Bedienung fragt oft: **„Zusammen oder getrennt?“** (*Together or separate?*). Wenn die Rechnung 18,40 € beträgt und Herr Weber 20 € gibt, sagt er direkt beim Bezahlen: **„Machen Sie zwanzig, bitte.“** oder **„Stimmt so.“** – man lässt Trinkgeld in Deutschland selten erst nachher auf dem Tisch liegen. An der Bäckerei- oder Eistheke gibt man dagegen normalerweise kein Trinkgeld."
-              en: "The server often asks: **„Zusammen oder getrennt?“** (*Together or separate?*). If the bill is €18.40 and Herr Weber hands over €20, he says directly when paying: **„Machen Sie zwanzig, bitte.“** (*Make it twenty*) or **„Stimmt so.“** (*Keep the change*) — people rarely leave a tip on the table afterward. At a bakery or ice-cream counter, you normally do not tip."
+              de: "An der Bäckerei- oder Eistheke zahlst du einfach den genauen Preis (kein Trinkgeld). Im Café oder Restaurant fragen Bedienungen oft **„Zusammen oder getrennt?“** (*Together or separate?*) – Erwachsene runden dort die Rechnung oft direkt beim Bezahlen leicht auf."
+              en: "At a bakery or ice-cream counter, you simply pay the exact price (no tip). At a sit-down café or restaurant, servers often ask **„Zusammen oder getrennt?“** (*Together or separate?*) — adults often round the bill up slightly when paying."
   - type: section
     id: uebung
     title:
@@ -43,35 +43,35 @@ blocks:
       en: Practice
     blocks:
       - type: single-choice
-        id: trinkgeld-verhalten
+        id: abendbrot-verhalten
         text:
-          de: "Herr Weber lädt Peter und Lukas nach dem Fußballspiel ins Café Lindenberg ein. Die Rechnung beträgt 13,50 €, und Herr Weber möchte 15 € inklusive Trinkgeld zahlen. Was sagt er zur Bedienung?"
-          en: "Herr Weber treats Peter and Lukas to Café Lindenberg after soccer practice. The bill is €13.50, and Herr Weber wants to pay €15 including tip. What does he say to the server?"
+          de: "Um 18:30 Uhr lädt Familie Weber Peter zum Abendbrot ein. Was steht typischerweise auf dem Tisch?"
+          en: "At 6:30 p.m., the Webers invite Peter for Abendbrot. What is typically on the table?"
         options:
           - text:
-              de: "„Fünfzehn Euro, bitte.“ (und gibt den Schein direkt beim Bezahlen)"
-              en: "„Fünfzehn Euro, bitte.“ (handing over the note directly when paying)"
+              de: "Brot oder Brötchen mit Käse, Aufschnitt und geschnittenem Gemüse."
+              en: "Bread or rolls with cheese, cold cuts, and sliced vegetables."
             correct: true
             info:
-              de: "Genau so macht man es in Deutschland: den neuen Gesamtbetrag direkt beim Bezahlen nennen."
-              en: "That is the standard custom in Germany: state the new total directly as you pay."
+              de: "Genau! Klassisches deutsches Abendbrot ist eine kalte Mahlzeit mit Brot und Belag."
+              en: "Exactly! Traditional German Abendbrot is a cold meal with bread and toppings."
           - text:
-              de: "Er zahlt genau 13,50 € und lässt das Kleingeld still auf dem Tisch liegen."
-              en: "He pays exactly €13.50 and silently leaves coins on the table afterward."
+              de: "Immer ein warmes Drei-Gänge-Menü mit Suppe und Braten."
+              en: "Always a hot three-course dinner with soup and roast."
             correct: false
             info:
-              de: "In Deutschland rundet man den Betrag direkt im Gespräch mit der Bedienung auf, statt Geld unkommentiert liegen zu lassen."
-              en: "In Germany, you round up directly with the server rather than leaving coins silently on the table."
+              de: "Die warme Hauptmahlzeit gibt es in Deutschland oft mittags, nicht unbedingt abends."
+              en: "The warm main meal in Germany is often eaten at lunchtime rather than in the evening."
           - text:
-              de: "Er gibt 25 € Trinkgeld, weil 100 % in Deutschland üblich sind."
-              en: "He tips €25, because 100% is customary in Germany."
+              de: "Nur Kuchen und Kaffee wie am Nachmittag."
+              en: "Only cake and coffee like in the afternoon."
             correct: false
             info:
-              de: "Üblich sind in Deutschland etwa 5–10 % (bei kleinen Beträgen einfach auf den nächsten runden Euro)."
-              en: "Customary tipping in Germany is around 5–10% (or rounding up to the next clean euro for small bills)."
+              de: "Kaffee und Kuchen gehören zum Nachmittag (etwa 15–17 Uhr), nicht zum Abendbrot."
+              en: "Kaffee und Kuchen is an afternoon tradition (around 3–5 p.m.), not Abendbrot."
         explanation:
-          de: "Beim Bezahlen im Café oder Restaurant nennt man direkt die aufgerundete Endsumme (ca. 5–10 % Trinkgeld)."
-          en: "When paying at a café or restaurant in Germany, you state the rounded-up total directly (about 5–10% tip)."
+          de: "In vielen deutschen Familien gibt es mittags eine warme Mahlzeit und abends kaltes Abendbrot."
+          en: "In many German families, lunch is warm and Abendbrot in the evening is a cold bread meal."
       - type: matching
         id: mahlzeiten-zuordnen
         text:

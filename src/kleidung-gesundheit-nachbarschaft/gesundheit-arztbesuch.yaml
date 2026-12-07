@@ -15,8 +15,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Peters Erkältung wird schlimmer: Er hat **Husten**, **Schnupfen** und leichtes **Fieber**. Frau Weber ruft in der **Arztpraxis** an und macht einen **Termin**. Peter nimmt seine **Versichertenkarte** mit – danach holt er in der **Apotheke** Medikamente auf **Rezept**."
-          en: "Peter's cold gets worse: he has a **Husten** (cough), **Schnupfen** (runny nose), and a slight **Fieber** (fever). Frau Weber calls the **Arztpraxis** (doctor's office) to book a **Termin** (appointment). Peter brings his **Versichertenkarte** (health insurance card), then picks up his medication with a **Rezept** (prescription) at the **Apotheke** (pharmacy)."
+          de: "Peters Erkältung wird schlimmer: Er hat **Husten**, **Schnupfen** und leichtes **Fieber**. Peters Mutter ruft in der **Arztpraxis** an und macht einen **Termin**. Zusammen bringen sie Peters **Versichertenkarte** mit – danach holen sie in der **Apotheke** den Hustensaft auf **Rezept** ab."
+          en: "Peter's cold gets worse: he has a **Husten** (cough), **Schnupfen** (runny nose), and a slight **Fieber** (fever). Peter's mother calls the **Arztpraxis** (doctor's office) to book a **Termin** (appointment). Together they bring Peter's **Versichertenkarte** (health insurance card), then pick up his cough syrup with a **Rezept** (prescription) at the **Apotheke** (pharmacy)."
       - type: vocabulary
         caption:
           de: "Symptome, Arztbesuch und Apotheke"
@@ -55,13 +55,13 @@ blocks:
           - type: text
             text:
               de: |
-                - **„Nehmen Sie die Tabletten dreimal täglich nach dem Essen.“** (*Take the tablets three times a day after meals.*)
-                - **„Bleiben Sie drei Tage im Bett und trinken Sie viel Tee.“** (*Stay in bed for three days and drink lots of tea.*)
-                - **„Hier ist Ihre Krankschreibung für die Schule.“** (*Here is your sick note for school.*)
+                - **„Nimm den Hustensaft dreimal täglich nach dem Essen.“** (*Take the cough syrup three times a day after meals.*)
+                - **„Bleib drei Tage im Bett und trink viel Tee.“** (*Stay in bed for three days and drink lots of tea.*)
+                - **„Hier ist die Krankschreibung für die Schule.“** (*Here is the sick note for school.*)
               en: |
-                - **„Nehmen Sie die Tabletten dreimal täglich nach dem Essen.“** (*Take the tablets three times a day after meals.*)
-                - **„Bleiben Sie drei Tage im Bett und trinken Sie viel Tee.“** (*Stay in bed for three days and drink lots of tea.*)
-                - **„Hier ist Ihre Krankschreibung für die Schule.“** (*Here is your sick note for school.*)
+                - **„Nimm den Hustensaft dreimal täglich nach dem Essen.“** (*Take the cough syrup three times a day after meals.*)
+                - **„Bleib drei Tage im Bett und trink viel Tee.“** (*Stay in bed for three days and drink lots of tea.*)
+                - **„Hier ist die Krankschreibung für die Schule.“** (*Here is the sick note for school.*)
   - type: section
     id: uebung
     title:
