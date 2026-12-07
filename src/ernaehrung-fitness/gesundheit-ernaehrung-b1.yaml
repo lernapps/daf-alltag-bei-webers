@@ -1,0 +1,167 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Ernährung, Fitness und Wohlbefinden"
+  en: "Nutrition, Fitness, and Well-Being"
+description:
+  de: "Über ausgewogene Ernährung, Bewegung, Stressabbau und Gesundheitsvorsorge auf B1-Niveau sprechen."
+  en: "Talk about balanced nutrition, exercise, stress management, and everyday healthcare at B1 level."
+competencies: [gesundheit-ernaehrung-b1]
+blocks:
+  - type: section
+    id: lebensstil
+    title:
+      de: Peters und Minas Gesundheits-Bilanz
+      en: Peter and Mina's Health Check-In
+    blocks:
+      - type: text
+        text:
+          de: "Im Frühling vergleichen Peter und Lukas ihre Gewohnheiten in **Peters Lindenberg-Heft**: Lukas trainiert dreimal pro Woche im **Sportverein** und achtet auf **ausgewogene Ernährung**; Peter merkt vor Klassenarbeiten, wie sehr **Stress** und Schlafmangel die Konzentration drücken."
+          en: "In spring, Peter and Lukas compare habits in **Peter's Lindenberg Notebook**: Lukas trains three times a week at the local **sports club** (*Sportverein*) and pays attention to **balanced nutrition** (*ausgewogene Ernährung*); before exams, Peter notices how much **stress** and lack of sleep affect concentration."
+      - type: figure
+        image: images/health-balance-card.svg
+        alt:
+          de: "Vier Säulen der Gesundheit auf einer Karte: ausgewogene Ernährung, Bewegung im Sportverein, Entspannung gegen Stress und ausreichend Schlaf."
+          en: "Four pillars of health on one card: balanced nutrition, exercise at a sports club, relaxation against stress, and enough sleep."
+        caption:
+          de: "Peters Lindenberg-Heft: Vier Bausteine für Gesundheit und Wohlbefinden."
+          en: "Peter's Notebook: four building blocks for health and well-being."
+        source: { de: "Eigene Zeichnung", en: "Own drawing" }
+        licence: CC0-1.0
+      - type: vocabulary
+        caption:
+          de: "Wortschatz für Ernährung, Fitness und Stress (B1)"
+          en: "Vocabulary for nutrition, fitness, and stress (B1)"
+        languages: { source: en, target: de }
+        entries:
+          - target: die ausgewogene Ernährung
+            source: balanced nutrition
+            example:
+              {
+                target: "Eine ausgewogene Ernährung enthält viel Gemüse und Vollkorn.",
+                source: "A balanced diet includes plenty of vegetables and whole grains.",
+              }
+          - target: die Bewegung / der Sportverein
+            source: physical exercise / sports club
+          - target: der Stress / sich entspannen
+            source: stress / to relax
+            example:
+              { target: "Nach der Schule entspanne ich mich beim Joggen.", source: "After school I relax by jogging." }
+          - target: der Schlafmangel / ausreichend schlafen
+            source: lack of sleep / to get enough sleep
+          - target: die Pause / frisch kochen
+            source: break / to cook fresh meals
+            note:
+              de: "Regelmäßige Pausen ohne Handy helfen beim Abschalten vor Klassenarbeiten."
+              en: "Regular screen-free breaks help you switch off before exams."
+          - target: verzichten auf (+ Objekt)
+            source: to cut down on / do without
+            example:
+              {
+                target: "Ich versuche, auf zu viel Zucker zu verzichten.",
+                source: "I try to cut down on too much sugar.",
+              }
+      - type: table
+        caption:
+          de: "Argumente und Ratschläge auf B1 formulieren"
+          en: "Expressing arguments and advice at B1"
+        header:
+          - { de: Ziel, en: Purpose }
+          - { de: Redemittel (B1), en: Useful B1 Phrasing }
+        rows:
+          - - { de: Grund nennen, en: Giving a reason }
+            - {
+                de: "Es ist wichtig, sich regelmäßig zu bewegen, **weil** Bewegung Stress abbaut.",
+                en: "It is important to exercise regularly, **because** exercise reduces stress.",
+              }
+          - - { de: Folge nennen, en: Stating a consequence }
+            - {
+                de: "Ich schlafe oft zu wenig, **deshalb** bin ich morgens müde.",
+                en: "I often sleep too little, **therefore** I am tired in the morning.",
+              }
+          - - { de: Ratschlag geben, en: Giving advice }
+            - {
+                de: "An deiner Stelle **würde** ich öfter frisch kochen und Pausen machen.",
+                en: "In your place, I **would** cook fresh meals more often and take breaks.",
+              }
+  - type: section
+    id: uebung
+    title:
+      de: Übungen
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: b1-ratschlag-waehlen
+        text:
+          de: "Peter klagt vor einer schweren Mathearbeit: „Ich schaue abends zu lange aufs Handy, trinke viel Cola und kann nicht schlafen.“ Welcher B1-Ratschlag von Lukas passt sprachlich und inhaltlich am besten?"
+          en: "Before a tough math exam, Peter complains: „Ich schaue abends zu lange aufs Handy, trinke viel Cola und kann nicht schlafen.“ Which B1 advice from Lukas fits best?"
+        options:
+          - text:
+              de: "An deiner Stelle würde ich abends auf Cola verzichten und das Handy früher weglegen, weil Schlafmangel die Konzentration verschlechtert."
+              en: "An deiner Stelle würde ich abends auf Cola verzichten und das Handy früher weglegen, weil Schlafmangel die Konzentration verschlechtert."
+            correct: true
+            info:
+              de: "Starkes B1! Der Satz kombiniert die höfliche 'würde'-Form (Konjunktiv II), 'verzichten auf' und einen begründeten 'weil'-Nebensatz."
+              en: "Strong B1! It combines the polite 'would' form (Konjunktiv II), 'verzichten auf', and a 'weil' reason clause."
+          - text:
+              de: "Ich habe Kopfschmerzen und mein Bein tut weh."
+              en: "Ich habe Kopfschmerzen und mein Bein tut weh."
+            correct: false
+            info:
+              de: "Das beschreibt eigene A1-Symptome, gibt aber keinen Ratschlag zu Peters Stressproblem."
+              en: "That describes personal A1 symptoms rather than giving advice on Peter's stress."
+          - text:
+              de: "Trink noch mehr Cola und bleib bis zwei Uhr wach, deshalb wirst du sofort entspannt."
+              en: "Trink noch mehr Cola und bleib bis zwei Uhr wach, deshalb wirst du sofort entspannt."
+            correct: false
+            info:
+              de: "Inhaltlich falsch: Zu viel Cola und wenig Schlaf verstärken Unruhe statt zu entspannen."
+              en: "Factually wrong: too much cola and too little sleep worsen restlessness rather than helping you relax."
+        explanation:
+          de: "Auf B1-Niveau verbindest du Empfehlungen ('An deiner Stelle würde ich …') mit klaren Begründungen ('weil …', 'deshalb …')."
+          en: "At B1 level, you combine recommendations ('An deiner Stelle würde ich …') with clear reasons ('weil …', 'deshalb …')."
+      - type: matching
+        id: b1-gesundheit-zuordnen
+        text:
+          de: "Ordne die deutschen B1-Begriffe ihren englischen Bedeutungen zu."
+          en: "Match the German B1 health terms to their English meanings."
+        pairs:
+          - left: { de: die ausgewogene Ernährung, en: die ausgewogene Ernährung }
+            right: { de: balanced nutrition, en: balanced nutrition }
+          - left: { de: der Schlafmangel, en: der Schlafmangel }
+            right: { de: lack of sleep, en: lack of sleep }
+          - left: { de: die Pause, en: die Pause }
+            right: { de: break, en: break }
+          - left: { de: sich entspannen, en: sich entspannen }
+            right: { de: to relax, en: to relax }
+        explanation:
+          de: "Diese vier Begriffe helfen dir, über Lebensstil, Schlaf und Pausen auf B1 zu sprechen."
+          en: "These four terms help you discuss lifestyle, sleep, and breaks at B1."
+      - type: true-false
+        id: b1-bewegung-check
+        text:
+          de: "Regelmäßige Bewegung im Sportverein oder draußen hilft dabei, Stress abzubauen."
+          en: "Regular exercise at a sports club or outdoors helps reduce stress."
+        answer: true
+        explanation:
+          de: "Richtig! Bewegung baut Stress ab und hilft, abends besser zu schlafen."
+          en: "True! Exercise reduces stress and helps you sleep better at night."
+      - type: language-task
+        id: b1-gesundheit-luecken
+        languages: { source: en, target: de }
+        mode: gap
+        task:
+          de: "Ergänze Peters B1-Reflexion über gesunden Alltag in Lindenberg."
+          en: "Complete Peter's B1 reflection on healthy everyday life in Lindenberg."
+        items:
+          - source: "I try to cut down on too much sugar."
+            target: "Ich versuche, auf zu viel Zucker zu [verzichten]."
+          - source: "Regular exercise reduces stress."
+            target: "Regelmäßige [Bewegung] baut [Stress] ab."
+          - source: "After school I relax at the sports club."
+            target: "Nach der Schule entspanne ich mich im [Sportverein]."
+        hint:
+          de: "Achte auf Großschreibung bei Nomen (Bewegung, Stress, Sportverein) und Kleinschreibung beim Verb 'verzichten'."
+          en: "Capitalize nouns (Bewegung, Stress, Sportverein) and keep the verb 'verzichten' lowercase."
+        explanation:
+          de: "Mit 'verzichten auf', 'Bewegung', 'Stress abbauen' und 'Sportverein' kannst du Gesundheitsthemen auf B1 klar diskutieren."
+          en: "Using 'verzichten auf', 'Bewegung', 'Stress abbauen', and 'Sportverein' lets you discuss health topics clearly at B1."

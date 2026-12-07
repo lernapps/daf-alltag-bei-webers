@@ -1,0 +1,148 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Esskultur und Mahlzeiten
+  en: Food Culture and Meals
+description:
+  de: "Typische Essenszeiten, Bäckereien, Cafés sowie Trinkgeld- und Bezahlgewohnheiten in Deutschland beschreiben."
+  en: "Describe typical meal times, bakeries, cafés, and restaurant customs such as tipping and paying in Germany."
+competencies: [esskultur-mahlzeiten]
+blocks:
+  - type: section
+    id: mahlzeiten
+    title:
+      de: Frühstück, Mittagessen und Abendbrot
+      en: Breakfast, Lunch, and Abendbrot
+    blocks:
+      - type: text
+        text:
+          de: "Nach dieser Seite kennst du typische deutsche Mahlzeiten und weißt, wie man in Bäckereien und Cafés bezahlt. Peter staunt an seinem ersten Sonntag bei Familie Weber: Die warme Hauptmahlzeit gibt es oft **mittags**, während man abends häufig kaltes **Abendbrot** isst – Brot oder Brötchen mit Käse, Wurst und Rohkost. Nachmittags gibt es oft **Kaffee und Kuchen**."
+          en: "After this page you know typical German meal times and how paying works in bakeries and cafés. Peter is surprised on his first Sunday with the Webers: the warm main meal is often eaten at **lunchtime**, while dinner is traditionally a cold **Abendbrot** — bread or rolls with cheese, cold cuts, and sliced vegetables. In the afternoon, families often enjoy **Kaffee und Kuchen** (coffee and cake)."
+      - type: figure
+        image: images/meals-bakery-card.svg
+        alt:
+          de: "Übersicht über die vier deutschen Mahlzeiten (Frühstück, warmes Mittagessen, Kaffee und Kuchen, kaltes Abendbrot) sowie ein Beispiel im Eiscafé (Zwei Kugeln Eis, bitte – 3,00 €)."
+          en: "Overview of the four German meal times (breakfast, warm lunch, coffee and cake, cold Abendbrot) plus an ice-cream counter example (Zwei Kugeln Eis, bitte — €3.00)."
+        caption:
+          de: "Peters Lindenberg-Heft: Deutsche Mahlzeiten und Bestellen an der Eistheke."
+          en: "Peter's Notebook: German meal times and ordering at an ice-cream counter."
+        source: { de: "Eigene Zeichnung", en: "Own drawing" }
+        licence: CC0-1.0
+      - type: note
+        title:
+          de: "Bäckerei, Eistheke und Café"
+          en: "Bakery, Ice-Cream Counter, and Café"
+        blocks:
+          - type: text
+            text:
+              de: "An der Bäckerei- oder Eistheke zahlst du einfach den genauen Preis (kein Trinkgeld). Im Café oder Restaurant fragen Bedienungen oft **„Zusammen oder getrennt?“** (*Together or separate?*) – Erwachsene runden dort die Rechnung oft direkt beim Bezahlen leicht auf."
+              en: "At a bakery or ice-cream counter, you simply pay the exact price (no tip). At a sit-down café or restaurant, servers often ask **„Zusammen oder getrennt?“** (*Together or separate?*) — adults often round the bill up slightly when paying."
+  - type: section
+    id: uebung
+    title:
+      de: Übungen
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: abendbrot-verhalten
+        text:
+          de: "Um 18:30 Uhr lädt Familie Weber Peter zum Abendbrot ein. Was steht typischerweise auf dem Tisch?"
+          en: "At 6:30 p.m., the Webers invite Peter for Abendbrot. What is typically on the table?"
+        options:
+          - text:
+              de: "Brot oder Brötchen mit Käse, Aufschnitt und geschnittenem Gemüse."
+              en: "Bread or rolls with cheese, cold cuts, and sliced vegetables."
+            correct: true
+            info:
+              de: "Genau! Klassisches deutsches Abendbrot ist eine kalte Mahlzeit mit Brot und Belag."
+              en: "Exactly! Traditional German Abendbrot is a cold meal with bread and toppings."
+          - text:
+              de: "Immer ein warmes Drei-Gänge-Menü mit Suppe und Braten."
+              en: "Always a hot three-course dinner with soup and roast."
+            correct: false
+            info:
+              de: "Die warme Hauptmahlzeit gibt es in Deutschland oft mittags, nicht unbedingt abends."
+              en: "The warm main meal in Germany is often eaten at lunchtime rather than in the evening."
+          - text:
+              de: "Nur Kuchen und Kaffee wie am Nachmittag."
+              en: "Only cake and coffee like in the afternoon."
+            correct: false
+            info:
+              de: "Kaffee und Kuchen gehören zum Nachmittag (etwa 15–17 Uhr), nicht zum Abendbrot."
+              en: "Kaffee und Kuchen is an afternoon tradition (around 3–5 p.m.), not Abendbrot."
+        explanation:
+          de: "In vielen deutschen Familien gibt es mittags eine warme Mahlzeit und abends kaltes Abendbrot."
+          en: "In many German families, lunch is warm and Abendbrot in the evening is a cold bread meal."
+      - type: matching
+        id: mahlzeiten-zuordnen
+        text:
+          de: "Ordne jede deutsche Mahlzeit oder Formel ihrer passenden Beschreibung zu."
+          en: "Match each German meal or dining phrase to its description."
+        pairs:
+          - left: { de: "das Abendbrot", en: "das Abendbrot" }
+            right: { de: "cold evening meal with bread and toppings", en: "cold evening meal with bread and toppings" }
+          - left: { de: "Kaffee und Kuchen", en: "Kaffee und Kuchen" }
+            right: { de: "afternoon cake tradition (3–5 p.m.)", en: "afternoon cake tradition (3–5 p.m.)" }
+          - left: { de: "Guten Appetit!", en: "Guten Appetit!" }
+            right: { de: "wish said right before eating", en: "wish said right before eating" }
+          - left: { de: "Getrennt, bitte.", en: "Getrennt, bitte." }
+            right: { de: "asking for separate bills", en: "asking for separate bills" }
+        explanation:
+          de: "Abendbrot, Kaffee und Kuchen, Guten Appetit und getrennte Rechnungen begegnen dir in Deutschland fast jede Woche."
+          en: "Abendbrot, Kaffee und Kuchen, Guten Appetit, and separate bills come up almost every week in Germany."
+      - type: multiple-choice
+        id: esskultur-fakten
+        text:
+          de: "Welche Aussagen über die Esskultur in Deutschland treffen zu?"
+          en: "Which statements about food culture in Germany are true?"
+        options:
+          - text:
+              de: "Vor dem Essen wünscht man einander „Guten Appetit!“."
+              en: "Before eating, people wish each other „Guten Appetit!“."
+            correct: true
+            info:
+              de: "Richtig! „Guten Appetit!“ ist die übliche Formel vor jeder Mahlzeit."
+              en: "Correct! „Guten Appetit!“ is the standard phrase before meals."
+          - text:
+              de: "Das Mittagessen ist traditionell oft die warme Hauptmahlzeit des Tages."
+              en: "Lunch (Mittagessen) is traditionally often the warm main meal of the day."
+            correct: true
+            info:
+              de: "Stimmt! Viele Kinder essen mittags warm in der Schulmensa oder zu Hause."
+              en: "True! Many kids eat a warm lunch at the school cafeteria or at home."
+          - text:
+              de: "Im Restaurant darf man niemals getrennt bezahlen."
+              en: "You are never allowed to pay separately in a restaurant."
+            correct: false
+            info:
+              de: "Im Gegenteil: Getrennt zu zahlen („Getrennt, bitte“) ist in Deutschland völlig normal."
+              en: "On the contrary: paying separately („Getrennt, bitte“) is completely normal in Germany."
+          - text:
+              de: "An einer Bäckerei- oder Eistheke muss man immer 20 % Trinkgeld geben."
+              en: "At a bakery or ice-cream counter, you must always tip 20%."
+            correct: false
+            info:
+              de: "Nein – an Theken (Bäckerei, Eisdiele) zahlt man einfach den genauen Preis ohne Trinkgeld."
+              en: "No — at counters (bakery, ice-cream shop), you simply pay the exact price with no tip."
+        explanation:
+          de: "Guten Appetit, warmes Mittagessen und getrennte Rechnungen gehören zum Alltag; an der Theke gibt es kein Pflicht-Trinkgeld."
+          en: "Saying Guten Appetit, warm lunch, and separate bills are everyday customs; counter shops do not expect a tip."
+      - type: language-task
+        id: eisdiele-taschengeld
+        languages: { source: en, target: de }
+        mode: choice
+        task:
+          de: "Peter holt sich nach der Schule von seinem Taschengeld ein Eis in der Eisdiele. Wähle die passende Formulierung."
+          en: "After school, Peter buys an ice cream with his pocket money at the ice-cream shop. Choose the right phrase."
+        items:
+          - cue: "I would like two scoops of ice cream, please."
+            target: "Ich hätte gern zwei Kugeln [Eis], bitte."
+            distractors: [["Abendbrot", "Trinkgeld"]]
+          - cue: "Before eating dinner together, everyone says: Enjoy your meal!"
+            target: "Vor dem Abendbrot sagen alle: Guten [Appetit]!"
+            distractors: [["Morgen", "Tag"]]
+          - cue: "Two friends want to pay for their own snacks: Separate, please."
+            target: "Zwei Freunde zahlen jeder selbst: [Getrennt], bitte."
+            distractors: [["Zusammen", "Kalt"]]
+        explanation:
+          de: "Super! Kapitel 1 ist geschafft – du kennst jetzt Familie, Zuhause, Tagesablauf, Einkaufen und Esskultur in Lindenberg."
+          en: "Great! Chapter 1 is complete — you now know family, home, daily routine, shopping, and meal customs in Lindenberg."

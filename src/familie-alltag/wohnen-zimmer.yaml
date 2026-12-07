@@ -1,0 +1,173 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Wohnen, Zimmer und Möbel"
+  en: "Home, Rooms, and Furniture"
+description:
+  de: "Zimmer, Möbel und wichtige Haushaltsgegenstände nennen, um eine Wohnung oder ein Haus zu beschreiben."
+  en: "Name rooms, furniture, and everyday household items to describe a home."
+competencies: [wohnen-zimmer]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: "Welcher Artikel passt zum Zimmer?"
+      en: "Which Article Fits the Room?"
+    blocks:
+      - type: text
+        text:
+          de: "Nach dieser Seite kannst du Zimmer und Möbel in einem Haus oder einer Wohnung auf Deutsch beschreiben. Peter zeichnet das neue Haus seiner Eltern in Lindenberg in sein Heft. Viele deutsche Raumwörter sind **zusammengesetzte Nomen** – und immer der **letzte Teil** bestimmt den Artikel (*das Zimmer* → *das Wohnzimmer*)."
+          en: "After this page you can describe rooms and furniture in a house or apartment in German. Peter draws his family's new house in Lindenberg in his notebook. Many German room words are **compound nouns** — and the **last part** always decides the article (*das Zimmer* → *das Wohnzimmer*)."
+      - type: single-choice
+        id: zimmer-artikel
+        text:
+          de: "Welcher Satz beschreibt Peters neues Zimmer in Lindenberg richtig?"
+          en: "Which sentence describes Peter's new room in Lindenberg accurately in German?"
+        options:
+          - text:
+              de: "In meinem Zimmer stehen ein Bett, ein Schreibtisch und ein Regal."
+              en: "In meinem Zimmer stehen ein Bett, ein Schreibtisch und ein Regal."
+            correct: true
+            info:
+              de: "Richtig! Alle drei Gegenstände sind typische Zimmermöbel mit dem passenden Artikel „ein“ (der/das)."
+              en: "Correct! All three items are typical bedroom furniture with the right article 'ein' (for der/das)."
+          - text:
+              de: "In meinem Zimmer stehen eine Küche, ein Flur und ein Haus."
+              en: "In meinem Zimmer stehen eine Küche, ein Flur und ein Haus."
+            correct: false
+            info:
+              de: "Küche, Flur und Haus sind Räume bzw. das Gebäude, keine Möbel in einem Zimmer."
+              en: "Küche, Flur, and Haus are rooms or the building itself, not furniture inside a room."
+          - text:
+              de: "In meinem Zimmer stehen eine Bett und eine Schreibtisch."
+              en: "In meinem Zimmer stehen eine Bett und eine Schreibtisch."
+            correct: false
+            info:
+              de: "Es heißt „das Bett“ (ein Bett) und „der Schreibtisch“ (ein Schreibtisch), nicht „eine“."
+              en: "It is 'das Bett' (ein Bett) and 'der Schreibtisch' (ein Schreibtisch), not 'eine'."
+        explanation:
+          de: "Für maskuline (der) und neutrale (das) Nomen lautet der unbestimmte Artikel „ein“, für feminine (die) Nomen „eine“."
+          en: "For masculine (der) and neuter (das) nouns, the indefinite article is 'ein'; for feminine (die) nouns, it is 'eine'."
+  - type: section
+    id: grundriss
+    title:
+      de: Der Grundriss in Lindenberg
+      en: The Floor Plan in Lindenberg
+    blocks:
+      - type: figure
+        image: images/lindenberg-floor-plan.svg
+        alt:
+          de: "Grundriss von Peters neuem Haus in Lindenberg: oben Kinderzimmer, Bad und Schlafzimmer; unten Wohnzimmer, Flur und Küche, farbig nach Artikel der, die, das markiert."
+          en: "Floor plan of Peter's new house in Lindenberg: upstairs bedroom, bathroom, and parents' bedroom; downstairs living room, hallway, and kitchen, color-coded by article der, die, das."
+        caption:
+          de: "Peters Lindenberg-Heft: Oben und unten im Haus – blau = der, rot = die, grün = das."
+          en: "Peter's Notebook: upstairs and downstairs — blue = der, red = die, green = das."
+        source: { de: "Eigene Zeichnung", en: "Own drawing" }
+        licence: CC0-1.0
+      - type: vocabulary
+        caption:
+          de: "Zimmer und Möbel im Haus"
+          en: "Rooms and furniture in the house"
+        languages: { source: en, target: de }
+        entries:
+          - target: die Wohnung / das Haus
+            source: apartment / house
+          - target: das Wohnzimmer
+            source: living room
+            example:
+              { target: "Im Wohnzimmer steht ein großes Sofa.", source: "In the living room there is a big sofa." }
+          - target: die Küche
+            source: kitchen
+            forms: ["die Küchen"]
+          - target: das Schlafzimmer
+            source: bedroom
+          - target: das Bad / das Badezimmer
+            source: bathroom
+          - target: der Flur
+            source: hallway
+          - target: das Bett
+            source: bed
+            forms: ["die Betten"]
+          - target: der Schreibtisch
+            source: desk
+            forms: ["die Schreibtische"]
+          - target: der Stuhl
+            source: chair
+            forms: ["die Stühle"]
+          - target: der Schrank
+            source: wardrobe / cupboard
+            forms: ["die Schränke"]
+          - target: das Regal
+            source: shelf / bookcase
+            forms: ["die Regale"]
+          - target: die Lampe
+            source: lamp
+            forms: ["die Lampen"]
+  - type: section
+    id: uebung
+    title:
+      de: Übungen
+      en: Practice
+    blocks:
+      - type: matching
+        id: raeume-zuordnen
+        text:
+          de: "Ordne jeden Raum und jedes Möbelstück seiner englischen Bedeutung zu."
+          en: "Match each room or piece of furniture to its English meaning."
+        pairs:
+          - left: { de: "der Flur", en: "der Flur" }
+            right: { de: "hallway", en: "hallway" }
+          - left: { de: "das Wohnzimmer", en: "das Wohnzimmer" }
+            right: { de: "living room", en: "living room" }
+          - left: { de: "der Stuhl", en: "der Stuhl" }
+            right: { de: "chair", en: "chair" }
+          - left: { de: "die Lampe", en: "die Lampe" }
+            right: { de: "lamp", en: "lamp" }
+        explanation:
+          de: "Lerne jedes Möbel- und Raumwort immer direkt mit seinem Artikel (der/die/das)."
+          en: "Always learn every room and furniture word together with its article (der/die/das)."
+      - type: language-task
+        id: moebel-luecken
+        languages: { source: en, target: de }
+        mode: choice
+        task:
+          de: "Wähle das passende deutsche Wort für Peters Grundriss."
+          en: "Choose the right German word for Peter's floor plan."
+        items:
+          - cue: "We cook in the kitchen."
+            target: "Wir kochen in der [Küche]."
+            distractors: [["Lampe", "Wohnung"]]
+          - cue: "Peter studies at the desk."
+            target: "Peter lernt am [Schreibtisch]."
+            distractors: [["Sofa", "Bett"]]
+          - cue: "The clothes are in the wardrobe."
+            target: "Die Kleidung ist im [Schrank]."
+            distractors: [["Stuhl", "Flur"]]
+          - cue: "The books are on the shelf."
+            target: "Die Bücher stehen im [Regal]."
+            distractors: [["Bad", "Tisch"]]
+        explanation:
+          de: "Küche (kitchen), Schreibtisch (desk), Schrank (wardrobe) und Regal (shelf) gehören zum Grundwortschatz fürs Wohnen."
+          en: "Küche (kitchen), Schreibtisch (desk), Schrank (wardrobe), and Regal (shelf) are core housing vocabulary."
+      - type: language-task
+        id: zimmer-schreiben
+        languages: { source: en, target: de }
+        mode: gap
+        task:
+          de: "Ergänze Lukas' Beschreibung von Webers Haus auf Deutsch."
+          en: "Complete Lukas's description of the Webers' house in German."
+        items:
+          - source: "My bed is next to the window."
+            target: "Mein [Bett] steht neben dem Fenster."
+          - source: "Downstairs there is a big living room."
+            target: "Unten gibt es ein großes [Wohnzimmer]."
+          - source: "Upstairs is the bathroom."
+            target: "Oben ist das [Bad]."
+        form:
+          case: hint
+          punctuation: ok
+        hint:
+          de: "Alle Zimmer- und Möbelwörter sind Nomen und beginnen im Deutschen groß."
+          en: "All room and furniture words are nouns and start with a capital letter in German."
+        explanation:
+          de: "Klasse! Du kannst jetzt Zimmer und Möbel sicher benennen. Auf der nächsten Seite plant Peter seinen Schultag in Lindenberg."
+          en: "Well done! You can now name rooms and furniture confidently. On the next page, Peter maps out his school day in Lindenberg."

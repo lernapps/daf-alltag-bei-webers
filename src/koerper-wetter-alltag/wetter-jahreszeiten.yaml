@@ -1,0 +1,135 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Wetter, Jahreszeiten und Farben"
+  en: "Weather, Seasons, and Colors"
+description:
+  de: "Farben, die vier Jahreszeiten und grundlegende Wetterbedingungen auf Deutsch benennen."
+  en: "Name colors, seasons, and basic weather conditions in German."
+competencies: [wetter-jahreszeiten]
+blocks:
+  - type: section
+    id: wetterkarte
+    title:
+      de: Der Wetter-und-Kleiderschrank auf der Tafel
+      en: The Weather-and-Wardrobe Closet on the Board
+    blocks:
+      - type: text
+        text:
+          de: "Jeden Morgen schaut Peter vor dem Radfahren zur Schule auf die **Wetterkarte** in seinem Lindenberg-Heft. Die vier **Jahreszeiten** sind alle maskulin (*der Frühling, der Sommer, der Herbst, der Winter*) – mit *im*: **im Winter**, **im Sommer**."
+          en: "Every morning before cycling to school, Peter checks the **weather card** in his Lindenberg Notebook. All four **seasons** are masculine (*der Frühling, der Sommer, der Herbst, der Winter*) — and take *im*: **im Winter**, **im Sommer**."
+      - type: figure
+        image: images/weather-seasons-card.svg
+        alt:
+          de: "Vier Jahreszeitenkarten (Frühling, Sommer, Herbst, Winter) mit typischen Wettersymbolen und Temperaturen."
+          en: "Four season cards (Frühling, Sommer, Herbst, Winter) with typical weather symbols and temperatures."
+        caption:
+          de: "Peters Lindenberg-Heft: Alle vier Jahreszeiten sind maskulin (der) und stehen mit im."
+          en: "Peter's Notebook: all four seasons are masculine (der) and use im."
+        source: { de: "Eigene Zeichnung", en: "Own drawing" }
+        licence: CC0-1.0
+      - type: vocabulary
+        caption:
+          de: "Jahreszeiten, Wetter und Farben"
+          en: "Seasons, weather, and colors"
+        languages: { source: en, target: de }
+        entries:
+          - target: der Frühling / der Sommer
+            source: spring / summer
+          - target: der Herbst / der Winter
+            source: autumn / winter
+          - target: die Sonne scheint
+            source: the sun is shining
+          - target: es regnet / es schneit
+            source: it is raining / it is snowing
+            example: { target: "Im Januar schneit es in Lindenberg.", source: "In January it snows in Lindenberg." }
+          - target: warm / heiß / kühl / kalt
+            source: warm / hot / cool / cold
+          - target: windig / bewölkt / sonnig
+            source: windy / cloudy / sunny
+          - target: blau / grün / rot / gelb
+            source: blue / green / red / yellow
+          - target: schwarz / weiß / grau / braun
+            source: black / white / gray / brown
+            example: { target: "Der Himmel ist heute grau.", source: "The sky is gray today." }
+  - type: section
+    id: uebung
+    title:
+      de: Übungen
+      en: Practice
+    blocks:
+      - type: ordering
+        id: jahreszeiten-reihenfolge
+        text:
+          de: "Ordne die vier Jahreszeiten im Kalenderjahr – beginne mit der Jahreszeit ab März."
+          en: "Put the four seasons in order through the year, starting with the season that begins in March."
+        items:
+          - de: der Frühling
+            en: der Frühling
+          - de: der Sommer
+            en: der Sommer
+          - de: der Herbst
+            en: der Herbst
+          - de: der Winter
+            en: der Winter
+        explanation:
+          de: "Das Jahr verläuft von Frühling (März–Mai) über Sommer und Herbst bis zum Winter (Dezember–Februar)."
+          en: "The cycle runs from Frühling (March–May) through Sommer and Herbst to Winter (December–February)."
+      - type: matching
+        id: farben-zuordnen
+        text:
+          de: "Ordne die deutschen Farben ihren englischen Bedeutungen zu."
+          en: "Match the German colors to their English meanings."
+        pairs:
+          - left: { de: gelb, en: gelb }
+            right: { de: yellow, en: yellow }
+          - left: { de: grau, en: grau }
+            right: { de: gray, en: gray }
+          - left: { de: schwarz, en: schwarz }
+            right: { de: black, en: black }
+          - left: { de: weiß, en: weiß }
+            right: { de: white, en: white }
+        explanation:
+          de: "Farbadjektive werden im Deutschen kleingeschrieben: gelb, grau, schwarz, weiß."
+          en: "Color adjectives are lowercase in German: gelb, grau, schwarz, weiß."
+      - type: single-choice
+        id: wetter-kleidung-wahl
+        text:
+          de: "Morgens um 7:30 Uhr sagt das Radio: Es ist heute kühl, windig und es regnet. Was braucht Peter für den Schulweg mit dem Fahrrad?"
+          en: "At 7:30 a.m. the radio says: Es ist heute kühl, windig und es regnet. What does Peter need for cycling to school?"
+        options:
+          - text: { de: "Eine Regenjacke", en: "A rain jacket (Regenjacke)" }
+            correct: true
+            info: { de: "Genau: Es ist kühl, windig und es regnet.", en: "Exactly: it is cool, windy, and raining." }
+          - text: { de: "Sonnenbrille und T-Shirt", en: "Sunglasses and a T-shirt" }
+            correct: false
+            info: { de: "Das passt zu heißem, sonnigem Sommerwetter.", en: "That fits hot, sunny summer weather." }
+          - text: { de: "Schlittschuhe für Schnee und Eis", en: "Ice skates for snow and ice" }
+            correct: false
+            info:
+              {
+                de: "Im Wetterbericht steht es regnet, nicht es schneit.",
+                en: "The forecast says es regnet (raining), not es schneit (snowing).",
+              }
+        explanation:
+          de: "Mit 'kühl', 'windig' und 'es regnet' erkennst du sofort typisches Herbst- oder Regenwetter."
+          en: "With 'kühl', 'windig', and 'es regnet', you recognize typical cool, rainy weather right away."
+      - type: language-task
+        id: wetter-saetze
+        languages: { source: en, target: de }
+        mode: gap
+        task:
+          de: "Ergänze Peters Wetterbericht für Lindenberg."
+          en: "Complete Peter's weather report for Lindenberg."
+        items:
+          - source: "Today it is raining and the sky is gray."
+            target: "Heute [regnet] es und der Himmel ist [grau]."
+          - source: "In January it is cold and it snows."
+            target: "Im Januar ist es kalt und es [schneit]."
+          - source: "In summer the sun shines and the sky is blue."
+            target: "Im Sommer scheint die [Sonne] und der Himmel ist [blau]."
+        hint:
+          de: "Verben wie 'regnet' und 'schneit' sowie Farben wie 'grau' und 'blau' werden kleingeschrieben; 'Sonne' ist ein Nomen."
+          en: "Verbs ('regnet', 'schneit') and colors ('grau', 'blau') are lowercase; 'Sonne' is a capitalized noun."
+        explanation:
+          de: "Im Deutschen beschreibt man Wetter oft unpersönlich mit 'es' (es regnet, es schneit, es ist kalt) und Farben als kleingeschriebene Adjektive."
+          en: "German often describes weather impersonally with 'es' (es regnet, es schneit, es ist kalt) and uses lowercase adjectives for colors."

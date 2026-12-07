@@ -1,0 +1,153 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Essen, Trinken und Einkaufen"
+  en: "Food, Drinks, and Shopping"
+description:
+  de: "Alltägliche Lebensmittel, Getränke, Mahlzeiten und Geschäfte benennen und nach Preisen fragen."
+  en: "Name everyday foods, drinks, meals, and shops and ask for items and prices."
+competencies: [essen-trinken-einkaufen]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: "Höflich beim Bäcker bestellen"
+      en: "Ordering Politely at the Bakery"
+    blocks:
+      - type: text
+        text:
+          de: "Nach dieser Seite kannst du Lebensmittel, Getränke und Geschäfte benennen und freundlich einkaufen. Samstagmorgen in Lindenberg: Peter und Lukas (12) holen frische **Brötchen** in der **Bäckerei** und gehen danach mit Frau Weber und Mina (9) in den **Supermarkt**."
+          en: "After this page you can name everyday foods, drinks, and shops and shop politely in German. Saturday morning in Lindenberg: Peter and Lukas (12) pick up fresh **Brötchen** (bread rolls) at the **Bäckerei** (bakery) and then go to the **Supermarkt** with Frau Weber and Mina (9)."
+      - type: single-choice
+        id: baecker-hoeflich
+        text:
+          de: "Peter steht an der Theke in der Bäckerei und möchte vier Brötchen kaufen. Welcher Satz klingt auf Deutsch freundlich und natürlich?"
+          en: "Peter is at the bakery counter and wants to buy four bread rolls. Which German sentence sounds polite and natural?"
+        options:
+          - text:
+              de: "Guten Morgen! Ich hätte gern vier Brötchen, bitte."
+              en: "Guten Morgen! Ich hätte gern vier Brötchen, bitte."
+            correct: true
+            info:
+              de: "Genau! „Ich hätte gern …“ (I would like …) ist im Deutschen die freundlichste Standardformel."
+              en: "Exactly! 'Ich hätte gern …' (I would like …) is the standard polite phrase in German."
+          - text:
+              de: "Gib mir sofort vier Brötchen."
+              en: "Gib mir sofort vier Brötchen."
+            correct: false
+            info:
+              de: "„Gib mir …“ klingt unhöflich wie ein Befehl – benutze lieber „Ich hätte gern …“."
+              en: "'Gib mir …' sounds rude like an order — use 'Ich hätte gern …' instead."
+          - text:
+              de: "Guten Abend! Ich bin vier Brötchen."
+              en: "Guten Abend! Ich bin vier Brötchen."
+            correct: false
+            info:
+              de: "„Ich bin …“ heißt „I am …“, und „Guten Abend“ sagt man erst abends."
+              en: "'Ich bin …' means 'I am …', and 'Guten Abend' is only for the evening."
+        explanation:
+          de: "Mit „Ich hätte gern …“ bestellst du in Bäckereien, Eisdielen und Läden immer höflich."
+          en: "With 'Ich hätte gern …', you always order politely in bakeries, ice-cream shops, and stores."
+  - type: section
+    id: einkaufsliste
+    title:
+      de: Bäckerei, Supermarkt und Pfand
+      en: Bakery, Supermarket, and Bottle Deposit
+    blocks:
+      - type: vocabulary
+        caption:
+          de: "Lebensmittel, Getränke und Geschäfte"
+          en: "Food, drinks, and shops"
+        languages: { source: en, target: de }
+        entries:
+          - target: das Brot / das Brötchen
+            source: bread / bread roll
+            forms: ["die Brote / die Brötchen"]
+            example: { target: "Ich hätte gern vier Brötchen.", source: "I would like four bread rolls." }
+          - target: der Käse / die Wurst
+            source: cheese / cold cuts (sausage)
+          - target: das Obst / das Gemüse
+            source: fruit / vegetables
+          - target: der Apfel / die Kartoffel
+            source: apple / potato
+            forms: ["die Äpfel / die Kartoffeln"]
+          - target: das Wasser / der Saft / die Milch
+            source: water / juice / milk
+          - target: die Bäckerei / der Supermarkt
+            source: bakery / supermarket
+          - target: das Pfand
+            source: bottle deposit
+            note:
+              de: "In Deutschland zahlt man 0,08 € bis 0,25 € Pfand pro Flasche und bekommt es am Automaten zurück."
+              en: "In Germany you pay €0.08–€0.25 deposit per bottle and get it back at the reverse vending machine."
+      - type: example
+        title:
+          de: Nützliche Sätze beim Einkaufen
+          en: Useful Shopping Phrases
+        blocks:
+          - type: text
+            text:
+              de: |
+                - **Ich hätte gern …** (*I would like …*) – höflicher als *Ich will …*
+                - **Was kostet das? / Wie viel kosten die Äpfel?** (*How much is that / are the apples?*)
+                - **Sonst noch etwas? – Nein, danke, das ist alles.** (*Anything else? — No thanks, that's all.*)
+              en: |
+                - **Ich hätte gern …** (*I would like …*) — politer than *Ich will …*
+                - **Was kostet das? / Wie viel kosten die Äpfel?** (*How much is that / are the apples?*)
+                - **Sonst noch etwas? – Nein, danke, das ist alles.** (*Anything else? — No thanks, that's all.*)
+  - type: section
+    id: uebung
+    title:
+      de: Übungen
+      en: Practice
+    blocks:
+      - type: matching
+        id: lebensmittel-zuordnen
+        text:
+          de: "Ordne jedes Lebensmittel dem passenden Oberbegriff oder Geschäft zu."
+          en: "Match each item to its category or shop."
+        pairs:
+          - left: { de: "vier Brötchen", en: "vier Brötchen" }
+            right: { de: "die Bäckerei", en: "die Bäckerei" }
+          - left: { de: "der Apfel", en: "der Apfel" }
+            right: { de: "das Obst", en: "das Obst" }
+          - left: { de: "die Kartoffel", en: "die Kartoffel" }
+            right: { de: "das Gemüse", en: "das Gemüse" }
+          - left: { de: "der Apfelsaft", en: "der Apfelsaft" }
+            right: { de: "das Getränk", en: "das Getränk" }
+        explanation:
+          de: "Brötchen kauft man in der Bäckerei, Äpfel sind Obst, Kartoffeln sind Gemüse und Saft ist ein Getränk."
+          en: "Brötchen are bought at the bakery, apples are fruit (Obst), potatoes are vegetables (Gemüse), and juice is a drink."
+      - type: language-task
+        id: baecker-bestellung
+        languages: { source: en, target: de }
+        mode: gap
+        task:
+          de: "Ergänze Peters Dialog in der Lindenberger Bäckerei."
+          en: "Complete Peter's dialogue at the Lindenberg bakery."
+        items:
+          - source: "I would like four bread rolls, please."
+            target: "Ich hätte gern vier [Brötchen], bitte."
+          - source: "How much does the bread cost?"
+            target: "Was [kostet] das Brot?"
+          - source: "No, thank you, that is all."
+            target: "Nein, danke, das ist [alles]."
+        form:
+          case: hint
+          punctuation: ok
+        hint:
+          de: "Achte auf die Singularform „kostet“ bei „das Brot“ und auf Großschreibung bei Nomen."
+          en: "Use the singular verb 'kostet' with 'das Brot' and capitalize nouns."
+        explanation:
+          de: "Mit „Ich hätte gern …“, „Was kostet …?“ und „Das ist alles“ meisterst du jeden kurzen Einkauf."
+          en: "With 'Ich hätte gern …', 'Was kostet …?', and 'Das ist alles', you can handle any short shop visit."
+      - type: number
+        id: pfand-rechnen
+        text:
+          de: "Im Supermarkt gibt Peter vier leere Wasserflaschen am Pfandautomaten ab. Jede Flasche bringt 0,25 € Pfand zurück. Wie viel Euro bekommt Peter auf dem Pfandbon?"
+          en: "At the supermarket, Peter returns four empty water bottles to the reverse vending machine. Each bottle pays back €0.25 deposit (Pfand). How many euros does Peter get on his deposit slip?"
+        answer: 1
+        tolerance: 0
+        unit: { de: "€", en: "€" }
+        explanation:
+          de: "4 × 0,25 € = 1,00 €. Den Pfandbon gibst du an der Kasse ab – der Betrag wird direkt abgezogen. Auf der nächsten Seite lernst du die deutschen Mahlzeiten kennen."
+          en: "4 × €0.25 = €1.00. You hand the deposit slip to the cashier and the amount is taken off your bill. Next, you explore German meal customs."
