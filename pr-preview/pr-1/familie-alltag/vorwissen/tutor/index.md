@@ -45,11 +45,11 @@ Kurzer Rückblick vor dem Start bei Familie Weber: Begrüßung, Zahlen und Preis
 
 ### Kurz aufgefrischt
 
-Bevor Peter seine **Haus-und-Alltags-Tafel** bei Familie Weber in Lindenberg ausklappt, prüfe kurz im Kopf, ob diese vier Grundlagen sitzen:
-- **Begrüßung und Vorstellung** (*Greetings and introductions*): Ich kann Menschen begrüßen, mich verabschieden und Name, Alter und Land nennen (*Hallo, ich bin Peter. Ich komme aus den USA.*).
-- **Zahlen und Preise** (*Numbers and prices*): Ich kann Zahlen, Preise in Euro und Cent sowie Telefonnummern verstehen und sagen (*3,50 € – drei Euro fünfzig*).
-- **Uhrzeit, Wochentage, Monate und Datum** (*Time, days, months, and dates*): Ich kann die Uhrzeit angeben sowie Wochentage, Monate und Daten nennen (*Am Montag um halb acht*).
-- **Höflichkeit im Alltag** (*Everyday politeness in D-A-CH*): Ich kann typische Gruß-, Dank- und Entschuldigungsformeln nutzen (*Guten Morgen! Danke schön! Entschuldigung!*).
+Bevor Peter sein **Lindenberg-Heft** bei Familie Weber aufschlägt, prüfe kurz im Kopf, ob diese vier Grundlagen sitzen:
+- **Begrüßen und Vorstellen**: Hallo, tschüss, Name, Alter und Land sagen (*Hallo, ich bin Peter. Ich komme aus England.*).
+- **Zahlen und Preise**: Euro und Cent verstehen und nennen (*3,50 € – drei Euro fünfzig*).
+- **Uhrzeit und Wochentage**: Uhrzeiten, Tage und Termine nennen (*Am Montag um halb acht*).
+- **Höflichkeit im Alltag**: Typische Gruß-, Dank- und Entschuldigungsformeln nutzen (*Guten Morgen! Danke schön! Entschuldigung!*).
 
 - Aufgabe `kap1-vorwissen-check` (unten)
 

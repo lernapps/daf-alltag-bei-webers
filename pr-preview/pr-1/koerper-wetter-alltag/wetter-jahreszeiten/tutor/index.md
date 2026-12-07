@@ -43,7 +43,9 @@ Farben, die vier Jahreszeiten und grundlegende Wetterbedingungen auf Deutsch ben
 
 ### Der Wetter-und-Kleiderschrank auf der Tafel
 
-Jeden Morgen schaut Peter vor dem Radfahren auf den **Wetterbereich** seiner Tafel. Die vier **Jahreszeiten** sind alle maskulin (*der Frühling, der Sommer, der Herbst, der Winter*) – mit *im*: **im Winter**, **im Sommer**.
+Jeden Morgen schaut Peter vor dem Radfahren zur Schule auf die **Wetterkarte** in seinem Lindenberg-Heft. Die vier **Jahreszeiten** sind alle maskulin (*der Frühling, der Sommer, der Herbst, der Winter*) – mit *im*: **im Winter**, **im Sommer**.
+
+Bild: Vier Jahreszeitenkarten (Frühling, Sommer, Herbst, Winter) mit typischen Wettersymbolen und Temperaturen. Bildunterschrift: Peters Lindenberg-Heft: Alle vier Jahreszeiten sind maskulin (der) und stehen mit im.
 
 Vokabeln (Deutsch – Englisch): Jahreszeiten, Wetter und Farben
 - der Frühling / der Sommer – spring / summer
@@ -59,6 +61,10 @@ Vokabeln (Deutsch – Englisch): Jahreszeiten, Wetter und Farben
 
 - Aufgabe `jahreszeiten-reihenfolge` (unten)
 
+- Aufgabe `farben-zuordnen` (unten)
+
+- Aufgabe `wetter-kleidung-wahl` (unten)
+
 - Aufgabe `wetter-saetze` (unten)
 
 ### Aufgabe jahreszeiten-reihenfolge
@@ -68,6 +74,26 @@ Vokabeln (Deutsch – Englisch): Jahreszeiten, Wetter und Farben
 - Lösung: 1. der Frühling, 2. der Sommer, 3. der Herbst, 4. der Winter
 - Erklärung: Das Jahr verläuft von Frühling (März–Mai) über Sommer und Herbst bis zum Winter (Dezember–Februar).
 - Link: [../?via=tutor#jahreszeiten-reihenfolge](../?via=tutor#jahreszeiten-reihenfolge)
+
+### Aufgabe farben-zuordnen
+
+- Aufgabe: Ordne die deutschen Farben ihren englischen Bedeutungen zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: gelb – yellow; grau – gray; schwarz – black; weiß – white
+- Erklärung: Farbadjektive werden im Deutschen kleingeschrieben: gelb, grau, schwarz, weiß.
+- Link: [../?via=tutor#farben-zuordnen](../?via=tutor#farben-zuordnen)
+
+### Aufgabe wetter-kleidung-wahl
+
+- Aufgabe: Morgens um 7:30 Uhr sagt das Radio: Es ist heute kühl, windig und es regnet. Was braucht Peter für den Schulweg mit dem Fahrrad?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Eine Regenjacke – Genau: Es ist kühl, windig und es regnet.
+  - ✗ Sonnenbrille und T-Shirt – Das passt zu heißem, sonnigem Sommerwetter.
+  - ✗ Schlittschuhe für Schnee und Eis – Im Wetterbericht steht es regnet, nicht es schneit.
+- Lösung: Eine Regenjacke
+- Erklärung: Mit 'kühl', 'windig' und 'es regnet' erkennst du sofort typisches Herbst- oder Regenwetter.
+- Link: [../?via=tutor#wetter-kleidung-wahl](../?via=tutor#wetter-kleidung-wahl)
 
 ### Aufgabe wetter-saetze
 

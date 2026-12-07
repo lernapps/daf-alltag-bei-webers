@@ -53,7 +53,7 @@ On Sunday evening, Peter writes a longer email to his friend Ben. A clear A2 **i
 
 wie geht es dir? Mir geht es wieder super – meine Erkältung ist endlich weg! (*How are you? I'm doing great again — my cold is finally gone!*)
 
-Bei Familie Weber fühle ich mich richtig wohl. Am Samstag war ich mit Lukas eine warme Winterjacke kaufen, und am Sonntag haben wir zusammen Kaffee und Kuchen gegessen. Hast du Lust, mich in den Osterferien in Lindenberg zu besuchen? (*Would you like to visit me in Lindenberg during Easter break?*)
+In Lindenberg fühle ich mich richtig wohl, und mit Lukas und Familie Weber unternehme ich viel. Am Samstag war ich mit Lukas eine warme Winterjacke kaufen, und am Sonntag haben wir zusammen Kaffee und Kuchen gegessen. Hast du Lust, mich in den Osterferien in Lindenberg zu besuchen? (*Would you like to visit me in Lindenberg during Easter break?*)
 
 Schreib mir bald! (*Write back soon!*)
 
@@ -69,6 +69,10 @@ After **Lieber Ben,** or **Liebe Nadia,**, German uses a **comma** and starts th
 - Exercise `email-aufbau-ordnen` (below)
 
 - Exercise `email-bausteine` (below)
+
+- Exercise `email-komma-check` (below)
+
+- Exercise `email-einladung-luecken` (below)
 
 ### Exercise email-aufbau-ordnen
 
@@ -91,3 +95,24 @@ After **Lieber Ben,** or **Liebe Nadia,**, German uses a **comma** and starts th
 - Explanation: For friends, use 'Lieber' (m.) / 'Liebe' (f.), continue lowercase after the comma, and close with 'Liebe Grüße' or 'Viele Grüße' (rather than formal 'Mit freundlichen Grüßen').
 - How to help: the app checks word by word against the solutions above and names mistakes of form (e.g. accents) with the child's words. Do not give the solution: ask about the rule (ending, gender, tense) or about a similar sentence of the page. If the app takes a version of the child's as wrong that you think is right, tell the child: the app knows only the versions above.
 - Link: [../?via=tutor#email-bausteine](../?via=tutor#email-bausteine)
+
+### Exercise email-komma-check
+
+- Task: After the closing Liebe Grüße, you always put a comma in German.
+- Answer format: choose “true” or “false”
+- Solution: The statement is false.
+- Explanation: False! Unlike in English, there is **no comma** after **Liebe Grüße** or **Viele Grüße** in German.
+- Link: [../?via=tutor#email-komma-check](../?via=tutor#email-komma-check)
+
+### Exercise email-einladung-luecken
+
+- Task: Complete Peter's invitation in an email to his friend Ben.
+- Answer format: fill in the gaps in German
+- How the app counts mistakes of form: capital letters right with a hint, accents wrong, hyphen wrong, apostrophe wrong, punctuation ignored
+- Items (start → solution):
+1. Would you like to visit me? → Hast du Lust, mich zu besuchen?
+2. Write back to me soon! → Schreib mir bald!
+3. Warm regards → Liebe Grüße
+- Explanation: With 'Hast du Lust, …?', 'Schreib mir bald!', and 'Liebe Grüße', you write natural A2 emails.
+- How to help: the app checks word by word against the solutions above and names mistakes of form (e.g. accents) with the child's words. Do not give the solution: ask about the rule (ending, gender, tense) or about a similar sentence of the page. If the app takes a version of the child's as wrong that you think is right, tell the child: the app knows only the versions above.
+- Link: [../?via=tutor#email-einladung-luecken](../?via=tutor#email-einladung-luecken)

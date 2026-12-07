@@ -20,11 +20,11 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 
 ## Where the child is
 
-- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=tagesablauf-reihenfolge`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
+- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=trennbar-einstieg`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
 - If the message says “The app says: …”, the app showed that for the child's input. Build on it without repeating it.
 - A line like “…, no. 16: right on try 2.” comes from “Back” in the app: the exercise, the number and how far the child got with it.
 - “I practised on …:” comes from “Back to the tutor”: this page with the numbers, then for each task practised how it went, a wrong one with the input and the app's message. Start with the wrong ones, one after the other.
-- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/familie-alltag/tagesablauf-freizeit/?via=tutor#tagesablauf-reihenfolge`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
+- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/familie-alltag/tagesablauf-freizeit/?via=tutor#trennbar-einstieg`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
 
 ## Special requirements
 
@@ -41,18 +41,24 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Describe your daily routine, hobbies, and favorite free-time activities in German.
 
-### Peter's Daily Timeline in Lindenberg
+### Why Does 'auf' Move to the End?
 
-On the **daily timeline** of his board, Peter maps out a typical school day at the Webers'. Many German daily-routine verbs are **separable**: the prefix moves to the end of the sentence (*Ich **stehe** um 6:45 Uhr **auf***).
+After this page you can describe your school day and hobbies in German. Many German everyday verbs are **separable**: the main verb stays in position 2, and the prefix jumps to the **very end** of the sentence.
 
-A typical Tuesday at the Webers':
+- Exercise `trennbar-einstieg` (below)
+
+### Peter's School Day in Lindenberg
+
+Picture: Diagram of separable verbs using einkaufen (Wir kaufen am Samstag ein) plus morning, afternoon, and evening time blocks. Caption: Peter's Notebook: prefix to the end — and a typical day from morning to evening.
+
+A typical Tuesday in Year 6:
 - Time | In German | Meaning
 - 06:45 | Ich stehe auf und dusche. | I get up and shower.
-- 07:15 | Wir frühstücken zusammen. | We have breakfast together.
+- 07:15 | Ich frühstücke mit meinen Eltern. | I have breakfast with my parents.
 - 07:40 | Ich fahre mit dem Fahrrad zur Schule. | I ride my bike to school.
-- 15:00 | Ich mache Hausaufgaben. | I do homework.
-- 17:00 | Mina spielt Fußball, ich höre Musik. | Mina plays soccer, I listen to music.
-- 22:00 | Ich gehe ins Bett. | I go to bed.
+- 14:30 | Ich mache Hausaufgaben. | I do homework.
+- 16:30 | Lukas spielt Fußball, ich höre Musik. | Lukas plays soccer, I listen to music.
+- 21:00 | Ich gehe ins Bett. | I go to bed.
 
 Vocabulary (German – English): Key verbs for daily routine and hobbies
 - aufstehen – to get up. Example: Lukas steht um sieben Uhr auf. – Lukas gets up at seven o'clock.
@@ -68,25 +74,52 @@ Vocabulary (German – English): Key verbs for daily routine and hobbies
 
 - Exercise `trennbare-verben-alltag` (below)
 
+- Exercise `hobby-schreiben` (below)
+
+### Exercise trennbar-einstieg
+
+- Task: Peter wants to say: 'I get up at 6:45.' Which German sentence is right?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ Ich stehe um 6:45 Uhr auf. – Exactly! With 'aufstehen', 'stehe' sits in position 2 and 'auf' goes to the very end.
+  - ✗ Ich aufstehe um 6:45 Uhr. – In a main clause, the prefix 'auf' does not stay attached — it moves to the end.
+  - ✗ Ich auf um 6:45 Uhr stehe. – Position 2 always holds the conjugated verb ('stehe'), never the prefix.
+- Solution: Ich stehe um 6:45 Uhr auf.
+- Explanation: Separable verbs like 'aufstehen', 'einkaufen', and 'fernsehen' frame the sentence: verb in position 2, prefix at the very end.
+- Link: [../?via=tutor#trennbar-einstieg](../?via=tutor#trennbar-einstieg)
+
 ### Exercise tagesablauf-reihenfolge
 
 - Task: Put Peter's Tuesday in the right chronological order (from morning to evening).
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. Um 6:45 Uhr stehe ich auf., 2. Um 7:15 Uhr frühstücke ich mit Familie Weber., 3. Am Nachmittag mache ich Hausaufgaben und treffe Nadia., 4. Um 22:00 Uhr gehe ich ins Bett.
-- Explanation: A typical day starts with getting up and having breakfast, continues with afternoon activities, and ends with going to bed at night.
+- Solution: 1. Um 6:45 Uhr stehe ich auf., 2. Um 7:15 Uhr frühstücke ich mit meinen Eltern., 3. Am Nachmittag mache ich Hausaufgaben und treffe Nadia., 4. Um 21:00 Uhr gehe ich ins Bett.
+- Explanation: A school day starts with getting up and breakfast, continues in the afternoon with homework and friends, and ends with going to bed.
 - Link: [../?via=tutor#tagesablauf-reihenfolge](../?via=tutor#tagesablauf-reihenfolge)
 
 ### Exercise trennbare-verben-alltag
 
 - Task: Fill in the missing separable prefix or hobby word.
 - Answer format: fill in the gaps in German
-- How the app counts mistakes of form: capital letters wrong, accents wrong, hyphen wrong, apostrophe wrong, punctuation wrong
+- How the app counts mistakes of form: capital letters right with a hint, accents wrong, hyphen wrong, apostrophe wrong, punctuation ignored
 - Items (start → solution):
 1. I get up at seven o'clock. → Ich stehe um sieben Uhr auf.
 2. In the evening, Herr Weber watches TV. → Abends sieht Herr Weber fern.
 3. Peter rides his bicycle to school. → Peter fährt mit dem Fahrrad zur Schule.
 4. In my free time I like listening to music. → In meiner Freizeit höre ich gern Musik.
-- The app's hint: With 'aufstehen' and 'fernsehen', the prefix goes to the end of the main clause.
+- The app's hint: Prefixes like 'auf' and 'fern' are lowercase at the end; nouns like 'Fahrrad' and 'Musik' are capitalized.
 - Explanation: Separable verbs split in the present tense: conjugated stem in position 2, prefix at the very end.
 - How to help: the app checks word by word against the solutions above and names mistakes of form (e.g. accents) with the child's words. Do not give the solution: ask about the rule (ending, gender, tense) or about a similar sentence of the page. If the app takes a version of the child's as wrong that you think is right, tell the child: the app knows only the versions above.
 - Link: [../?via=tutor#trennbare-verben-alltag](../?via=tutor#trennbare-verben-alltag)
+
+### Exercise hobby-schreiben
+
+- Task: Write Nadia's free-time sentences in German.
+- Answer format: write the whole answer in German
+- How the app counts mistakes of form: capital letters right with a hint, accents wrong, hyphen wrong, apostrophe wrong, punctuation ignored
+- Items (start → solution):
+1. I like to read. → Ich lese gern.
+2. Lukas plays soccer. → Lukas spielt Fußball.
+- The app's hint: Use 'gern' to say you like doing something: 'Ich lese gern.'
+- Explanation: Well done! You can now talk about your day and hobbies. Next, Peter goes shopping at the bakery and supermarket.
+- How to help: the app checks word by word against the solutions above and names mistakes of form (e.g. accents) with the child's words. Do not give the solution: ask about the rule (ending, gender, tense) or about a similar sentence of the page. If the app takes a version of the child's as wrong that you think is right, tell the child: the app knows only the versions above.
+- Link: [../?via=tutor#hobby-schreiben](../?via=tutor#hobby-schreiben)

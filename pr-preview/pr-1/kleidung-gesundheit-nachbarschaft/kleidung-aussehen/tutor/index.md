@@ -43,7 +43,9 @@ Kleidung, Kleidergrößen, Aussehen und erste Charaktereigenschaften auf Deutsch
 
 ### Im Wetter-und-Kleiderschrank
 
-Der Winter in Lindenberg wird kälter, also geht Peter mit Lukas einkaufen und ergänzt den **Kleiderschrank** auf seiner Tafel. Beim Anprobieren helfen drei A2-Sätze: **Welche Größe haben Sie?**, **Die Jacke passt gut** (*fits*) und **Blau steht dir!** (*suits you!*).
+Der Winter in Lindenberg wird kälter, also geht Peter mit Lukas einkaufen und ergänzt die **Kleidungskarte** in seinem Lindenberg-Heft. Beim Anprobieren helfen drei A2-Sätze: **Welche Größe haben Sie?**, **Die Jacke passt gut** (*fits*) und **Blau steht dir!** (*suits you!*).
+
+Bild: Kleidungsetikett mit Größen (S, M, L), dem Unterschied zwischen passen (Größe stimmt) und stehen (Farbe oder Stil sieht gut aus). Bildunterschrift: Peters Lindenberg-Heft: passen = richtige Größe, stehen = sieht gut aus.
 
 Vokabeln (Deutsch – Englisch): Kleidung, Aussehen und Charakter
 - die Jacke / der Mantel, \"die Jacken / die Mäntel\" – jacket / coat
@@ -60,6 +62,10 @@ Vokabeln (Deutsch – Englisch): Kleidung, Aussehen und Charakter
 
 - Aufgabe `passen-oder-stehen` (unten)
 
+- Aufgabe `kleidung-zuordnen` (unten)
+
+- Aufgabe `stehen-bedeutung-check` (unten)
+
 - Aufgabe `kleidung-beschreibung` (unten)
 
 ### Aufgabe passen-oder-stehen
@@ -73,6 +79,22 @@ Vokabeln (Deutsch – Englisch): Kleidung, Aussehen und Charakter
 - Lösung: Die Jacke passt dir super!
 - Erklärung: 'passen' beschreibt die richtige Größe, 'stehen' beschreibt, ob Farbe oder Stil jemandem gut aussehen.
 - Link: [../?via=tutor#passen-oder-stehen](../?via=tutor#passen-oder-stehen)
+
+### Aufgabe kleidung-zuordnen
+
+- Aufgabe: Ordne die deutschen Kleidungsstücke ihren englischen Bedeutungen zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: der Mantel – coat; die Hose – trousers; die Stiefel – boots; der Pullover – sweater
+- Erklärung: Lerne Kleidungsstücke immer mit ihrem Artikel: der Mantel, die Hose, der Pullover, die Stiefel (Plural).
+- Link: [../?via=tutor#kleidung-zuordnen](../?via=tutor#kleidung-zuordnen)
+
+### Aufgabe stehen-bedeutung-check
+
+- Aufgabe: Der Satz Grün steht dir gut bedeutet, dass die Farbe Grün jemandem gut aussieht.
+- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
+- Lösung: Die Aussage stimmt.
+- Erklärung: Richtig! 'stehen' (mit Dativ: dir, mir) sagt, dass Farbe oder Stil gut aussehen.
+- Link: [../?via=tutor#stehen-bedeutung-check](../?via=tutor#stehen-bedeutung-check)
 
 ### Aufgabe kleidung-beschreibung
 

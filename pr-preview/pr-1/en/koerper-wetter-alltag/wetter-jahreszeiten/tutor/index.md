@@ -43,7 +43,9 @@ Name colors, seasons, and basic weather conditions in German.
 
 ### The Weather-and-Wardrobe Closet on the Board
 
-Every morning before cycling to school, Peter checks the **weather section** of his board. All four **seasons** are masculine (*der Frühling, der Sommer, der Herbst, der Winter*) — and take *im*: **im Winter**, **im Sommer**.
+Every morning before cycling to school, Peter checks the **weather card** in his Lindenberg Notebook. All four **seasons** are masculine (*der Frühling, der Sommer, der Herbst, der Winter*) — and take *im*: **im Winter**, **im Sommer**.
+
+Picture: Four season cards (Frühling, Sommer, Herbst, Winter) with typical weather symbols and temperatures. Caption: Peter's Notebook: all four seasons are masculine (der) and use im.
 
 Vocabulary (German – English): Seasons, weather, and colors
 - der Frühling / der Sommer – spring / summer
@@ -59,6 +61,10 @@ Vocabulary (German – English): Seasons, weather, and colors
 
 - Exercise `jahreszeiten-reihenfolge` (below)
 
+- Exercise `farben-zuordnen` (below)
+
+- Exercise `wetter-kleidung-wahl` (below)
+
 - Exercise `wetter-saetze` (below)
 
 ### Exercise jahreszeiten-reihenfolge
@@ -68,6 +74,26 @@ Vocabulary (German – English): Seasons, weather, and colors
 - Solution: 1. der Frühling, 2. der Sommer, 3. der Herbst, 4. der Winter
 - Explanation: The cycle runs from Frühling (March–May) through Sommer and Herbst to Winter (December–February).
 - Link: [../?via=tutor#jahreszeiten-reihenfolge](../?via=tutor#jahreszeiten-reihenfolge)
+
+### Exercise farben-zuordnen
+
+- Task: Match the German colors to their English meanings.
+- Answer format: match each item on the left with one on the right
+- Solution: gelb – yellow; grau – gray; schwarz – black; weiß – white
+- Explanation: Color adjectives are lowercase in German: gelb, grau, schwarz, weiß.
+- Link: [../?via=tutor#farben-zuordnen](../?via=tutor#farben-zuordnen)
+
+### Exercise wetter-kleidung-wahl
+
+- Task: At 7:30 a.m. the radio says: Es ist heute kühl, windig und es regnet. What does Peter need for cycling to school?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ A rain jacket (Regenjacke) – Exactly: it is cool, windy, and raining.
+  - ✗ Sunglasses and a T-shirt – That fits hot, sunny summer weather.
+  - ✗ Ice skates for snow and ice – The forecast says es regnet (raining), not es schneit (snowing).
+- Solution: A rain jacket (Regenjacke)
+- Explanation: With 'kühl', 'windig', and 'es regnet', you recognize typical cool, rainy weather right away.
+- Link: [../?via=tutor#wetter-kleidung-wahl](../?via=tutor#wetter-kleidung-wahl)
 
 ### Exercise wetter-saetze
 

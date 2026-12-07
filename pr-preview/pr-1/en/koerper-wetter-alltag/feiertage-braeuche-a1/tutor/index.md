@@ -62,6 +62,10 @@ In Germany, families open Christmas presents on the evening of **December 24** (
 
 - Exercise `feiertage-geschaefte` (below)
 
+- Exercise `feiertage-jahr-ordnen` (below)
+
+- Exercise `feiertagsgruesse-luecken` (below)
+
 ### Exercise feiertage-gruesse
 
 - Task: Which greeting or tradition belongs to which occasion?
@@ -77,3 +81,24 @@ In Germany, families open Christmas presents on the evening of **December 24** (
 - Solution: The statement is true.
 - Explanation: True! Both are nationwide public holidays in Germany, so people do their grocery shopping the day before.
 - Link: [../?via=tutor#feiertage-geschaefte](../?via=tutor#feiertage-geschaefte)
+
+### Exercise feiertage-jahr-ordnen
+
+- Task: Put these four German holidays in order through the year from January to December.
+- Answer format: put the items in the right order (the app shows them shuffled)
+- Solution: 1. Neujahr (Jan 1), 2. Ostern (spring), 3. Unity Day (Oct 3), 4. Weihnachten (Dec 24)
+- Explanation: That is the German holiday year: Neujahr in January, Ostern in spring, October 3 in autumn, and Weihnachten in December.
+- Link: [../?via=tutor#feiertage-jahr-ordnen](../?via=tutor#feiertage-jahr-ordnen)
+
+### Exercise feiertagsgruesse-luecken
+
+- Task: Complete the matching German holiday greetings.
+- Answer format: fill in the gaps in German
+- How the app counts mistakes of form: capital letters right with a hint, accents wrong, hyphen wrong, apostrophe wrong, punctuation ignored
+- Items (start → solution):
+1. Merry Christmas! → Frohe Weihnachten!
+2. Happy Easter! → Frohe Ostern!
+3. Happy New Year! → Frohes neues Jahr!
+- Explanation: Holiday names like Weihnachten, Ostern, and Jahr are nouns and are always capitalized.
+- How to help: the app checks word by word against the solutions above and names mistakes of form (e.g. accents) with the child's words. Do not give the solution: ask about the rule (ending, gender, tense) or about a similar sentence of the page. If the app takes a version of the child's as wrong that you think is right, tell the child: the app knows only the versions above.
+- Link: [../?via=tutor#feiertagsgruesse-luecken](../?via=tutor#feiertagsgruesse-luecken)

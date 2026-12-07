@@ -43,7 +43,7 @@ Describe symptoms, understand simple advice at the doctor's or pharmacy, and tal
 
 ### At the Family Doctor's and the Pharmacy
 
-Peter's cold gets worse: he has a **Husten** (cough), **Schnupfen** (runny nose), and a slight **Fieber** (fever). Frau Weber calls the **Arztpraxis** (doctor's office) to book a **Termin** (appointment). Peter brings his **Versichertenkarte** (health insurance card), then picks up his medication with a **Rezept** (prescription) at the **Apotheke** (pharmacy).
+Peter's cold gets worse: he has a **Husten** (cough), **Schnupfen** (runny nose), and a slight **Fieber** (fever). Peter's mother calls the **Arztpraxis** (doctor's office) to book a **Termin** (appointment). Together they bring Peter's **Versichertenkarte** (health insurance card), then pick up his cough syrup with a **Rezept** (prescription) at the **Apotheke** (pharmacy).
 
 Vocabulary (German – English): Symptoms, doctor's visit, and pharmacy
 - der Termin – appointment. Example: Ich brauche bitte einen Termin bei Frau Dr. Klein. – I need an appointment with Dr. Klein, please.
@@ -57,15 +57,19 @@ Vocabulary (German – English): Symptoms, doctor's visit, and pharmacy
 
 **Example: Understanding the Doctor's Advice**
 
-- **„Nehmen Sie die Tabletten dreimal täglich nach dem Essen.“** (*Take the tablets three times a day after meals.*)
-- **„Bleiben Sie drei Tage im Bett und trinken Sie viel Tee.“** (*Stay in bed for three days and drink lots of tea.*)
-- **„Hier ist Ihre Krankschreibung für die Schule.“** (*Here is your sick note for school.*)
+- **„Nimm den Hustensaft dreimal täglich nach dem Essen.“** (*Take the cough syrup three times a day after meals.*)
+- **„Bleib drei Tage im Bett und trink viel Tee.“** (*Stay in bed for three days and drink lots of tea.*)
+- **„Hier ist die Krankschreibung für die Schule.“** (*Here is the sick note for school.*)
 
 ### Practice
 
 - Exercise `arzt-begriffe` (below)
 
 - Exercise `dosierung-verstehen` (below)
+
+- Exercise `arztbesuch-ablauf` (below)
+
+- Exercise `arzt-luecken` (below)
 
 ### Exercise arzt-begriffe
 
@@ -86,3 +90,24 @@ Vocabulary (German – English): Symptoms, doctor's visit, and pharmacy
 - Solution: He takes one tablet twice a day, before eating.
 - Explanation: Key dosage phrases are 'einmal / zweimal / dreimal täglich' (1x/2x/3x daily) and 'vor / nach dem Essen' (before / after meals).
 - Link: [../?via=tutor#dosierung-verstehen](../?via=tutor#dosierung-verstehen)
+
+### Exercise arztbesuch-ablauf
+
+- Task: Put the typical steps of a doctor's visit in Germany in the right order.
+- Answer format: put the items in the right order (the app shows them shuffled)
+- Solution: 1. Call the doctor's office and book an appointment (Termin)., 2. Show the health insurance card (Versichertenkarte) at reception., 3. Describe the symptoms to the doctor and receive a prescription (Rezept)., 4. Pick up the medication at the pharmacy (Apotheke) with the prescription.
+- Explanation: That is the standard flow in Germany: appointment → insurance card → examination & prescription → pharmacy.
+- Link: [../?via=tutor#arztbesuch-ablauf](../?via=tutor#arztbesuch-ablauf)
+
+### Exercise arzt-luecken
+
+- Task: Complete Peter's sentences for the doctor's office and pharmacy.
+- Answer format: fill in the gaps in German
+- How the app counts mistakes of form: capital letters right with a hint, accents wrong, hyphen wrong, apostrophe wrong, punctuation ignored
+- Items (start → solution):
+1. I need an appointment, please. → Ich brauche bitte einen Termin.
+2. I have a cough and a fever. → Ich habe Husten und Fieber.
+3. I pick up the medicine at the pharmacy. → Ich hole das Medikament in der Apotheke ab.
+- Explanation: Termin, Husten, Fieber, and Apotheke are core nouns for doctor visits at A2.
+- How to help: the app checks word by word against the solutions above and names mistakes of form (e.g. accents) with the child's words. Do not give the solution: ask about the rule (ending, gender, tense) or about a similar sentence of the page. If the app takes a version of the child's as wrong that you think is right, tell the child: the app knows only the versions above.
+- Link: [../?via=tutor#arzt-luecken](../?via=tutor#arzt-luecken)

@@ -43,15 +43,17 @@ Talk about balanced nutrition, exercise, stress management, and everyday healthc
 
 ### Peter and Mina's Health Check-In
 
-In spring, Peter and Mina compare habits on the **health check** of the board: Mina trains three times a week at the local **sports club** (*Sportverein*) and pays attention to **balanced nutrition** (*ausgewogene Ernährung*); before exams, Peter notices how much **stress** and lack of sleep affect concentration.
+In spring, Peter and Lukas compare habits in **Peter's Lindenberg Notebook**: Lukas trains three times a week at the local **sports club** (*Sportverein*) and pays attention to **balanced nutrition** (*ausgewogene Ernährung*); before exams, Peter notices how much **stress** and lack of sleep affect concentration.
+
+Picture: Four pillars of health on one card: balanced nutrition, exercise at a sports club, relaxation against stress, and enough sleep. Caption: Peter's Notebook: four building blocks for health and well-being.
 
 Vocabulary (German – English): Vocabulary for nutrition, fitness, and stress (B1)
 - die ausgewogene Ernährung – balanced nutrition. Example: Eine ausgewogene Ernährung enthält viel Gemüse und Vollkorn. – A balanced diet includes plenty of vegetables and whole grains.
 - die Bewegung / der Sportverein – physical exercise / sports club
 - der Stress / sich entspannen – stress / to relax. Example: Nach der Schule entspanne ich mich beim Joggen. – After school I relax by jogging.
 - der Schlafmangel / ausreichend schlafen – lack of sleep / to get enough sleep
-- die Vorsorge / die Krankenkasse – preventive healthcare / health insurance provider. Note: In Germany, public health insurance funds (Krankenkassen) cover many preventive check-ups.
-- verzichten auf (+ Akk.) – to cut down on / do without. Example: Ich versuche, auf zu viel Zucker zu verzichten. – I try to cut down on too much sugar.
+- die Pause / frisch kochen – break / to cook fresh meals. Note: Regular screen-free breaks help you switch off before exams.
+- verzichten auf (+ Objekt) – to cut down on / do without. Example: Ich versuche, auf zu viel Zucker zu verzichten. – I try to cut down on too much sugar.
 
 Expressing arguments and advice at B1:
 - Purpose | Useful B1 Phrasing
@@ -63,19 +65,39 @@ Expressing arguments and advice at B1:
 
 - Exercise `b1-ratschlag-waehlen` (below)
 
+- Exercise `b1-gesundheit-zuordnen` (below)
+
+- Exercise `b1-bewegung-check` (below)
+
 - Exercise `b1-gesundheit-luecken` (below)
 
 ### Exercise b1-ratschlag-waehlen
 
-- Task: Before a tough math exam, Peter complains: „Ich lerne bis Mitternacht, trinke drei Energy-Drinks und kann nicht schlafen.“ Which B1 advice from Mina fits best?
+- Task: Before a tough math exam, Peter complains: „Ich schaue abends zu lange aufs Handy, trinke viel Cola und kann nicht schlafen.“ Which B1 advice from Lukas fits best?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ An deiner Stelle würde ich abends auf Energy-Drinks verzichten und früher schlafen gehen, weil Schlafmangel die Konzentration verschlechtert. – Strong B1! It combines Konjunktiv II ('würde'), 'verzichten auf', and a 'weil' reason clause.
+  - ✓ An deiner Stelle würde ich abends auf Cola verzichten und das Handy früher weglegen, weil Schlafmangel die Konzentration verschlechtert. – Strong B1! It combines the polite 'would' form (Konjunktiv II), 'verzichten auf', and a 'weil' reason clause.
   - ✗ Ich habe Kopfschmerzen und mein Bein tut weh. – That describes personal A1 symptoms rather than giving advice on Peter's stress.
-  - ✗ Trink noch mehr Energy-Drinks, deshalb wirst du sofort entspannt. – Factually wrong: energy drinks worsen restlessness and sleep deprivation rather than helping you relax.
-- Solution: An deiner Stelle würde ich abends auf Energy-Drinks verzichten und früher schlafen gehen, weil Schlafmangel die Konzentration verschlechtert.
+  - ✗ Trink noch mehr Cola und bleib bis zwei Uhr wach, deshalb wirst du sofort entspannt. – Factually wrong: too much cola and too little sleep worsen restlessness rather than helping you relax.
+- Solution: An deiner Stelle würde ich abends auf Cola verzichten und das Handy früher weglegen, weil Schlafmangel die Konzentration verschlechtert.
 - Explanation: At B1 level, you combine recommendations ('An deiner Stelle würde ich …') with clear reasons ('weil …', 'deshalb …').
 - Link: [../?via=tutor#b1-ratschlag-waehlen](../?via=tutor#b1-ratschlag-waehlen)
+
+### Exercise b1-gesundheit-zuordnen
+
+- Task: Match the German B1 health terms to their English meanings.
+- Answer format: match each item on the left with one on the right
+- Solution: die ausgewogene Ernährung – balanced nutrition; der Schlafmangel – lack of sleep; die Pause – break; sich entspannen – to relax
+- Explanation: These four terms help you discuss lifestyle, sleep, and breaks at B1.
+- Link: [../?via=tutor#b1-gesundheit-zuordnen](../?via=tutor#b1-gesundheit-zuordnen)
+
+### Exercise b1-bewegung-check
+
+- Task: Regular exercise at a sports club or outdoors helps reduce stress.
+- Answer format: choose “true” or “false”
+- Solution: The statement is true.
+- Explanation: True! Exercise reduces stress and helps you sleep better at night.
+- Link: [../?via=tutor#b1-bewegung-check](../?via=tutor#b1-bewegung-check)
 
 ### Exercise b1-gesundheit-luecken
 
@@ -85,8 +107,8 @@ Expressing arguments and advice at B1:
 - Items (start → solution):
 1. I try to cut down on too much sugar. → Ich versuche, auf zu viel Zucker zu verzichten.
 2. Regular exercise reduces stress. → Regelmäßige Bewegung baut Stress ab.
-3. My health insurance covers preventive check-ups. → Meine Krankenkasse übernimmt die Vorsorge.
-- The app's hint: Capitalize nouns (Bewegung, Stress, Krankenkasse, Vorsorge) and keep the verb 'verzichten' lowercase.
-- Explanation: Using 'verzichten auf', 'Bewegung', 'Stress abbauen', 'Krankenkasse', and 'Vorsorge' lets you discuss health topics at B1 level.
+3. After school I relax at the sports club. → Nach der Schule entspanne ich mich im Sportverein.
+- The app's hint: Capitalize nouns (Bewegung, Stress, Sportverein) and keep the verb 'verzichten' lowercase.
+- Explanation: Using 'verzichten auf', 'Bewegung', 'Stress abbauen', and 'Sportverein' lets you discuss health topics clearly at B1.
 - How to help: the app checks word by word against the solutions above and names mistakes of form (e.g. accents) with the child's words. Do not give the solution: ask about the rule (ending, gender, tense) or about a similar sentence of the page. If the app takes a version of the child's as wrong that you think is right, tell the child: the app knows only the versions above.
 - Link: [../?via=tutor#b1-gesundheit-luecken](../?via=tutor#b1-gesundheit-luecken)

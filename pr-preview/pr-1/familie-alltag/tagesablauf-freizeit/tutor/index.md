@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=tagesablauf-reihenfolge`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=trennbar-einstieg`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/familie-alltag/tagesablauf-freizeit/?via=tutor#tagesablauf-reihenfolge`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/familie-alltag/tagesablauf-freizeit/?via=tutor#trennbar-einstieg`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -41,18 +41,24 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Den eigenen Tagesablauf, Hobbys und liebste Freizeitaktivitäten auf Deutsch beschreiben.
 
-### Peters Tagesleiste in Lindenberg
+### Warum wandert „auf“ ans Satzende?
 
-Auf der **Tagesleiste** seiner Tafel trägt Peter einen typischen Schultag bei Webers ein. Viele deutsche Verben für den Tagesablauf sind **trennbar**: Die Vorsilbe wandert ans Satzende (*Ich **stehe** um 6:45 Uhr **auf***).
+Nach dieser Seite kannst du deinen Schultag und deine Hobbys auf Deutsch beschreiben. Viele deutsche Verben für den Alltag sind **trennbar**: Der Hauptteil bleibt auf Position 2, die Vorsilbe wandert ganz ans **Ende** des Satzes.
 
-Ein typischer Dienstag bei Familie Weber:
+- Aufgabe `trennbar-einstieg` (unten)
+
+### Peters Schultag in Lindenberg
+
+Bild: Skizze zu trennbaren Verben am Beispiel einkaufen (Wir kaufen am Samstag ein) sowie Tageszeiten morgens, nachmittags und abends. Bildunterschrift: Peters Lindenberg-Heft: Vorsilbe ans Ende – und ein typischer Tag von morgens bis abends.
+
+Ein typischer Dienstag in Klasse 6:
 - Uhrzeit | Auf Deutsch | Bedeutung
 - 06:45 | Ich stehe auf und dusche. | I get up and shower.
-- 07:15 | Wir frühstücken zusammen. | We have breakfast together.
+- 07:15 | Ich frühstücke mit meinen Eltern. | I have breakfast with my parents.
 - 07:40 | Ich fahre mit dem Fahrrad zur Schule. | I ride my bike to school.
-- 15:00 | Ich mache Hausaufgaben. | I do homework.
-- 17:00 | Mina spielt Fußball, ich höre Musik. | Mina plays soccer, I listen to music.
-- 22:00 | Ich gehe ins Bett. | I go to bed.
+- 14:30 | Ich mache Hausaufgaben. | I do homework.
+- 16:30 | Lukas spielt Fußball, ich höre Musik. | Lukas plays soccer, I listen to music.
+- 21:00 | Ich gehe ins Bett. | I go to bed.
 
 Vokabeln (Deutsch – Englisch): Wichtige Verben für Alltag und Hobbys
 - aufstehen – to get up. Beispiel: Lukas steht um sieben Uhr auf. – Lukas gets up at seven o'clock.
@@ -68,25 +74,52 @@ Vokabeln (Deutsch – Englisch): Wichtige Verben für Alltag und Hobbys
 
 - Aufgabe `trennbare-verben-alltag` (unten)
 
+- Aufgabe `hobby-schreiben` (unten)
+
+### Aufgabe trennbar-einstieg
+
+- Aufgabe: Peter möchte sagen: „I get up at 6:45.“ Welcher deutsche Satz ist richtig?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Ich stehe um 6:45 Uhr auf. – Genau! Bei „aufstehen“ steht „stehe“ auf Position 2 und „auf“ ganz am Satzende.
+  - ✗ Ich aufstehe um 6:45 Uhr. – Die Vorsilbe „auf“ bleibt im Hauptsatz nicht am Verb kleben – sie wandert ans Ende.
+  - ✗ Ich auf um 6:45 Uhr stehe. – Auf Position 2 steht immer das konjugierte Verb („stehe“), nicht die Vorsilbe.
+- Lösung: Ich stehe um 6:45 Uhr auf.
+- Erklärung: Trennbare Verben wie „aufstehen“, „einkaufen“ und „fernsehen“ bilden eine Klammer: Verb auf Position 2, Vorsilbe ganz am Ende.
+- Link: [../?via=tutor#trennbar-einstieg](../?via=tutor#trennbar-einstieg)
+
 ### Aufgabe tagesablauf-reihenfolge
 
 - Aufgabe: Bringe Peters Dienstag in die richtige zeitliche Reihenfolge (von morgens bis abends).
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Um 6:45 Uhr stehe ich auf., 2. Um 7:15 Uhr frühstücke ich mit Familie Weber., 3. Am Nachmittag mache ich Hausaufgaben und treffe Nadia., 4. Um 22:00 Uhr gehe ich ins Bett.
-- Erklärung: Ein typischer Tag beginnt mit dem Aufstehen und Frühstücken, geht weiter mit Nachmittagsaktivitäten und endet abends mit dem Schlafengehen.
+- Lösung: 1. Um 6:45 Uhr stehe ich auf., 2. Um 7:15 Uhr frühstücke ich mit meinen Eltern., 3. Am Nachmittag mache ich Hausaufgaben und treffe Nadia., 4. Um 21:00 Uhr gehe ich ins Bett.
+- Erklärung: Ein Schultag beginnt mit dem Aufstehen und Frühstücken, geht nachmittags mit Hausaufgaben und Freunden weiter und endet abends mit dem Schlafengehen.
 - Link: [../?via=tutor#tagesablauf-reihenfolge](../?via=tutor#tagesablauf-reihenfolge)
 
 ### Aufgabe trennbare-verben-alltag
 
 - Aufgabe: Ergänze die fehlende Vorsilbe oder das Hobby-Wort.
 - Antwortformat: die Lücken auf Deutsch füllen
-- Wie die App Fehler der Form zählt: Groß- und Kleinschreibung falsch, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen falsch
+- Wie die App Fehler der Form zählt: Groß- und Kleinschreibung richtig mit Hinweis, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen egal
 - Einträge (Vorgabe → Lösung):
 1. I get up at seven o'clock. → Ich stehe um sieben Uhr auf.
 2. In the evening, Herr Weber watches TV. → Abends sieht Herr Weber fern.
 3. Peter rides his bicycle to school. → Peter fährt mit dem Fahrrad zur Schule.
 4. In my free time I like listening to music. → In meiner Freizeit höre ich gern Musik.
-- Tipp der App: Bei 'aufstehen' und 'fernsehen' steht die Vorsilbe am Ende des Hauptsatzes.
+- Tipp der App: Vorsilben wie „auf“ und „fern“ stehen klein am Satzende; Nomen wie „Fahrrad“ und „Musik“ beginnen groß.
 - Erklärung: Trennbare Verben teilen sich im Präsens: konjugierter Stamm auf Position 2, Vorsilbe ganz am Ende.
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
 - Link: [../?via=tutor#trennbare-verben-alltag](../?via=tutor#trennbare-verben-alltag)
+
+### Aufgabe hobby-schreiben
+
+- Aufgabe: Schreibe Nadias Freizeit-Sätze auf Deutsch.
+- Antwortformat: die ganze Antwort auf Deutsch schreiben
+- Wie die App Fehler der Form zählt: Groß- und Kleinschreibung richtig mit Hinweis, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen egal
+- Einträge (Vorgabe → Lösung):
+1. I like to read. → Ich lese gern.
+2. Lukas plays soccer. → Lukas spielt Fußball.
+- Tipp der App: Mit „gern“ sagst du, dass dir etwas Spaß macht: „Ich lese gern.“
+- Erklärung: Stark! Du kannst jetzt deinen Tag und deine Hobbys erzählen. Auf der nächsten Seite geht Peter beim Bäcker und im Supermarkt einkaufen.
+- So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
+- Link: [../?via=tutor#hobby-schreiben](../?via=tutor#hobby-schreiben)

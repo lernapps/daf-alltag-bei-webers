@@ -41,45 +41,57 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Zimmer, Möbel und wichtige Haushaltsgegenstände nennen, um eine Wohnung oder ein Haus zu beschreiben.
 
-### Der Grundriss der Webers
+### Welcher Artikel passt zum Zimmer?
 
-Nächster Bereich auf Peters **Haus-und-Alltags-Tafel**: der Grundriss des Hauses in Lindenberg. Unten liegen **das Wohnzimmer**, **die Küche** und **der Flur**. Oben hat Peter sein eigenes **Zimmer** neben **dem Bad**.
+Nach dieser Seite kannst du Zimmer und Möbel in einem Haus oder einer Wohnung auf Deutsch beschreiben. Peter zeichnet das neue Haus seiner Eltern in Lindenberg in sein Heft. Viele deutsche Raumwörter sind **zusammengesetzte Nomen** – und immer der **letzte Teil** bestimmt den Artikel (*das Zimmer* → *das Wohnzimmer*).
+
+- Aufgabe `zimmer-artikel` (unten)
+
+### Der Grundriss in Lindenberg
+
+Bild: Grundriss von Peters neuem Haus in Lindenberg: oben Kinderzimmer, Bad und Schlafzimmer; unten Wohnzimmer, Flur und Küche, farbig nach Artikel der, die, das markiert. Bildunterschrift: Peters Lindenberg-Heft: Oben und unten im Haus – blau = der, rot = die, grün = das.
 
 Vokabeln (Deutsch – Englisch): Zimmer und Möbel im Haus
 - die Wohnung / das Haus – apartment / house
 - das Wohnzimmer – living room. Beispiel: Im Wohnzimmer steht ein großes Sofa. – In the living room there is a big sofa.
-- die Küche, \"die Küchen\" – kitchen
+- die Küche, die Küchen – kitchen
 - das Schlafzimmer – bedroom
 - das Bad / das Badezimmer – bathroom
 - der Flur – hallway
-- das Bett, \"die Betten\" – bed
-- der Schreibtisch, \"die Schreibtische\" – desk
-- der Stuhl, \"die Stühle\" – chair
-- der Schrank, \"die Schränke\" – wardrobe / cupboard
-- das Regal, \"die Regale\" – shelf / bookcase
-- die Lampe, \"die Lampen\" – lamp
-
-**Merke: Artikel-Tipp: Zusammengesetzte Nomen**
-
-Bei zusammengesetzten Wörtern bestimmt immer der **letzte Teil** den Artikel: *das Zimmer* → *das Wohnzimmer*, *das Schlafzimmer*, *das Kinderzimmer*; *der Tisch* → *der Schreibtisch*.
+- das Bett, die Betten – bed
+- der Schreibtisch, die Schreibtische – desk
+- der Stuhl, die Stühle – chair
+- der Schrank, die Schränke – wardrobe / cupboard
+- das Regal, die Regale – shelf / bookcase
+- die Lampe, die Lampen – lamp
 
 ### Übungen
 
-- Aufgabe `zimmer-artikel` (unten)
+- Aufgabe `raeume-zuordnen` (unten)
 
 - Aufgabe `moebel-luecken` (unten)
 
+- Aufgabe `zimmer-schreiben` (unten)
+
 ### Aufgabe zimmer-artikel
 
-- Aufgabe: Welcher Satz beschreibt Peters Zimmer grammatisch und inhaltlich richtig?
+- Aufgabe: Welcher Satz beschreibt Peters neues Zimmer in Lindenberg richtig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ In meinem Zimmer stehen ein Bett, ein Schreibtisch und ein Regal. – Richtig! Alle drei Gegenstände sind typische Zimmermöbel mit den passenden unbestimmten Artikeln.
+  - ✓ In meinem Zimmer stehen ein Bett, ein Schreibtisch und ein Regal. – Richtig! Alle drei Gegenstände sind typische Zimmermöbel mit dem passenden Artikel „ein“ (der/das).
   - ✗ In meinem Zimmer stehen eine Küche, ein Flur und ein Haus. – Küche, Flur und Haus sind Räume bzw. das Gebäude, keine Möbel in einem Zimmer.
-  - ✗ In meinem Zimmer stehen eine Bett und eine Schreibtisch. – Es heißt 'das Bett' (ein Bett) und 'der Schreibtisch' (ein Schreibtisch), nicht 'eine'.
+  - ✗ In meinem Zimmer stehen eine Bett und eine Schreibtisch. – Es heißt „das Bett“ (ein Bett) und „der Schreibtisch“ (ein Schreibtisch), nicht „eine“.
 - Lösung: In meinem Zimmer stehen ein Bett, ein Schreibtisch und ein Regal.
-- Erklärung: Für maskuline (der) und neutrale (das) Nomen lautet der unbestimmte Artikel im Nominativ 'ein', für feminine (die) Nomen 'eine'.
+- Erklärung: Für maskuline (der) und neutrale (das) Nomen lautet der unbestimmte Artikel „ein“, für feminine (die) Nomen „eine“.
 - Link: [../?via=tutor#zimmer-artikel](../?via=tutor#zimmer-artikel)
+
+### Aufgabe raeume-zuordnen
+
+- Aufgabe: Ordne jeden Raum und jedes Möbelstück seiner englischen Bedeutung zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: der Flur – hallway; das Wohnzimmer – living room; der Stuhl – chair; die Lampe – lamp
+- Erklärung: Lerne jedes Möbel- und Raumwort immer direkt mit seinem Artikel (der/die/das).
+- Link: [../?via=tutor#raeume-zuordnen](../?via=tutor#raeume-zuordnen)
 
 ### Aufgabe moebel-luecken
 
@@ -94,3 +106,17 @@ Bei zusammengesetzten Wörtern bestimmt immer der **letzte Teil** den Artikel: *
 - Erklärung: Küche (kitchen), Schreibtisch (desk), Schrank (wardrobe) und Regal (shelf) gehören zum Grundwortschatz fürs Wohnen.
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
 - Link: [../?via=tutor#moebel-luecken](../?via=tutor#moebel-luecken)
+
+### Aufgabe zimmer-schreiben
+
+- Aufgabe: Ergänze Lukas' Beschreibung von Webers Haus auf Deutsch.
+- Antwortformat: die Lücken auf Deutsch füllen
+- Wie die App Fehler der Form zählt: Groß- und Kleinschreibung richtig mit Hinweis, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen egal
+- Einträge (Vorgabe → Lösung):
+1. My bed is next to the window. → Mein Bett steht neben dem Fenster.
+2. Downstairs there is a big living room. → Unten gibt es ein großes Wohnzimmer.
+3. Upstairs is the bathroom. → Oben ist das Bad.
+- Tipp der App: Alle Zimmer- und Möbelwörter sind Nomen und beginnen im Deutschen groß.
+- Erklärung: Klasse! Du kannst jetzt Zimmer und Möbel sicher benennen. Auf der nächsten Seite plant Peter seinen Schultag in Lindenberg.
+- So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
+- Link: [../?via=tutor#zimmer-schreiben](../?via=tutor#zimmer-schreiben)

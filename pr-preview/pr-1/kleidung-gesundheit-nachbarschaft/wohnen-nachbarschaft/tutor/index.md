@@ -45,6 +45,8 @@ Alltagsregeln rund ums Wohnen in Deutschland erklären: Hausordnung, Ruhezeiten,
 
 Peter lernt schnell drei typische Regeln für das Zusammenleben in Deutschland kennen: **Ruhezeiten** (Nachtruhe ab 22 Uhr und ganztägige Sonntagsruhe – kein Rasenmähen, kein Bohren!), **Stoßlüften** (Fenster kurz ganz öffnen statt dauerhaft kippen) und **Mülltrennung**.
 
+Bild: Übersicht der vier Mülltonnen in Deutschland: Gelb (Verpackungen), Blau (Altpapier), Braun (Biomüll), Schwarz (Restmüll) plus Altglascontainer. Bildunterschrift: Peters Lindenberg-Heft: Welche Tonne wofür gedacht ist.
+
 Mülltrennung in Lindenberg (typisch für Deutschland):
 - Tonne / Container | Was gehört hinein?
 - Gelbe Tonne / Gelber Sack | Verpackungen aus Plastik, Metall und Verbundstoff (z. B. Joghurtbecher, Dosen).
@@ -63,6 +65,10 @@ In Mietshäusern hängt die **Hausordnung** oft im Treppenhaus: Sie regelt Ruhez
 
 - Aufgabe `ruhezeiten-regeln` (unten)
 
+- Aufgabe `stosslueften-check` (unten)
+
+- Aufgabe `hausordnung-luecken` (unten)
+
 ### Aufgabe muelltrennung-zuordnen
 
 - Aufgabe: Peter räumt die Küche auf. Welcher Abfall gehört in welche Tonne?
@@ -78,7 +84,28 @@ In Mietshäusern hängt die **Hausordnung** oft im Treppenhaus: Sie regelt Ruhez
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Den Rasen mähen oder Löcher in die Wand bohren. – Richtig! Laute Garten- und Heimwerkerarbeiten sind sonntags in Deutschland verboten.
   - ✓ Leere Glasflaschen in den Altglascontainer an der Straße werfen. – Stimmt! Auf den Containern stehen Einwurfzeiten (meist Mo–Sa 7–20 Uhr), sonntags ist es wegen des Lärms verboten.
-  - ✗ Mit der Gastfamilie Kaffee und Kuchen im Wohnzimmer genießen. – Normale Gespräche in Zimmerlautstärke sind natürlich jederzeit erlaubt.
+  - ✗ Mit Familie Weber Kaffee und Kuchen im Wohnzimmer genießen. – Normale Gespräche in Zimmerlautstärke sind natürlich jederzeit erlaubt.
 - Lösung: Den Rasen mähen oder Löcher in die Wand bohren.; Leere Glasflaschen in den Altglascontainer an der Straße werfen.
 - Erklärung: Die Sonntagsruhe schützt vor Lärm wie Rasenmähen, Bohren und Altglas-Einwerfen.
 - Link: [../?via=tutor#ruhezeiten-regeln](../?via=tutor#ruhezeiten-regeln)
+
+### Aufgabe stosslueften-check
+
+- Aufgabe: Beim Stoßlüften öffnet man die Fenster kurz ganz weit, statt sie den ganzen Tag gekippt zu lassen.
+- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
+- Lösung: Die Aussage stimmt.
+- Erklärung: Richtig! Kurzes Stoßlüften tauscht die Luft schnell aus und spart Heizenergie.
+- Link: [../?via=tutor#stosslueften-check](../?via=tutor#stosslueften-check)
+
+### Aufgabe hausordnung-luecken
+
+- Aufgabe: Ergänze die fehlenden Wörter zu Wohnregeln in Deutschland.
+- Antwortformat: die Lücken auf Deutsch füllen
+- Wie die App Fehler der Form zählt: Groß- und Kleinschreibung richtig mit Hinweis, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen egal
+- Einträge (Vorgabe → Lösung):
+1. The house rules hang in the stairwell. → Die Hausordnung hängt im Treppenhaus.
+2. Night quiet hours start at 10 p.m. → Die Nachtruhe beginnt um 22 Uhr.
+3. Cardboard goes into the blue bin. → Karton gehört in die Blaue Tonne.
+- Erklärung: Hausordnung, Nachtruhe und Mülltrennung begegnen dir in fast jedem Wohnhaus in Deutschland.
+- So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
+- Link: [../?via=tutor#hausordnung-luecken](../?via=tutor#hausordnung-luecken)

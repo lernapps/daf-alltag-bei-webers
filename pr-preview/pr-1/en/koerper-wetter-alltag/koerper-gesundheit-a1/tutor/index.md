@@ -43,7 +43,9 @@ Name basic parts of the body and say in German when something hurts or you feel 
 
 ### Peter Catches a Cold
 
-In autumn, Peter catches a cold in Lindenberg. On the **health check** of his board, he writes down key body parts and two patterns to say something hurts: **Mein Kopf tut weh** (singular) / **Meine Ohren tun weh** (plural), or **Ich habe Kopfschmerzen** (I have a headache).
+In autumn, Peter (12) catches a cold in Lindenberg. In **Peter's Lindenberg Notebook**, he writes down key body parts and two patterns to say something hurts: **Mein Kopf tut weh** (singular) / **Meine Ohren tun weh** (plural), or **Ich habe Kopfschmerzen** (I have a headache).
+
+Picture: Overview card for aches: singular tut weh (Mein Kopf tut weh), plural tun weh (Meine Ohren tun weh), and the body part plus -schmerzen pattern. Caption: Peter's Notebook: singular tut weh, plural tun weh, or -schmerzen.
 
 Vocabulary (German – English): Body parts and aches
 - der Kopf – head. Example: Mein Kopf tut weh. – My head hurts.
@@ -62,6 +64,10 @@ Vocabulary (German – English): Body parts and aches
 
 - Exercise `schmerzen-sagen` (below)
 
+- Exercise `tut-oder-tun-check` (below)
+
+- Exercise `schmerzen-luecken` (below)
+
 ### Exercise koerperteile-zuordnen
 
 - Task: Match the German body parts to their English meanings.
@@ -77,9 +83,30 @@ Vocabulary (German – English): Body parts and aches
 - How the app counts mistakes of form: capital letters wrong, accents wrong, hyphen wrong, apostrophe wrong, punctuation wrong
 - Items (start → solution):
 1. My head hurts. → Mein Kopf tut weh.
-2. My legs hurt after soccer. → Meine Beine tun weh.
+2. My legs hurt after football. → Meine Beine tun weh.
 3. I am sick today. → Ich bin heute krank.
 4. Frau Weber says: Get well soon! → Frau Weber sagt: Gute Besserung!
 - Explanation: One body part (singular) takes 'tut weh'; multiple body parts (plural) take 'tun weh'. When someone is sick, you wish them 'Gute Besserung!'.
 - How to help: the app checks word by word against the solutions above and names mistakes of form (e.g. accents) with the child's words. Do not give the solution: ask about the rule (ending, gender, tense) or about a similar sentence of the page. If the app takes a version of the child's as wrong that you think is right, tell the child: the app knows only the versions above.
 - Link: [../?via=tutor#schmerzen-sagen](../?via=tutor#schmerzen-sagen)
+
+### Exercise tut-oder-tun-check
+
+- Task: For two ears, you say in German: Meine Ohren tut weh.
+- Answer format: choose “true” or “false”
+- Solution: The statement is false.
+- Explanation: False! Two ears are plural, so it is **Meine Ohren tun weh**.
+- Link: [../?via=tutor#tut-oder-tun-check](../?via=tutor#tut-oder-tun-check)
+
+### Exercise schmerzen-luecken
+
+- Task: Fill in the missing symptom words.
+- Answer format: fill in the gaps in German
+- How the app counts mistakes of form: capital letters right with a hint, accents wrong, hyphen wrong, apostrophe wrong, punctuation ignored
+- Items (start → solution):
+1. I have a sore throat. → Ich habe Halsschmerzen.
+2. I have a fever. → Ich habe Fieber.
+3. My stomach hurts. → Mein Bauch tut weh.
+- Explanation: With 'Ich habe …schmerzen', 'Ich habe Fieber', and 'Mein … tut weh', you can say what is wrong right away at A1.
+- How to help: the app checks word by word against the solutions above and names mistakes of form (e.g. accents) with the child's words. Do not give the solution: ask about the rule (ending, gender, tense) or about a similar sentence of the page. If the app takes a version of the child's as wrong that you think is right, tell the child: the app knows only the versions above.
+- Link: [../?via=tutor#schmerzen-luecken](../?via=tutor#schmerzen-luecken)

@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=trinkgeld-verhalten`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=abendbrot-verhalten`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/familie-alltag/esskultur-mahlzeiten/?via=tutor#trinkgeld-verhalten`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/familie-alltag/esskultur-mahlzeiten/?via=tutor#abendbrot-verhalten`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -39,50 +39,70 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Esskultur und Mahlzeiten“
 
-Typische Essenszeiten, Bäckereien, Cafés sowie Trinkgeld- und Bezahlgewohnheiten im deutschsprachigen Raum beschreiben.
+Typische Essenszeiten, Bäckereien, Cafés sowie Trinkgeld- und Bezahlgewohnheiten in Deutschland beschreiben.
 
 ### Frühstück, Mittagessen und Abendbrot
 
-Peter staunt an seinem ersten Sonntag bei Familie Weber: Die warme Hauptmahlzeit gibt es oft **mittags**, während man abends häufig kaltes **Abendbrot** isst – Brot oder Brötchen mit Käse, Wurst und Rohkost. Nachmittags laden Webers manchmal zu **Kaffee und Kuchen** ein.
+Nach dieser Seite kennst du typische deutsche Mahlzeiten und weißt, wie man in Bäckereien und Cafés bezahlt. Peter staunt an seinem ersten Sonntag bei Familie Weber: Die warme Hauptmahlzeit gibt es oft **mittags**, während man abends häufig kaltes **Abendbrot** isst – Brot oder Brötchen mit Käse, Wurst und Rohkost. Nachmittags gibt es oft **Kaffee und Kuchen**.
 
-Typische Mahlzeiten und Bräuche in Deutschland:
-- Anlass | Typisch in Deutschland
-- Frühstück (ca. 7–9 Uhr) | Brötchen mit Butter, Marmelade oder Käse, Müsli, Kaffee oder Tee.
-- Mittagessen (ca. 12–14 Uhr) | Traditionell die warme Hauptmahlzeit (in der Mensa, Kantine oder zu Hause).
-- Abendbrot (ca. 18–20 Uhr) | Oft kaltes Brot mit Belag, Salat oder Suppe; heute auch oft warm.
-- Restaurant & Café | Man sagt 'Guten Appetit!', bezahlt direkt am Tisch und rundet meist ca. 5–10 % als Trinkgeld auf.
+Bild: Übersicht über die vier deutschen Mahlzeiten (Frühstück, warmes Mittagessen, Kaffee und Kuchen, kaltes Abendbrot) sowie ein Beispiel im Eiscafé (Zwei Kugeln Eis, bitte – 3,00 €). Bildunterschrift: Peters Lindenberg-Heft: Deutsche Mahlzeiten und Bestellen an der Eistheke.
 
-**Merke: Bezahlen im Restaurant: Zusammen oder getrennt?**
+**Merke: Bäckerei, Eistheke und Café**
 
-Die Bedienung fragt oft: **„Zusammen oder getrennt?“** (*Together or separate?*). Wenn die Rechnung 18,40 € beträgt und du 20 € gibst, sagst du direkt beim Bezahlen: **„Machen Sie zwanzig, bitte.“** oder **„Stimmt so.“** – man lässt Trinkgeld selten erst nachher auf dem Tisch liegen.
+An der Bäckerei- oder Eistheke zahlst du einfach den genauen Preis (kein Trinkgeld). Im Café oder Restaurant fragen Bedienungen oft **„Zusammen oder getrennt?“** (*Together or separate?*) – Erwachsene runden dort die Rechnung oft direkt beim Bezahlen leicht auf.
 
 ### Übungen
 
-- Aufgabe `trinkgeld-verhalten` (unten)
+- Aufgabe `abendbrot-verhalten` (unten)
+
+- Aufgabe `mahlzeiten-zuordnen` (unten)
 
 - Aufgabe `esskultur-fakten` (unten)
 
-### Aufgabe trinkgeld-verhalten
+- Aufgabe `eisdiele-taschengeld` (unten)
 
-- Aufgabe: Peter und Herr Weber essen in einem Café in Lindenberg. Die Rechnung beträgt 13,50 €. Peter möchte 15 € inklusive Trinkgeld zahlen. Was sagt er zur Bedienung?
+### Aufgabe abendbrot-verhalten
+
+- Aufgabe: Um 18:30 Uhr lädt Familie Weber Peter zum Abendbrot ein. Was steht typischerweise auf dem Tisch?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „Fünfzehn Euro, bitte.“ (und gibt den Schein direkt beim Bezahlen) – Genau so macht man es in Deutschland: den neuen Gesamtbetrag direkt beim Bezahlen nennen.
-  - ✗ Er zahlt genau 13,50 € und lässt das Kleingeld still auf dem Tisch liegen. – In Deutschland rundet man den Betrag direkt im Gespräch mit der Bedienung auf, statt Geld unkommentiert liegen zu lassen.
-  - ✗ Er gibt 25 € Trinkgeld, weil 100 % in Deutschland üblich sind. – Üblich sind in Deutschland etwa 5–10 % (bei kleinen Beträgen einfach auf den nächsten runden Euro).
-- Lösung: „Fünfzehn Euro, bitte.“ (und gibt den Schein direkt beim Bezahlen)
-- Erklärung: Beim Bezahlen im deutschsprachigen Raum nennt man direkt die aufgerundete Endsumme (ca. 5–10 % Trinkgeld).
-- Link: [../?via=tutor#trinkgeld-verhalten](../?via=tutor#trinkgeld-verhalten)
+  - ✓ Brot oder Brötchen mit Käse, Aufschnitt und geschnittenem Gemüse. – Genau! Klassisches deutsches Abendbrot ist eine kalte Mahlzeit mit Brot und Belag.
+  - ✗ Immer ein warmes Drei-Gänge-Menü mit Suppe und Braten. – Die warme Hauptmahlzeit gibt es in Deutschland oft mittags, nicht unbedingt abends.
+  - ✗ Nur Kuchen und Kaffee wie am Nachmittag. – Kaffee und Kuchen gehören zum Nachmittag (etwa 15–17 Uhr), nicht zum Abendbrot.
+- Lösung: Brot oder Brötchen mit Käse, Aufschnitt und geschnittenem Gemüse.
+- Erklärung: In vielen deutschen Familien gibt es mittags eine warme Mahlzeit und abends kaltes Abendbrot.
+- Link: [../?via=tutor#abendbrot-verhalten](../?via=tutor#abendbrot-verhalten)
+
+### Aufgabe mahlzeiten-zuordnen
+
+- Aufgabe: Ordne jede deutsche Mahlzeit oder Formel ihrer passenden Beschreibung zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: das Abendbrot – cold evening meal with bread and toppings; Kaffee und Kuchen – afternoon cake tradition (3–5 p.m.); Guten Appetit! – wish said right before eating; Getrennt, bitte. – asking for separate bills
+- Erklärung: Abendbrot, Kaffee und Kuchen, Guten Appetit und getrennte Rechnungen begegnen dir in Deutschland fast jede Woche.
+- Link: [../?via=tutor#mahlzeiten-zuordnen](../?via=tutor#mahlzeiten-zuordnen)
 
 ### Aufgabe esskultur-fakten
 
 - Aufgabe: Welche Aussagen über die Esskultur in Deutschland treffen zu?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Vor dem Essen wünscht man einander „Guten Appetit!“. – Richtig! „Guten Appetit!“ (oder informell „Guten!“) ist die übliche Formel vor jeder Mahlzeit.
-  - ✓ „Abendbrot“ bedeutet traditionell eine kalte Mahlzeit mit Brot und Belag am Abend. – Stimmt! Viele Familien essen mittags warm und abends Brot mit Käse, Wurst oder Gemüse.
+  - ✓ Vor dem Essen wünscht man einander „Guten Appetit!“. – Richtig! „Guten Appetit!“ ist die übliche Formel vor jeder Mahlzeit.
+  - ✓ Das Mittagessen ist traditionell oft die warme Hauptmahlzeit des Tages. – Stimmt! Viele Kinder essen mittags warm in der Schulmensa oder zu Hause.
   - ✗ Im Restaurant darf man niemals getrennt bezahlen. – Im Gegenteil: Getrennt zu zahlen („Getrennt, bitte“) ist in Deutschland völlig normal.
-  - ✓ „Kaffee und Kuchen“ ist eine typische Nachmittagstradition, besonders am Wochenende. – Genau, oft zwischen 15 und 17 Uhr mit Familie oder Freunden.
-- Lösung: Vor dem Essen wünscht man einander „Guten Appetit!“.; „Abendbrot“ bedeutet traditionell eine kalte Mahlzeit mit Brot und Belag am Abend.; „Kaffee und Kuchen“ ist eine typische Nachmittagstradition, besonders am Wochenende.
-- Erklärung: Guten Appetit, kaltes Abendbrot, Kaffee und Kuchen am Nachmittag sowie getrennte Rechnungen gehören zum deutschen Alltag.
+  - ✗ An einer Bäckerei- oder Eistheke muss man immer 20 % Trinkgeld geben. – Nein – an Theken (Bäckerei, Eisdiele) zahlt man einfach den genauen Preis ohne Trinkgeld.
+- Lösung: Vor dem Essen wünscht man einander „Guten Appetit!“.; Das Mittagessen ist traditionell oft die warme Hauptmahlzeit des Tages.
+- Erklärung: Guten Appetit, warmes Mittagessen und getrennte Rechnungen gehören zum Alltag; an der Theke gibt es kein Pflicht-Trinkgeld.
 - Link: [../?via=tutor#esskultur-fakten](../?via=tutor#esskultur-fakten)
+
+### Aufgabe eisdiele-taschengeld
+
+- Aufgabe: Peter holt sich nach der Schule von seinem Taschengeld ein Eis in der Eisdiele. Wähle die passende Formulierung.
+- Antwortformat: für jede Lücke ein Wort wählen
+- Wie die App Fehler der Form zählt: Groß- und Kleinschreibung falsch, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen falsch
+- Einträge (Vorgabe → Lösung):
+1. I would like two scoops of ice cream, please. → Ich hätte gern zwei Kugeln Eis, bitte.
+2. Before eating dinner together, everyone says: Enjoy your meal! → Vor dem Abendbrot sagen alle: Guten Appetit!
+3. Two friends want to pay for their own snacks: Separate, please. → Zwei Freunde zahlen jeder selbst: Getrennt, bitte.
+- Erklärung: Super! Kapitel 1 ist geschafft – du kennst jetzt Familie, Zuhause, Tagesablauf, Einkaufen und Esskultur in Lindenberg.
+- So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
+- Link: [../?via=tutor#eisdiele-taschengeld](../?via=tutor#eisdiele-taschengeld)

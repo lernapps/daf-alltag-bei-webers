@@ -45,11 +45,11 @@ Quick recap before starting with the Webers: greetings, numbers and prices, time
 
 ### Quick Refresher
 
-Before Peter opens his **Home-and-Daily-Life Board** at the Webers' house in Lindenberg, do a quick mental check on these four prerequisites:
-- **Greetings and introductions**: I can greet people, say goodbye, and give basic personal details like my name, age, and country (*Hallo, ich bin Peter. Ich komme aus den USA.*).
-- **Numbers and prices**: I can understand and say numbers, prices in euros and cents, and phone numbers (*3,50 € — drei Euro fünfzig*).
-- **Time, days, months, and dates**: I can tell the time (formal and informal) and name days of the week, months, and dates (*Am Montag um halb acht*).
-- **Everyday politeness in D-A-CH**: I can use typical greeting, thanking, and apologizing conventions in German-speaking everyday life (*Guten Morgen! Danke schön! Entschuldigung!*).
+Before Peter opens his **Lindenberg Notebook** at the Webers' house, do a quick mental check on these four basics:
+- **Greetings and introductions**: Say hi, bye, and your name, age, and country (*Hallo, ich bin Peter. Ich komme aus England.*).
+- **Numbers and prices**: Understand and say prices in euros and cents (*3,50 € — drei Euro fünfzig*).
+- **Time and days**: Tell the time and name days of the week (*Am Montag um halb acht*).
+- **Everyday politeness in Germany**: Use polite greetings, thanks, and apologies (*Guten Morgen! Danke schön! Entschuldigung!*).
 
 - Exercise `kap1-vorwissen-check` (below)
 

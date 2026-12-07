@@ -62,6 +62,10 @@ In Deutschland öffnen Familien die Weihnachtsgeschenke schon am Abend des **24.
 
 - Aufgabe `feiertage-geschaefte` (unten)
 
+- Aufgabe `feiertage-jahr-ordnen` (unten)
+
+- Aufgabe `feiertagsgruesse-luecken` (unten)
+
 ### Aufgabe feiertage-gruesse
 
 - Aufgabe: Welcher Gruß oder Brauch gehört zu welchem Anlass?
@@ -77,3 +81,24 @@ In Deutschland öffnen Familien die Weihnachtsgeschenke schon am Abend des **24.
 - Lösung: Die Aussage stimmt.
 - Erklärung: Richtig! Beide Tage sind gesetzliche Feiertage in ganz Deutschland – man kauft also am Tag vorher ein.
 - Link: [../?via=tutor#feiertage-geschaefte](../?via=tutor#feiertage-geschaefte)
+
+### Aufgabe feiertage-jahr-ordnen
+
+- Aufgabe: Ordne diese vier deutschen Feiertage im Kalenderjahr von Januar bis Dezember.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Neujahr (1.1.), 2. Ostern (Frühling), 3. Tag der Einheit (3.10.), 4. Weihnachten (24.12.)
+- Erklärung: So verläuft das Feiertagsjahr in Deutschland: Neujahr im Januar, Ostern im Frühling, 3. Oktober im Herbst, Weihnachten im Dezember.
+- Link: [../?via=tutor#feiertage-jahr-ordnen](../?via=tutor#feiertage-jahr-ordnen)
+
+### Aufgabe feiertagsgruesse-luecken
+
+- Aufgabe: Ergänze die passenden deutschen Feiertagsgrüße.
+- Antwortformat: die Lücken auf Deutsch füllen
+- Wie die App Fehler der Form zählt: Groß- und Kleinschreibung richtig mit Hinweis, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen egal
+- Einträge (Vorgabe → Lösung):
+1. Merry Christmas! → Frohe Weihnachten!
+2. Happy Easter! → Frohe Ostern!
+3. Happy New Year! → Frohes neues Jahr!
+- Erklärung: Feiertagsnamen wie Weihnachten, Ostern und Jahr sind Nomen und werden immer großgeschrieben.
+- So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
+- Link: [../?via=tutor#feiertagsgruesse-luecken](../?via=tutor#feiertagsgruesse-luecken)

@@ -43,7 +43,9 @@ Wichtige Körperteile benennen und auf Deutsch sagen, wenn etwas wehtut oder man
 
 ### Peter hat eine Erkältung
 
-Im Herbst erwischt Peter in Lindenberg eine Erkältung. Auf dem **Gesundheitscheck** seiner Tafel notiert er die wichtigsten Körperteile und zwei Muster, um Schmerzen zu nennen: **Mein Kopf tut weh** (Singular) / **Meine Ohren tun weh** (Plural) oder **Ich habe Kopfschmerzen**.
+Im Herbst erwischt Peter (12) in Lindenberg eine Erkältung. In **Peters Lindenberg-Heft** notiert er die wichtigsten Körperteile und zwei Muster, um Schmerzen zu nennen: **Mein Kopf tut weh** (Singular) / **Meine Ohren tun weh** (Plural) oder **Ich habe Kopfschmerzen**.
+
+Bild: Übersichtskarte zu Schmerzen: Singular tut weh (Mein Kopf tut weh), Plural tun weh (Meine Ohren tun weh), und das Muster Körperteil plus -schmerzen. Bildunterschrift: Peters Lindenberg-Heft: Singular tut weh, Plural tun weh, oder -schmerzen.
 
 Vokabeln (Deutsch – Englisch): Körperteile und Schmerzen
 - der Kopf – head. Beispiel: Mein Kopf tut weh. – My head hurts.
@@ -62,6 +64,10 @@ Vokabeln (Deutsch – Englisch): Körperteile und Schmerzen
 
 - Aufgabe `schmerzen-sagen` (unten)
 
+- Aufgabe `tut-oder-tun-check` (unten)
+
+- Aufgabe `schmerzen-luecken` (unten)
+
 ### Aufgabe koerperteile-zuordnen
 
 - Aufgabe: Ordne die deutschen Körperteile ihren englischen Bedeutungen zu.
@@ -77,9 +83,30 @@ Vokabeln (Deutsch – Englisch): Körperteile und Schmerzen
 - Wie die App Fehler der Form zählt: Groß- und Kleinschreibung falsch, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen falsch
 - Einträge (Vorgabe → Lösung):
 1. My head hurts. → Mein Kopf tut weh.
-2. My legs hurt after soccer. → Meine Beine tun weh.
+2. My legs hurt after football. → Meine Beine tun weh.
 3. I am sick today. → Ich bin heute krank.
 4. Frau Weber says: Get well soon! → Frau Weber sagt: Gute Besserung!
 - Erklärung: Ein Körperteil im Singular braucht 'tut weh', mehrere Körperteile im Plural brauchen 'tun weh'. Wer krank ist, bekommt 'Gute Besserung!' gewünscht.
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
 - Link: [../?via=tutor#schmerzen-sagen](../?via=tutor#schmerzen-sagen)
+
+### Aufgabe tut-oder-tun-check
+
+- Aufgabe: Für zwei Ohren sagt man auf Deutsch: Meine Ohren tut weh.
+- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
+- Lösung: Die Aussage stimmt nicht.
+- Erklärung: Falsch! Zwei Ohren sind Plural, deshalb heißt es **Meine Ohren tun weh**.
+- Link: [../?via=tutor#tut-oder-tun-check](../?via=tutor#tut-oder-tun-check)
+
+### Aufgabe schmerzen-luecken
+
+- Aufgabe: Ergänze die fehlenden Wörter zu Symptomen.
+- Antwortformat: die Lücken auf Deutsch füllen
+- Wie die App Fehler der Form zählt: Groß- und Kleinschreibung richtig mit Hinweis, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen egal
+- Einträge (Vorgabe → Lösung):
+1. I have a sore throat. → Ich habe Halsschmerzen.
+2. I have a fever. → Ich habe Fieber.
+3. My stomach hurts. → Mein Bauch tut weh.
+- Erklärung: Mit 'Ich habe …schmerzen', 'Ich habe Fieber' und 'Mein … tut weh' kannst du auf A1 sofort sagen, was los ist.
+- So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
+- Link: [../?via=tutor#schmerzen-luecken](../?via=tutor#schmerzen-luecken)

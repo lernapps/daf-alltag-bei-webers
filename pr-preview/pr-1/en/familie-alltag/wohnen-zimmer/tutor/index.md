@@ -41,45 +41,57 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Name rooms, furniture, and everyday household items to describe a home.
 
-### The Webers' Floor Plan
+### Which Article Fits the Room?
 
-Next section on Peter's **Home-and-Daily-Life Board**: the floor plan of the house in Lindenberg. Downstairs are **das Wohnzimmer** (living room), **die Küche** (kitchen), and **der Flur** (hallway). Upstairs, Peter has his own room next to **das Bad** (bathroom).
+After this page you can describe rooms and furniture in a house or apartment in German. Peter draws his family's new house in Lindenberg in his notebook. Many German room words are **compound nouns** — and the **last part** always decides the article (*das Zimmer* → *das Wohnzimmer*).
+
+- Exercise `zimmer-artikel` (below)
+
+### The Floor Plan in Lindenberg
+
+Picture: Floor plan of Peter's new house in Lindenberg: upstairs bedroom, bathroom, and parents' bedroom; downstairs living room, hallway, and kitchen, color-coded by article der, die, das. Caption: Peter's Notebook: upstairs and downstairs — blue = der, red = die, green = das.
 
 Vocabulary (German – English): Rooms and furniture in the house
 - die Wohnung / das Haus – apartment / house
 - das Wohnzimmer – living room. Example: Im Wohnzimmer steht ein großes Sofa. – In the living room there is a big sofa.
-- die Küche, \"die Küchen\" – kitchen
+- die Küche, die Küchen – kitchen
 - das Schlafzimmer – bedroom
 - das Bad / das Badezimmer – bathroom
 - der Flur – hallway
-- das Bett, \"die Betten\" – bed
-- der Schreibtisch, \"die Schreibtische\" – desk
-- der Stuhl, \"die Stühle\" – chair
-- der Schrank, \"die Schränke\" – wardrobe / cupboard
-- das Regal, \"die Regale\" – shelf / bookcase
-- die Lampe, \"die Lampen\" – lamp
-
-**Remember: Article Tip: Compound Nouns**
-
-In German compound nouns, the **last part** always determines the article: *das Zimmer* → *das Wohnzimmer*, *das Schlafzimmer*; *der Tisch* → *der Schreibtisch*.
+- das Bett, die Betten – bed
+- der Schreibtisch, die Schreibtische – desk
+- der Stuhl, die Stühle – chair
+- der Schrank, die Schränke – wardrobe / cupboard
+- das Regal, die Regale – shelf / bookcase
+- die Lampe, die Lampen – lamp
 
 ### Practice
 
-- Exercise `zimmer-artikel` (below)
+- Exercise `raeume-zuordnen` (below)
 
 - Exercise `moebel-luecken` (below)
 
+- Exercise `zimmer-schreiben` (below)
+
 ### Exercise zimmer-artikel
 
-- Task: Which sentence describes Peter's room accurately in German?
+- Task: Which sentence describes Peter's new room in Lindenberg accurately in German?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ In meinem Zimmer stehen ein Bett, ein Schreibtisch und ein Regal. – Correct! All three items are typical bedroom furniture with the right indefinite articles.
+  - ✓ In meinem Zimmer stehen ein Bett, ein Schreibtisch und ein Regal. – Correct! All three items are typical bedroom furniture with the right article 'ein' (for der/das).
   - ✗ In meinem Zimmer stehen eine Küche, ein Flur und ein Haus. – Küche, Flur, and Haus are rooms or the building itself, not furniture inside a room.
   - ✗ In meinem Zimmer stehen eine Bett und eine Schreibtisch. – It is 'das Bett' (ein Bett) and 'der Schreibtisch' (ein Schreibtisch), not 'eine'.
 - Solution: In meinem Zimmer stehen ein Bett, ein Schreibtisch und ein Regal.
-- Explanation: For masculine (der) and neuter (das) nouns, the nominative indefinite article is 'ein'; for feminine (die) nouns, it is 'eine'.
+- Explanation: For masculine (der) and neuter (das) nouns, the indefinite article is 'ein'; for feminine (die) nouns, it is 'eine'.
 - Link: [../?via=tutor#zimmer-artikel](../?via=tutor#zimmer-artikel)
+
+### Exercise raeume-zuordnen
+
+- Task: Match each room or piece of furniture to its English meaning.
+- Answer format: match each item on the left with one on the right
+- Solution: der Flur – hallway; das Wohnzimmer – living room; der Stuhl – chair; die Lampe – lamp
+- Explanation: Always learn every room and furniture word together with its article (der/die/das).
+- Link: [../?via=tutor#raeume-zuordnen](../?via=tutor#raeume-zuordnen)
 
 ### Exercise moebel-luecken
 
@@ -94,3 +106,17 @@ In German compound nouns, the **last part** always determines the article: *das 
 - Explanation: Küche (kitchen), Schreibtisch (desk), Schrank (wardrobe), and Regal (shelf) are core housing vocabulary.
 - How to help: the app checks word by word against the solutions above and names mistakes of form (e.g. accents) with the child's words. Do not give the solution: ask about the rule (ending, gender, tense) or about a similar sentence of the page. If the app takes a version of the child's as wrong that you think is right, tell the child: the app knows only the versions above.
 - Link: [../?via=tutor#moebel-luecken](../?via=tutor#moebel-luecken)
+
+### Exercise zimmer-schreiben
+
+- Task: Complete Lukas's description of the Webers' house in German.
+- Answer format: fill in the gaps in German
+- How the app counts mistakes of form: capital letters right with a hint, accents wrong, hyphen wrong, apostrophe wrong, punctuation ignored
+- Items (start → solution):
+1. My bed is next to the window. → Mein Bett steht neben dem Fenster.
+2. Downstairs there is a big living room. → Unten gibt es ein großes Wohnzimmer.
+3. Upstairs is the bathroom. → Oben ist das Bad.
+- The app's hint: All room and furniture words are nouns and start with a capital letter in German.
+- Explanation: Well done! You can now name rooms and furniture confidently. On the next page, Peter maps out his school day in Lindenberg.
+- How to help: the app checks word by word against the solutions above and names mistakes of form (e.g. accents) with the child's words. Do not give the solution: ask about the rule (ending, gender, tense) or about a similar sentence of the page. If the app takes a version of the child's as wrong that you think is right, tell the child: the app knows only the versions above.
+- Link: [../?via=tutor#zimmer-schreiben](../?via=tutor#zimmer-schreiben)

@@ -43,7 +43,9 @@ Describe clothes, sizes, physical appearance, and basic personality traits in Ge
 
 ### Inside the Weather-and-Wardrobe Closet
 
-Winter in Lindenberg is getting colder, so Peter goes shopping with Lukas and updates the **wardrobe closet** on his board. Three A2 phrases help when trying things on: **Welche Größe haben Sie?** (*What size do you wear?*), **Die Jacke passt gut** (*fits*), and **Blau steht dir!** (*suits you!*).
+Winter in Lindenberg is getting colder, so Peter goes shopping with Lukas and updates the **wardrobe card** in his Lindenberg Notebook. Three A2 phrases help when trying things on: **Welche Größe haben Sie?** (*What size do you wear?*), **Die Jacke passt gut** (*fits*), and **Blau steht dir!** (*suits you!*).
+
+Picture: Clothing tag showing sizes (S, M, L) and the difference between passen (size fits) and stehen (color or style suits someone). Caption: Peter's Notebook: passen = right size, stehen = looks good on you.
 
 Vocabulary (German – English): Clothing, appearance, and personality
 - die Jacke / der Mantel, \"die Jacken / die Mäntel\" – jacket / coat
@@ -60,6 +62,10 @@ Vocabulary (German – English): Clothing, appearance, and personality
 
 - Exercise `passen-oder-stehen` (below)
 
+- Exercise `kleidung-zuordnen` (below)
+
+- Exercise `stehen-bedeutung-check` (below)
+
 - Exercise `kleidung-beschreibung` (below)
 
 ### Exercise passen-oder-stehen
@@ -73,6 +79,22 @@ Vocabulary (German – English): Clothing, appearance, and personality
 - Solution: Die Jacke passt dir super!
 - Explanation: 'passen' describes the right size/fit; 'stehen' describes whether a color or style looks good on someone.
 - Link: [../?via=tutor#passen-oder-stehen](../?via=tutor#passen-oder-stehen)
+
+### Exercise kleidung-zuordnen
+
+- Task: Match the German clothing items to their English meanings.
+- Answer format: match each item on the left with one on the right
+- Solution: der Mantel – coat; die Hose – trousers; die Stiefel – boots; der Pullover – sweater
+- Explanation: Always learn clothing words with their article: der Mantel, die Hose, der Pullover, die Stiefel (plural).
+- Link: [../?via=tutor#kleidung-zuordnen](../?via=tutor#kleidung-zuordnen)
+
+### Exercise stehen-bedeutung-check
+
+- Task: The sentence Grün steht dir gut means that the color green looks good on someone.
+- Answer format: choose “true” or “false”
+- Solution: The statement is true.
+- Explanation: True! 'stehen' (with dative: dir, mir) says that a color or style looks good.
+- Link: [../?via=tutor#stehen-bedeutung-check](../?via=tutor#stehen-bedeutung-check)
 
 ### Exercise kleidung-beschreibung
 

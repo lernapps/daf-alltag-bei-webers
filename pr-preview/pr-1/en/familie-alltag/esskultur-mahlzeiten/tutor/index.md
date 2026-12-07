@@ -20,11 +20,11 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 
 ## Where the child is
 
-- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=trinkgeld-verhalten`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
+- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=abendbrot-verhalten`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
 - If the message says “The app says: …”, the app showed that for the child's input. Build on it without repeating it.
 - A line like “…, no. 16: right on try 2.” comes from “Back” in the app: the exercise, the number and how far the child got with it.
 - “I practised on …:” comes from “Back to the tutor”: this page with the numbers, then for each task practised how it went, a wrong one with the input and the app's message. Start with the wrong ones, one after the other.
-- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/familie-alltag/esskultur-mahlzeiten/?via=tutor#trinkgeld-verhalten`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
+- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/familie-alltag/esskultur-mahlzeiten/?via=tutor#abendbrot-verhalten`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
 
 ## Special requirements
 
@@ -39,40 +39,47 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Food Culture and Meals”
 
-Describe typical meal times, bakeries, cafés, and restaurant customs such as tipping and paying in German-speaking countries.
+Describe typical meal times, bakeries, cafés, and restaurant customs such as tipping and paying in Germany.
 
 ### Breakfast, Lunch, and Abendbrot
 
-Peter is surprised on his first Sunday at the Webers': the warm main meal is often eaten at **lunchtime**, while dinner is traditionally a cold **Abendbrot** — bread or rolls with cheese, cold cuts, and sliced vegetables. In the afternoon, the Webers sometimes have **Kaffee und Kuchen** (coffee and cake).
+After this page you know typical German meal times and how paying works in bakeries and cafés. Peter is surprised on his first Sunday with the Webers: the warm main meal is often eaten at **lunchtime**, while dinner is traditionally a cold **Abendbrot** — bread or rolls with cheese, cold cuts, and sliced vegetables. In the afternoon, families often enjoy **Kaffee und Kuchen** (coffee and cake).
 
-Typical meals and dining customs in Germany:
-- Occasion | Typical in Germany
-- Breakfast (approx. 7–9 a.m.) | Bread rolls with butter, jam or cheese, muesli, coffee or tea.
-- Lunch (approx. 12–2 p.m.) | Traditionally the warm main meal (at the school cafeteria, canteen, or home).
-- Abendbrot / Dinner (approx. 6–8 p.m.) | Often cold bread with toppings, salad, or soup; today also often warm.
-- Restaurant & Café | People say 'Guten Appetit!', pay at the table, and usually round up about 5–10% as a tip.
+Picture: Overview of the four German meal times (breakfast, warm lunch, coffee and cake, cold Abendbrot) plus an ice-cream counter example (Zwei Kugeln Eis, bitte — €3.00). Caption: Peter's Notebook: German meal times and ordering at an ice-cream counter.
 
-**Remember: Paying at a Restaurant: Together or Separate?**
+**Remember: Bakery, Ice-Cream Counter, and Café**
 
-The server often asks: **„Zusammen oder getrennt?“** (*Together or separate?*). If the bill is €18.40 and you hand over €20, you say directly when paying: **„Machen Sie zwanzig, bitte.“** (*Make it twenty*) or **„Stimmt so.“** (*Keep the change*) — people rarely leave a tip on the table afterward.
+At a bakery or ice-cream counter, you simply pay the exact price (no tip). At a sit-down café or restaurant, servers often ask **„Zusammen oder getrennt?“** (*Together or separate?*) — adults often round the bill up slightly when paying.
 
 ### Practice
 
-- Exercise `trinkgeld-verhalten` (below)
+- Exercise `abendbrot-verhalten` (below)
+
+- Exercise `mahlzeiten-zuordnen` (below)
 
 - Exercise `esskultur-fakten` (below)
 
-### Exercise trinkgeld-verhalten
+- Exercise `eisdiele-taschengeld` (below)
 
-- Task: Peter and Herr Weber eat at a café in Lindenberg. The bill is €13.50. Peter wants to pay €15 including tip. What does he say to the server?
+### Exercise abendbrot-verhalten
+
+- Task: At 6:30 p.m., the Webers invite Peter for Abendbrot. What is typically on the table?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ „Fünfzehn Euro, bitte.“ (handing over the bill directly when paying) – That is the standard custom in Germany: state the new total directly as you pay.
-  - ✗ He pays exactly €13.50 and silently leaves coins on the table afterward. – In Germany, you round up directly with the server rather than leaving coins silently on the table.
-  - ✗ He tips €25, because 100% is customary in Germany. – Customary tipping in Germany is around 5–10% (or rounding up to the next clean euro for small bills).
-- Solution: „Fünfzehn Euro, bitte.“ (handing over the bill directly when paying)
-- Explanation: When paying in German-speaking countries, you state the rounded-up total directly (about 5–10% tip).
-- Link: [../?via=tutor#trinkgeld-verhalten](../?via=tutor#trinkgeld-verhalten)
+  - ✓ Bread or rolls with cheese, cold cuts, and sliced vegetables. – Exactly! Traditional German Abendbrot is a cold meal with bread and toppings.
+  - ✗ Always a hot three-course dinner with soup and roast. – The warm main meal in Germany is often eaten at lunchtime rather than in the evening.
+  - ✗ Only cake and coffee like in the afternoon. – Kaffee und Kuchen is an afternoon tradition (around 3–5 p.m.), not Abendbrot.
+- Solution: Bread or rolls with cheese, cold cuts, and sliced vegetables.
+- Explanation: In many German families, lunch is warm and Abendbrot in the evening is a cold bread meal.
+- Link: [../?via=tutor#abendbrot-verhalten](../?via=tutor#abendbrot-verhalten)
+
+### Exercise mahlzeiten-zuordnen
+
+- Task: Match each German meal or dining phrase to its description.
+- Answer format: match each item on the left with one on the right
+- Solution: das Abendbrot – cold evening meal with bread and toppings; Kaffee und Kuchen – afternoon cake tradition (3–5 p.m.); Guten Appetit! – wish said right before eating; Getrennt, bitte. – asking for separate bills
+- Explanation: Abendbrot, Kaffee und Kuchen, Guten Appetit, and separate bills come up almost every week in Germany.
+- Link: [../?via=tutor#mahlzeiten-zuordnen](../?via=tutor#mahlzeiten-zuordnen)
 
 ### Exercise esskultur-fakten
 
@@ -80,9 +87,22 @@ The server often asks: **„Zusammen oder getrennt?“** (*Together or separate?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Before eating, people wish each other „Guten Appetit!“. – Correct! „Guten Appetit!“ is the standard phrase before meals.
-  - ✓ „Abendbrot“ traditionally means a cold evening meal with bread and toppings. – True! Many families eat a warm lunch and bread with cheese, cold cuts, or vegetables in the evening.
+  - ✓ Lunch (Mittagessen) is traditionally often the warm main meal of the day. – True! Many kids eat a warm lunch at the school cafeteria or at home.
   - ✗ You are never allowed to pay separately in a restaurant. – On the contrary: paying separately („Getrennt, bitte“) is completely normal in Germany.
-  - ✓ „Kaffee und Kuchen“ is a typical afternoon tradition, especially on weekends. – Exactly, often between 3 and 5 p.m. with family or friends.
-- Solution: Before eating, people wish each other „Guten Appetit!“.; „Abendbrot“ traditionally means a cold evening meal with bread and toppings.; „Kaffee und Kuchen“ is a typical afternoon tradition, especially on weekends.
-- Explanation: Saying Guten Appetit, cold Abendbrot, afternoon coffee and cake, and separate bills are all everyday German customs.
+  - ✗ At a bakery or ice-cream counter, you must always tip 20%. – No — at counters (bakery, ice-cream shop), you simply pay the exact price with no tip.
+- Solution: Before eating, people wish each other „Guten Appetit!“.; Lunch (Mittagessen) is traditionally often the warm main meal of the day.
+- Explanation: Saying Guten Appetit, warm lunch, and separate bills are everyday customs; counter shops do not expect a tip.
 - Link: [../?via=tutor#esskultur-fakten](../?via=tutor#esskultur-fakten)
+
+### Exercise eisdiele-taschengeld
+
+- Task: After school, Peter buys an ice cream with his pocket money at the ice-cream shop. Choose the right phrase.
+- Answer format: choose a word for each gap
+- How the app counts mistakes of form: capital letters wrong, accents wrong, hyphen wrong, apostrophe wrong, punctuation wrong
+- Items (start → solution):
+1. I would like two scoops of ice cream, please. → Ich hätte gern zwei Kugeln Eis, bitte.
+2. Before eating dinner together, everyone says: Enjoy your meal! → Vor dem Abendbrot sagen alle: Guten Appetit!
+3. Two friends want to pay for their own snacks: Separate, please. → Zwei Freunde zahlen jeder selbst: Getrennt, bitte.
+- Explanation: Great! Chapter 1 is complete — you now know family, home, daily routine, shopping, and meal customs in Lindenberg.
+- How to help: the app checks word by word against the solutions above and names mistakes of form (e.g. accents) with the child's words. Do not give the solution: ask about the rule (ending, gender, tense) or about a similar sentence of the page. If the app takes a version of the child's as wrong that you think is right, tell the child: the app knows only the versions above.
+- Link: [../?via=tutor#eisdiele-taschengeld](../?via=tutor#eisdiele-taschengeld)

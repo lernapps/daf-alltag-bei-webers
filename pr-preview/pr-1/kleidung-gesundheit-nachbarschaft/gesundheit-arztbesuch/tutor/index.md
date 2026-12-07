@@ -43,7 +43,7 @@ Symptome beschreiben, einfache Ratschläge in der Arztpraxis oder Apotheke verst
 
 ### Bei der Hausärztin und in der Apotheke
 
-Peters Erkältung wird schlimmer: Er hat **Husten**, **Schnupfen** und leichtes **Fieber**. Frau Weber ruft in der **Arztpraxis** an und macht einen **Termin**. Peter nimmt seine **Versichertenkarte** mit – danach holt er in der **Apotheke** Medikamente auf **Rezept**.
+Peters Erkältung wird schlimmer: Er hat **Husten**, **Schnupfen** und leichtes **Fieber**. Peters Mutter ruft in der **Arztpraxis** an und macht einen **Termin**. Zusammen bringen sie Peters **Versichertenkarte** mit – danach holen sie in der **Apotheke** den Hustensaft auf **Rezept** ab.
 
 Vokabeln (Deutsch – Englisch): Symptome, Arztbesuch und Apotheke
 - der Termin – appointment. Beispiel: Ich brauche bitte einen Termin bei Frau Dr. Klein. – I need an appointment with Dr. Klein, please.
@@ -57,15 +57,19 @@ Vokabeln (Deutsch – Englisch): Symptome, Arztbesuch und Apotheke
 
 **Beispiel: Ratschläge der Ärztin verstehen**
 
-- **„Nehmen Sie die Tabletten dreimal täglich nach dem Essen.“** (*Take the tablets three times a day after meals.*)
-- **„Bleiben Sie drei Tage im Bett und trinken Sie viel Tee.“** (*Stay in bed for three days and drink lots of tea.*)
-- **„Hier ist Ihre Krankschreibung für die Schule.“** (*Here is your sick note for school.*)
+- **„Nimm den Hustensaft dreimal täglich nach dem Essen.“** (*Take the cough syrup three times a day after meals.*)
+- **„Bleib drei Tage im Bett und trink viel Tee.“** (*Stay in bed for three days and drink lots of tea.*)
+- **„Hier ist die Krankschreibung für die Schule.“** (*Here is the sick note for school.*)
 
 ### Übungen
 
 - Aufgabe `arzt-begriffe` (unten)
 
 - Aufgabe `dosierung-verstehen` (unten)
+
+- Aufgabe `arztbesuch-ablauf` (unten)
+
+- Aufgabe `arzt-luecken` (unten)
 
 ### Aufgabe arzt-begriffe
 
@@ -86,3 +90,24 @@ Vokabeln (Deutsch – Englisch): Symptome, Arztbesuch und Apotheke
 - Lösung: Er nimmt zweimal am Tag jeweils eine Tablette, bevor er isst.
 - Erklärung: Wichtige Dosierungsangaben sind 'einmal / zweimal / dreimal täglich' sowie 'vor dem Essen' und 'nach dem Essen'.
 - Link: [../?via=tutor#dosierung-verstehen](../?via=tutor#dosierung-verstehen)
+
+### Aufgabe arztbesuch-ablauf
+
+- Aufgabe: Bringe den typischen Ablauf eines Arztbesuchs in Deutschland in die richtige Reihenfolge.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. In der Arztpraxis anrufen und einen Termin machen., 2. An der Anmeldung die Versichertenkarte zeigen., 3. Der Ärztin die Symptome beschreiben und ein Rezept bekommen., 4. Mit dem Rezept in der Apotheke das Medikament abholen.
+- Erklärung: So läuft ein Arztbesuch in Deutschland ab: Termin → Versichertenkarte → Untersuchung & Rezept → Apotheke.
+- Link: [../?via=tutor#arztbesuch-ablauf](../?via=tutor#arztbesuch-ablauf)
+
+### Aufgabe arzt-luecken
+
+- Aufgabe: Ergänze Peters Sätze für die Arztpraxis und Apotheke.
+- Antwortformat: die Lücken auf Deutsch füllen
+- Wie die App Fehler der Form zählt: Groß- und Kleinschreibung richtig mit Hinweis, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen egal
+- Einträge (Vorgabe → Lösung):
+1. I need an appointment, please. → Ich brauche bitte einen Termin.
+2. I have a cough and a fever. → Ich habe Husten und Fieber.
+3. I pick up the medicine at the pharmacy. → Ich hole das Medikament in der Apotheke ab.
+- Erklärung: Termin, Husten, Fieber und Apotheke sind zentrale Nomen für Arztbesuche auf A2.
+- So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
+- Link: [../?via=tutor#arzt-luecken](../?via=tutor#arzt-luecken)

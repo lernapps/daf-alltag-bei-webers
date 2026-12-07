@@ -45,14 +45,14 @@ Manage short everyday dialogues such as ordering food, shopping, and asking simp
 
 In Lindenberg, Peter handles short conversations at the bakery, café, or on the street using the same three-step pattern: **1. Greet**, **2. State your request or question**, **3. Pay and say goodbye**.
 
-**Example: Mini-Dialogue at Café Lindenberg**
+**Example: Mini-Dialogue at Eiscafé Lindenberg**
 
-- **Server:** Guten Tag! Was möchten Sie gern? (*Good day! What would you like?*)
-- **Peter:** Guten Tag! Ich hätte gern einen Apfelsaft und ein Stück Käsekuchen, bitte. (*I would like an apple juice and a slice of cheesecake, please.*)
+- **Server:** Guten Tag! Was möchtest du gern? (*Hello! What would you like?*)
+- **Peter:** Guten Tag! Ich hätte gern einen Apfelsaft und zwei Kugeln Eis, bitte. (*I would like an apple juice and two scoops of ice cream, please.*)
 - **Server:** Gern! Sonst noch etwas? (*Gladly! Anything else?*)
 - **Peter:** Nein, danke. Was kostet das zusammen? (*No, thank you. How much is that together?*)
-- **Server:** Das macht 6,80 €. (*That comes to €6.80.*)
-- **Peter:** Hier sind 7,50 €, stimmt so. Vielen Dank und auf Wiedersehen! (*Here is €7.50, keep the change. Thank you and goodbye!*)
+- **Server:** Das macht 4,50 €. (*That comes to €4.50.*)
+- **Peter:** Hier sind 5 €, bitte schön. Vielen Dank und tschüss! (*Here is €5. Thank you and bye!*)
 
 **Remember: When You Do Not Understand**
 
@@ -64,6 +64,10 @@ Two sentences save any A1 dialogue: **„Entschuldigung, können Sie das bitte w
 
 - Exercise `nachfragen-dialog` (below)
 
+- Exercise `dialog-saetze-zuordnen` (below)
+
+- Exercise `dialog-luecken` (below)
+
 ### Exercise dialog-reihenfolge
 
 - Task: Put this short bakery dialogue in the right order.
@@ -74,12 +78,33 @@ Two sentences save any A1 dialogue: **„Entschuldigung, können Sie das bitte w
 
 ### Exercise nachfragen-dialog
 
-- Task: The pharmacist speaks very quickly and Peter misses the price. What is the best thing to say?
+- Task: The shop assistant speaks very quickly and Peter misses the price. What is the best thing to say?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Entschuldigung, können Sie das bitte noch einmal langsamer sagen? – Polite, clear, and effective: you ask for a slower repetition.
-  - ✗ Guten Appetit! Ich habe zwei Geschwister. – That fits neither the pharmacy context nor your question about the price.
+  - ✗ Guten Appetit! Ich habe zwei Geschwister. – That fits neither the shop context nor your question about the price.
   - ✗ Tschüss, das macht nichts! – That ends the conversation without finding out the price.
 - Solution: Entschuldigung, können Sie das bitte noch einmal langsamer sagen?
 - Explanation: With 'Entschuldigung, können Sie das bitte wiederholen / langsamer sagen?', you stay in control of any everyday conversation.
 - Link: [../?via=tutor#nachfragen-dialog](../?via=tutor#nachfragen-dialog)
+
+### Exercise dialog-saetze-zuordnen
+
+- Task: Match each phrase to its role in a shop dialogue.
+- Answer format: match each item on the left with one on the right
+- Solution: Ich hätte gern eine Brezel, bitte. – Stating what you want; Sonst noch etwas? – Shop assistant asking if you need more; Was kostet das zusammen? – Asking for the total price; Sprechen Sie bitte etwas langsamer? – Politely asking someone to slow down
+- Explanation: These four phrases cover almost every short shopping dialogue at A1.
+- Link: [../?via=tutor#dialog-saetze-zuordnen](../?via=tutor#dialog-saetze-zuordnen)
+
+### Exercise dialog-luecken
+
+- Task: Complete Peter's sentences at the Lindenberg kiosk.
+- Answer format: fill in the gaps in German
+- How the app counts mistakes of form: capital letters right with a hint, accents wrong, hyphen wrong, apostrophe wrong, punctuation ignored
+- Items (start → solution):
+1. I would like an apple juice, please. → Ich hätte gern einen Apfelsaft, bitte.
+2. How much does that cost together? → Was kostet das zusammen?
+3. Excuse me, could you please repeat that? → Entschuldigung, können Sie das bitte wiederholen?
+- Explanation: With 'Ich hätte gern …', 'Was kostet das zusammen?', and '… bitte wiederholen?', you order politely and confidently.
+- How to help: the app checks word by word against the solutions above and names mistakes of form (e.g. accents) with the child's words. Do not give the solution: ask about the rule (ending, gender, tense) or about a similar sentence of the page. If the app takes a version of the child's as wrong that you think is right, tell the child: the app knows only the versions above.
+- Link: [../?via=tutor#dialog-luecken](../?via=tutor#dialog-luecken)

@@ -43,15 +43,17 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ### Peters und Minas Gesundheits-Bilanz
 
-Im Frühling vergleichen Peter und Mina ihre Gewohnheiten auf dem **Gesundheitscheck** der Tafel: Mina trainiert dreimal pro Woche im **Sportverein** und achtet auf **ausgewogene Ernährung**; Peter merkt vor Klassenarbeiten, wie sehr **Stress** und Schlafmangel die Konzentration drücken.
+Im Frühling vergleichen Peter und Lukas ihre Gewohnheiten in **Peters Lindenberg-Heft**: Lukas trainiert dreimal pro Woche im **Sportverein** und achtet auf **ausgewogene Ernährung**; Peter merkt vor Klassenarbeiten, wie sehr **Stress** und Schlafmangel die Konzentration drücken.
+
+Bild: Vier Säulen der Gesundheit auf einer Karte: ausgewogene Ernährung, Bewegung im Sportverein, Entspannung gegen Stress und ausreichend Schlaf. Bildunterschrift: Peters Lindenberg-Heft: Vier Bausteine für Gesundheit und Wohlbefinden.
 
 Vokabeln (Deutsch – Englisch): Wortschatz für Ernährung, Fitness und Stress (B1)
 - die ausgewogene Ernährung – balanced nutrition. Beispiel: Eine ausgewogene Ernährung enthält viel Gemüse und Vollkorn. – A balanced diet includes plenty of vegetables and whole grains.
 - die Bewegung / der Sportverein – physical exercise / sports club
 - der Stress / sich entspannen – stress / to relax. Beispiel: Nach der Schule entspanne ich mich beim Joggen. – After school I relax by jogging.
 - der Schlafmangel / ausreichend schlafen – lack of sleep / to get enough sleep
-- die Vorsorge / die Krankenkasse – preventive healthcare / health insurance provider. Hinweis: In Deutschland übernehmen gesetzliche Krankenkassen viele Vorsorgeuntersuchungen.
-- verzichten auf (+ Akk.) – to cut down on / do without. Beispiel: Ich versuche, auf zu viel Zucker zu verzichten. – I try to cut down on too much sugar.
+- die Pause / frisch kochen – break / to cook fresh meals. Hinweis: Regelmäßige Pausen ohne Handy helfen beim Abschalten vor Klassenarbeiten.
+- verzichten auf (+ Objekt) – to cut down on / do without. Beispiel: Ich versuche, auf zu viel Zucker zu verzichten. – I try to cut down on too much sugar.
 
 Argumente und Ratschläge auf B1 formulieren:
 - Ziel | Redemittel (B1)
@@ -63,19 +65,39 @@ Argumente und Ratschläge auf B1 formulieren:
 
 - Aufgabe `b1-ratschlag-waehlen` (unten)
 
+- Aufgabe `b1-gesundheit-zuordnen` (unten)
+
+- Aufgabe `b1-bewegung-check` (unten)
+
 - Aufgabe `b1-gesundheit-luecken` (unten)
 
 ### Aufgabe b1-ratschlag-waehlen
 
-- Aufgabe: Peter klagt vor einer schweren Mathearbeit: „Ich lerne bis Mitternacht, trinke drei Energy-Drinks und kann nicht schlafen.“ Welcher B1-Ratschlag von Mina passt sprachlich und inhaltlich am besten?
+- Aufgabe: Peter klagt vor einer schweren Mathearbeit: „Ich schaue abends zu lange aufs Handy, trinke viel Cola und kann nicht schlafen.“ Welcher B1-Ratschlag von Lukas passt sprachlich und inhaltlich am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ An deiner Stelle würde ich abends auf Energy-Drinks verzichten und früher schlafen gehen, weil Schlafmangel die Konzentration verschlechtert. – Starkes B1! Der Satz kombiniert Konjunktiv II ('würde'), 'verzichten auf' und einen begründeten 'weil'-Nebensatz.
+  - ✓ An deiner Stelle würde ich abends auf Cola verzichten und das Handy früher weglegen, weil Schlafmangel die Konzentration verschlechtert. – Starkes B1! Der Satz kombiniert die höfliche 'würde'-Form (Konjunktiv II), 'verzichten auf' und einen begründeten 'weil'-Nebensatz.
   - ✗ Ich habe Kopfschmerzen und mein Bein tut weh. – Das beschreibt eigene A1-Symptome, gibt aber keinen Ratschlag zu Peters Stressproblem.
-  - ✗ Trink noch mehr Energy-Drinks, deshalb wirst du sofort entspannt. – Inhaltlich falsch: Energy-Drinks verstärken Unruhe und Schlafmangel statt zu entspannen.
-- Lösung: An deiner Stelle würde ich abends auf Energy-Drinks verzichten und früher schlafen gehen, weil Schlafmangel die Konzentration verschlechtert.
+  - ✗ Trink noch mehr Cola und bleib bis zwei Uhr wach, deshalb wirst du sofort entspannt. – Inhaltlich falsch: Zu viel Cola und wenig Schlaf verstärken Unruhe statt zu entspannen.
+- Lösung: An deiner Stelle würde ich abends auf Cola verzichten und das Handy früher weglegen, weil Schlafmangel die Konzentration verschlechtert.
 - Erklärung: Auf B1-Niveau verbindest du Empfehlungen ('An deiner Stelle würde ich …') mit klaren Begründungen ('weil …', 'deshalb …').
 - Link: [../?via=tutor#b1-ratschlag-waehlen](../?via=tutor#b1-ratschlag-waehlen)
+
+### Aufgabe b1-gesundheit-zuordnen
+
+- Aufgabe: Ordne die deutschen B1-Begriffe ihren englischen Bedeutungen zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: die ausgewogene Ernährung – balanced nutrition; der Schlafmangel – lack of sleep; die Pause – break; sich entspannen – to relax
+- Erklärung: Diese vier Begriffe helfen dir, über Lebensstil, Schlaf und Pausen auf B1 zu sprechen.
+- Link: [../?via=tutor#b1-gesundheit-zuordnen](../?via=tutor#b1-gesundheit-zuordnen)
+
+### Aufgabe b1-bewegung-check
+
+- Aufgabe: Regelmäßige Bewegung im Sportverein oder draußen hilft dabei, Stress abzubauen.
+- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
+- Lösung: Die Aussage stimmt.
+- Erklärung: Richtig! Bewegung baut Stress ab und hilft, abends besser zu schlafen.
+- Link: [../?via=tutor#b1-bewegung-check](../?via=tutor#b1-bewegung-check)
 
 ### Aufgabe b1-gesundheit-luecken
 
@@ -85,8 +107,8 @@ Argumente und Ratschläge auf B1 formulieren:
 - Einträge (Vorgabe → Lösung):
 1. I try to cut down on too much sugar. → Ich versuche, auf zu viel Zucker zu verzichten.
 2. Regular exercise reduces stress. → Regelmäßige Bewegung baut Stress ab.
-3. My health insurance covers preventive check-ups. → Meine Krankenkasse übernimmt die Vorsorge.
-- Tipp der App: Achte auf Großschreibung bei Nomen (Bewegung, Stress, Krankenkasse, Vorsorge) und Kleinschreibung beim Verb 'verzichten'.
-- Erklärung: Mit 'verzichten auf', 'Bewegung', 'Stress abbauen', 'Krankenkasse' und 'Vorsorge' kannst du Gesundheitsthemen differenziert diskutieren.
+3. After school I relax at the sports club. → Nach der Schule entspanne ich mich im Sportverein.
+- Tipp der App: Achte auf Großschreibung bei Nomen (Bewegung, Stress, Sportverein) und Kleinschreibung beim Verb 'verzichten'.
+- Erklärung: Mit 'verzichten auf', 'Bewegung', 'Stress abbauen' und 'Sportverein' kannst du Gesundheitsthemen auf B1 klar diskutieren.
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
 - Link: [../?via=tutor#b1-gesundheit-luecken](../?via=tutor#b1-gesundheit-luecken)

@@ -53,7 +53,7 @@ Am Sonntagabend schreibt Peter eine längere E-Mail an seinen Freund Ben. Eine g
 
 wie geht es dir? Mir geht es wieder super – meine Erkältung ist endlich weg!
 
-Bei Familie Weber fühle ich mich richtig wohl. Am Samstag war ich mit Lukas eine warme Winterjacke kaufen, und am Sonntag haben wir zusammen Kaffee und Kuchen gegessen. Hast du Lust, mich in den Osterferien in Lindenberg zu besuchen?
+In Lindenberg fühle ich mich richtig wohl, und mit Lukas und Familie Weber unternehme ich viel. Am Samstag war ich mit Lukas eine warme Winterjacke kaufen, und am Sonntag haben wir zusammen Kaffee und Kuchen gegessen. Hast du Lust, mich in den Osterferien in Lindenberg zu besuchen?
 
 Schreib mir bald!
 
@@ -69,6 +69,10 @@ Nach **Lieber Ben,** oder **Liebe Nadia,** steht im Deutschen ein **Komma**, und
 - Aufgabe `email-aufbau-ordnen` (unten)
 
 - Aufgabe `email-bausteine` (unten)
+
+- Aufgabe `email-komma-check` (unten)
+
+- Aufgabe `email-einladung-luecken` (unten)
 
 ### Aufgabe email-aufbau-ordnen
 
@@ -91,3 +95,24 @@ Nach **Lieber Ben,** oder **Liebe Nadia,** steht im Deutschen ein **Komma**, und
 - Erklärung: Für Freunde nutzt man 'Lieber' (maskulin) / 'Liebe' (feminin), schreibt nach dem Komma klein weiter und schließt mit 'Liebe Grüße' oder 'Viele Grüße' (statt formell 'Mit freundlichen Grüßen').
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
 - Link: [../?via=tutor#email-bausteine](../?via=tutor#email-bausteine)
+
+### Aufgabe email-komma-check
+
+- Aufgabe: Nach der Grußformel Liebe Grüße setzt man im Deutschen immer ein Komma.
+- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
+- Lösung: Die Aussage stimmt nicht.
+- Erklärung: Falsch! Anders als im Englischen steht nach **Liebe Grüße** oder **Viele Grüße** im Deutschen **kein Komma**.
+- Link: [../?via=tutor#email-komma-check](../?via=tutor#email-komma-check)
+
+### Aufgabe email-einladung-luecken
+
+- Aufgabe: Ergänze Peters Einladung in einer E-Mail an seinen Freund Ben.
+- Antwortformat: die Lücken auf Deutsch füllen
+- Wie die App Fehler der Form zählt: Groß- und Kleinschreibung richtig mit Hinweis, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen egal
+- Einträge (Vorgabe → Lösung):
+1. Would you like to visit me? → Hast du Lust, mich zu besuchen?
+2. Write back to me soon! → Schreib mir bald!
+3. Warm regards → Liebe Grüße
+- Erklärung: Mit 'Hast du Lust, …?', 'Schreib mir bald!' und 'Liebe Grüße' schreibst du natürliche A2-E-Mails.
+- So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
+- Link: [../?via=tutor#email-einladung-luecken](../?via=tutor#email-einladung-luecken)

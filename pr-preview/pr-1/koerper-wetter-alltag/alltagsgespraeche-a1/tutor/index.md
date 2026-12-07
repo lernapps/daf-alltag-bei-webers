@@ -45,14 +45,14 @@ Kurze Alltagsdialoge wie Essen bestellen, einkaufen und einfache Fragen stellen 
 
 In Lindenberg meistert Peter kurze Gespräche in der Bäckerei, im Café oder auf der Straße fast immer nach demselben Muster: **1. Begrüßen**, **2. Wunsch oder Frage äußern**, **3. Bezahlen und verabschieden**.
 
-**Beispiel: Mini-Dialog im Café Lindenberg**
+**Beispiel: Mini-Dialog im Eiscafé Lindenberg**
 
-- **Bedienung:** Guten Tag! Was möchten Sie gern?
-- **Peter:** Guten Tag! Ich hätte gern einen Apfelsaft und ein Stück Käsekuchen, bitte.
-- **Bedienung:** Gern! Sonst noch etwas?
+- **Verkäufer:** Guten Tag! Was möchtest du gern?
+- **Peter:** Guten Tag! Ich hätte gern einen Apfelsaft und zwei Kugeln Eis, bitte.
+- **Verkäufer:** Gern! Sonst noch etwas?
 - **Peter:** Nein, danke. Was kostet das zusammen?
-- **Bedienung:** Das macht 6,80 €.
-- **Peter:** Hier sind 7,50 €, stimmt so. Vielen Dank und auf Wiedersehen!
+- **Verkäufer:** Das macht 4,50 €.
+- **Peter:** Hier sind 5 €, bitte schön. Vielen Dank und tschüss!
 
 **Merke: Wenn du etwas nicht verstehst**
 
@@ -64,6 +64,10 @@ Zwei Sätze retten jeden A1-Dialog: **„Entschuldigung, können Sie das bitte w
 
 - Aufgabe `nachfragen-dialog` (unten)
 
+- Aufgabe `dialog-saetze-zuordnen` (unten)
+
+- Aufgabe `dialog-luecken` (unten)
+
 ### Aufgabe dialog-reihenfolge
 
 - Aufgabe: Bringe dieses kurze Gespräch in der Bäckerei in die richtige Reihenfolge.
@@ -74,12 +78,33 @@ Zwei Sätze retten jeden A1-Dialog: **„Entschuldigung, können Sie das bitte w
 
 ### Aufgabe nachfragen-dialog
 
-- Aufgabe: Die Apothekerin spricht sehr schnell und Peter versteht den Preis nicht. Was sagt er am besten?
+- Aufgabe: Die Verkäuferin spricht sehr schnell und Peter versteht den Preis nicht. Was sagt er am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Entschuldigung, können Sie das bitte noch einmal langsamer sagen? – Höflich, klar und direkt zielführend: Du bittest um eine langsamere Wiederholung.
-  - ✗ Guten Appetit! Ich habe zwei Geschwister. – Das passt weder zur Situation in der Apotheke noch zu deiner Frage nach dem Preis.
+  - ✗ Guten Appetit! Ich habe zwei Geschwister. – Das passt weder zur Situation im Laden noch zu deiner Frage nach dem Preis.
   - ✗ Tschüss, das macht nichts! – Damit beendest du das Gespräch, ohne den Preis erfahren zu haben.
 - Lösung: Entschuldigung, können Sie das bitte noch einmal langsamer sagen?
 - Erklärung: Mit 'Entschuldigung, können Sie das bitte wiederholen / langsamer sagen?' bleibst du in jedem Alltagsgespräch handlungsfähig.
 - Link: [../?via=tutor#nachfragen-dialog](../?via=tutor#nachfragen-dialog)
+
+### Aufgabe dialog-saetze-zuordnen
+
+- Aufgabe: Ordne jeden Satz der passenden Situation im Laden zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Ich hätte gern eine Brezel, bitte. – Wunsch nennen; Sonst noch etwas? – Rückfrage der Verkäuferin; Was kostet das zusammen? – Nach dem Gesamtpreis fragen; Sprechen Sie bitte etwas langsamer? – Höflich nachfragen
+- Erklärung: Diese vier Redemittel decken fast jedes kurze Einkaufsgespräch auf A1 ab.
+- Link: [../?via=tutor#dialog-saetze-zuordnen](../?via=tutor#dialog-saetze-zuordnen)
+
+### Aufgabe dialog-luecken
+
+- Aufgabe: Ergänze Peters Sätze am Kiosk in Lindenberg.
+- Antwortformat: die Lücken auf Deutsch füllen
+- Wie die App Fehler der Form zählt: Groß- und Kleinschreibung richtig mit Hinweis, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen egal
+- Einträge (Vorgabe → Lösung):
+1. I would like an apple juice, please. → Ich hätte gern einen Apfelsaft, bitte.
+2. How much does that cost together? → Was kostet das zusammen?
+3. Excuse me, could you please repeat that? → Entschuldigung, können Sie das bitte wiederholen?
+- Erklärung: Mit 'Ich hätte gern …', 'Was kostet das zusammen?' und '… bitte wiederholen?' bestellst du höflich und sicher.
+- So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
+- Link: [../?via=tutor#dialog-luecken](../?via=tutor#dialog-luecken)

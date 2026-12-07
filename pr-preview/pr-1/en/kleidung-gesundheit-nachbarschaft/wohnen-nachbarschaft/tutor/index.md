@@ -45,6 +45,8 @@ Explain everyday housing norms in Germany such as Hausordnung, quiet hours, vent
 
 Peter quickly learns three typical rules of everyday housing in Germany: **Ruhezeiten** (quiet hours from 10 p.m. and all day Sunday — no lawnmowing or drilling!), **Stoßlüften** (opening windows wide briefly rather than leaving them tilted), and **Mülltrennung** (waste separation).
 
+Picture: Overview of Germany's four waste bins: yellow (packaging), blue (paper), brown (organic), black (residual) plus street glass containers. Caption: Peter's Notebook: which bin is for what.
+
 Waste separation in Lindenberg (typical across Germany):
 - Bin / Container | What goes in?
 - Yellow bin / yellow bag | Plastic, metal, and composite packaging (e.g. yogurt cups, cans).
@@ -63,6 +65,10 @@ In apartment buildings, the **Hausordnung** (house rules) often hangs in the sta
 
 - Exercise `ruhezeiten-regeln` (below)
 
+- Exercise `stosslueften-check` (below)
+
+- Exercise `hausordnung-luecken` (below)
+
 ### Exercise muelltrennung-zuordnen
 
 - Task: Peter cleans up the kitchen. Which waste goes into which bin?
@@ -78,7 +84,28 @@ In apartment buildings, the **Hausordnung** (house rules) often hangs in the sta
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Mowing the lawn or drilling holes into the wall. – Correct! Loud gardening and DIY work are prohibited on Sundays in Germany.
   - ✓ Throwing empty glass bottles into the street glass recycling container. – True! Glass containers post drop-off hours (usually Mon–Sat 7 a.m.–8 p.m.); Sundays are prohibited due to noise.
-  - ✗ Enjoying coffee and cake in the living room with the host family. – Normal conversation at indoor volume is of course always allowed.
+  - ✗ Enjoying coffee and cake in the living room with the Webers. – Normal conversation at indoor volume is of course always allowed.
 - Solution: Mowing the lawn or drilling holes into the wall.; Throwing empty glass bottles into the street glass recycling container.
 - Explanation: German Sunday quiet hours protect neighbors from loud noise like lawnmowing, drilling, and glass-container drop-offs.
 - Link: [../?via=tutor#ruhezeiten-regeln](../?via=tutor#ruhezeiten-regeln)
+
+### Exercise stosslueften-check
+
+- Task: With Stoßlüften, you open the windows wide for a short time instead of leaving them tilted all day.
+- Answer format: choose “true” or “false”
+- Solution: The statement is true.
+- Explanation: True! Short Stoßlüften exchanges stale air quickly and saves heating energy.
+- Link: [../?via=tutor#stosslueften-check](../?via=tutor#stosslueften-check)
+
+### Exercise hausordnung-luecken
+
+- Task: Fill in the missing words about housing rules in Germany.
+- Answer format: fill in the gaps in German
+- How the app counts mistakes of form: capital letters right with a hint, accents wrong, hyphen wrong, apostrophe wrong, punctuation ignored
+- Items (start → solution):
+1. The house rules hang in the stairwell. → Die Hausordnung hängt im Treppenhaus.
+2. Night quiet hours start at 10 p.m. → Die Nachtruhe beginnt um 22 Uhr.
+3. Cardboard goes into the blue bin. → Karton gehört in die Blaue Tonne.
+- Explanation: Hausordnung, Nachtruhe, and Mülltrennung appear in almost every residential building in Germany.
+- How to help: the app checks word by word against the solutions above and names mistakes of form (e.g. accents) with the child's words. Do not give the solution: ask about the rule (ending, gender, tense) or about a similar sentence of the page. If the app takes a version of the child's as wrong that you think is right, tell the child: the app knows only the versions above.
+- Link: [../?via=tutor#hausordnung-luecken](../?via=tutor#hausordnung-luecken)
